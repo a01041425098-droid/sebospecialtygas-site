@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="누출 검지액 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="236" y="246" width="128" height="196" rx="20"/>
+    <path d="M262 246 v-44 h76 v44"/>
+    <path d="M270 202 h60 M300 202 v-44 h44 v40"/>
+    <path d="M262 300 h76" stroke="#c8232c"/>
+    <path d="M408 300 l36 -18 M408 330 h42 M408 360 l36 18" stroke-width="10"/>
+  </g>
+  <text x="300" y="548" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="40" font-weight="800" fill="#0f2a4d">누출 검지액</text>
+  <text x="300" y="590" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="600" fill="#5a6b7c">배관 · 피팅 이음부</text>
+</svg>

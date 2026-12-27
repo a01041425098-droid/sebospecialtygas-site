@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="GC 정제 트랩 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="222" y="176" width="156" height="240" rx="22"/>
+    <path d="M260 176 v-26 M340 176 v-26 M260 416 v26 M340 416 v26"/>
+    <path d="M240 236 h120 M240 280 h120 M240 324 h120 M240 368 h120" stroke-width="8" stroke="#c8232c"/>
+    <path d="M222 214 h-36 v-24 M378 380 h36 v24"/>
+  </g>
+  <text x="300" y="548" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="40" font-weight="800" fill="#0f2a4d">GC 트랩</text>
+  <text x="300" y="590" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="600" fill="#5a6b7c">200cc · 750cc</text>
+</svg>

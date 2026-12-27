@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="고압가스 실린더 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M248 214 h104 v226 a52 52 0 0 1 -104 0 z"/>
+    <rect x="268" y="176" width="64" height="38" rx="4"/>
+    <path d="M282 176 v-22 h36 v22"/>
+    <rect x="256" y="140" width="88" height="20" rx="10"/>
+    <path d="M300 140 v-26"/>
+  </g>
+  <text x="300" y="548" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="40" font-weight="800" fill="#0f2a4d">실린더</text>
+  <text x="300" y="590" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="600" fill="#5a6b7c">3.4L · 10L · 40L · 47L</text>
+</svg>

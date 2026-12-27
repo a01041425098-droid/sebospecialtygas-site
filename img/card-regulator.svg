@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="가스 압력조절기 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="212" cy="208" r="78"/>
+    <circle cx="388" cy="208" r="78"/>
+    <path d="M212 208 l22 -30 M388 208 l-20 -32"/>
+    <path d="M250 300 h100 v40 h-100 z"/>
+    <path d="M212 286 q88 -26 176 0"/>
+    <path d="M190 340 h220"/>
+    <path d="M300 340 v52"/>
+    <rect x="256" y="392" width="88" height="88" rx="16"/>
+    <path d="M232 392 v88 M368 392 v88" />
+  </g>
+  <text x="300" y="548" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="40" font-weight="800" fill="#0f2a4d">압력조절기</text>
+  <text x="300" y="590" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="600" fill="#5a6b7c">1단 감압식 · 2게이지</text>
+</svg>
