@@ -488,6 +488,23 @@ ol.steps{grid-template-columns:1fr}
 .faq-a{font-size:13.5px}
 }
 
+
+/* ── 1시간 회신·3일 도착 배너 ── */
+.promise-band{background:linear-gradient(135deg,#0f2a4d 0%,#1b4477 100%);color:#fff}
+.promise-band .wrap{padding:14px 0 13px;text-align:center}
+.promise-head{margin:0;font-size:21px;line-height:1.5;font-weight:800;letter-spacing:-.02em;color:#fff}
+.promise-head em{font-style:normal;display:inline-block;color:#fff;background:var(--red);border-radius:8px;padding:1px 10px 2px;margin-left:2px;white-space:nowrap;vertical-align:baseline}
+.promise-sub{margin:4px 0 0;font-size:15px;font-weight:800;color:#fff;line-height:1.5}
+.promise-guide{margin:4px 0 0;font-size:13.5px;color:#d5dfea;line-height:1.6}
+.promise-note{margin:6px 0 0;font-size:11.5px;color:#9fb2c6;line-height:1.55}
+@media (max-width:760px){
+.promise-band .wrap{padding:12px 0 11px}
+.promise-head{font-size:16px}
+.promise-head em{padding:1px 8px 2px;margin-left:0}
+.promise-sub{font-size:13.5px}
+.promise-guide{font-size:13px}
+.promise-note{font-size:11px}
+}
 </style>
 </head>
 <body>
@@ -516,6 +533,15 @@ ol.steps{grid-template-columns:1fr}
     </nav>
   </div>
 </header>
+
+<section class="promise-band" aria-label="회신·배송 안내">
+  <div class="wrap">
+    <p class="promise-head">기다리는 연구는 멈춥니다. <em>1시간 회신 · 3일 도착</em></p>
+    <p class="promise-sub">상시 재고품 당일·익일 출고</p>
+    <p class="promise-guide">밸브·조정기 사진이나 가스 종류·사용 압력만 보내 주시면 맞는 규격으로 회신드립니다.</p>
+    <p class="promise-note">*영업일 기준 · 문의 회신(확정 견적은 별도) · 수입/특수 주문품 및 제주·도서 지역 제외</p>
+  </div>
+</section>
 
 <main>
 
