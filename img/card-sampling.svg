@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="가스 샘플링 소모품 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="196" y="214" width="208" height="188" rx="12"/>
+    <path d="M258 214 v-28 h84 v28"/>
+    <path d="M300 186 v-44"/>
+    <circle cx="300" cy="124" r="18" stroke="#c8232c"/>
+    <path d="M228 268 h144" stroke="#c8232c" stroke-width="8"/>
+    <path d="M228 322 h144 M228 366 h90"/>
+  </g>
+  <text x="300" y="548" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="40" font-weight="800" fill="#0f2a4d">가스 샘플링 소모품</text>
+  <text x="300" y="590" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="600" fill="#5a6b7c">샘플링백 · 주사기 · 세척병</text>
+</svg>
