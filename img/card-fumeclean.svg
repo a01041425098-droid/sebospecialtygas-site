@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="유해가스 정화·클린룸 설비 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="196" y="160" width="208" height="252" rx="18"/>
+    <path d="M196 250 h208"/>
+    <path d="M232 300 h136 M232 336 h136 M232 372 h96"/>
+    <path d="M404 200 h58 v120 h-58" />
+    <path d="M244 432 v36 M356 432 v36"/>
+    <path d="M220 468 h160"/>
+    <path d="M286 210 h28 v28 h-28z" stroke="#c8232c" stroke-width="10"/>
+  </g>
+  <text x="300" y="548" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="38" font-weight="800" fill="#0f2a4d">유해가스 정화·클린룸 설비</text>
+  <text x="300" y="590" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="600" fill="#5a6b7c">국소배기 · BSC · 글러브박스</text>
+</svg>

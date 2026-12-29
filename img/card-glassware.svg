@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="실험실 초자·플라스틱 기구 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M188 180 h84 v110 h56 v150 h-84 v-150 h56"/>
+    <path d="M186 470 h160"/>
+    <path d="M330 250 h110 l-22 100 h-66 z"/>
+    <path d="M352 350 v70 h66 v-70"/>
+    <path d="M214 300 h34 M214 340 h44 M214 380 h44" stroke="#c8232c" stroke-width="10"/>
+  </g>
+  <text x="300" y="548" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="38" font-weight="800" fill="#0f2a4d">실험실 초자·플라스틱 기구</text>
+  <text x="300" y="590" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="600" fill="#5a6b7c">메스실린더 · 부피플라스크 · 랩바틀</text>
+</svg>

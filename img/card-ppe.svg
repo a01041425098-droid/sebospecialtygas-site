@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="실험실 안전·작업용품 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M186 250 l114 -44 114 44 v48 c0 62 -46 110 -114 140 -68 -30 -114 -78 -114 -140z"/>
+    <circle cx="258" cy="290" r="20"/>
+    <circle cx="342" cy="290" r="20"/>
+    <path d="M278 290 h44" stroke="#c8232c" stroke-width="10"/>
+    <path d="M300 200 v-34" stroke="#c8232c" stroke-width="10"/>
+    <path d="M228 440 h144 v26 h-144z"/>
+  </g>
+  <text x="300" y="548" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="38" font-weight="800" fill="#0f2a4d">실험실 안전·작업용품</text>
+  <text x="300" y="590" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="600" fill="#5a6b7c">방진부츠 · 보안경 · 안전 캔</text>
+</svg>
