@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="맞춤 변환 어댑터 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M236 238 l64 -36 64 36 v64 l-64 36 -64 -36 z"/>
+    <path d="M128 256 h108 v28 h-108 z"/>
+    <path d="M364 256 h108 v28 h-108 z"/>
+  </g>
+  <g stroke="#c8232c" stroke-width="9" stroke-linecap="round">
+    <path d="M150 256 v28 M174 256 v28 M198 256 v28 M222 256 v28"/>
+    <path d="M378 256 v28 M402 256 v28 M426 256 v28 M450 256 v28"/>
+  </g>
+  <circle cx="300" cy="270" r="22" fill="none" stroke="#c8232c" stroke-width="10"/>
+  <text x="300" y="460" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="40" font-weight="800" fill="#0f2a4d">맞춤 변환 어댑터</text>
+  <text x="300" y="508" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="600" fill="#5a6b7c">CGA · JIS · DISS · DIN477 · BS341</text>
+  <text x="300" y="552" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="22" font-weight="700" fill="#c8232c">22우나사 · 조정기 · 배관 맞춤</text>
+</svg>
