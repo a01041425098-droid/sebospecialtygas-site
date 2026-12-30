@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="실험실 세포배양·여과·원심분리 소모품 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M170 210 h150 v70 h50 v110 h-100 v-110 h50"/>
+    <path d="M168 390 h190"/>
+    <path d="M360 200 v120 l60 110 h-110 l60 -110"/>
+    <rect x="410" y="270" width="90" height="90" rx="10"/>
+    <path d="M420 300 h70 M420 324 h70 M420 348 h44" stroke="#c8232c" stroke-width="10"/>
+  </g>
+  <text x="300" y="548" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="38" font-weight="800" fill="#0f2a4d">세포배양·여과·원심분리 소모품</text>
+  <text x="300" y="590" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="600" fill="#5a6b7c">T-플라스크 · 96웰 · 여과 · PPCO</text>
+</svg>

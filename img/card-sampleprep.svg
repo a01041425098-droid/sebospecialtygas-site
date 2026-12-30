@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="실험실 시료 전처리·분석 소모품 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="230" cy="270" r="96"/>
+    <path d="M170 250 h120 M170 282 h120 M170 314 h120" stroke="#c8232c" stroke-width="10"/>
+    <path d="M230 174 v-24"/>
+    <rect x="360" y="210" width="80" height="170" rx="12"/>
+    <path d="M380 250 h40 M380 290 h40" stroke="#c8232c" stroke-width="10"/>
+    <path d="M470 250 l40 110 h-80z"/>
+    <path d="M150 420 h300"/>
+    <path d="M260 420 l-10 50 M350 420 l10 50"/>
+  </g>
+  <text x="300" y="548" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="38" font-weight="800" fill="#0f2a4d">시료 전처리·분석 소모품</text>
+  <text x="300" y="590" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="600" fill="#5a6b7c">표준망체 · 슬라이드 · PFA 병</text>
+</svg>
