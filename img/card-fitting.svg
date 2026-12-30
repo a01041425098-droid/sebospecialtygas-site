@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Hy-Lok 튜브 피팅 40종 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M92 268 H184 M92 332 H184 M416 268 H508 M416 332 H508"/>
+    <path d="M184 234 H224 L254 300 L224 366 H184 Z" fill="#ffffff"/>
+    <rect x="254" y="256" width="92" height="88" rx="8" fill="#ffffff"/>
+    <path d="M346 234 H386 L416 300 L386 366 H346 Z" fill="#ffffff"/>
+  </g>
+  <path d="M254 300 H346" stroke="#c8232c" stroke-width="9" stroke-linecap="round"/>
+  <text x="300" y="462" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="42" font-weight="800" fill="#0f2a4d">Hy-Lok 튜브 피팅 40종</text>
+  <text x="300" y="508" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="600" fill="#5a6b7c">유니온 · 엘보 · 티 · 커넥터 · 벌크헤드 · ZCR</text>
+  <text x="300" y="548" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#c8232c">품번 규칙 · 주문 전 3초 확인 가이드</text>
+</svg>
