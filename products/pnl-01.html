@@ -100,6 +100,15 @@ footer.site-footer b{color:var(--navy)}
 .speccard-imgwrap img{width:100%;height:auto;display:block;object-fit:contain}
 .img-note{margin:6px 0 0;font-size:11px;line-height:1.5;color:#666;text-align:center}
 .detail-img{display:block;width:100%;height:auto;max-width:520px;margin:10px auto 0;border:1px solid var(--line);border-radius:10px}
+
+.size-guide{display:flex;align-items:center;gap:10px;background:#f4f7fb;border:1px solid #cfdae6;border-radius:10px;color:var(--navy);font-size:13.5px;font-weight:700;line-height:1.5;text-decoration:none;padding:10px 14px;margin:0}
+.size-guide:hover,.size-guide:focus-visible{background:#eaf1f8;border-color:var(--navy);outline:none}
+.size-guide:hover .sg-t{text-decoration:underline;text-underline-offset:3px}
+.size-guide .sg-ic{flex:0 0 auto;width:18px;height:18px;color:var(--navy)}
+.size-guide .sg-k{flex:0 0 auto;font-size:11px;font-weight:800;letter-spacing:.05em;color:#fff;background:var(--navy);border-radius:4px;padding:1px 7px;white-space:nowrap}
+.size-guide .sg-t{flex:1 1 auto;min-width:0}
+.size-guide .sg-a{flex:0 0 auto;color:var(--red);font-weight:800}
+@media(max-width:760px){.size-guide{font-size:12.5px;gap:8px;padding:9px 12px}.size-guide .sg-k{display:none}}
 </style>
 </head>
 <body>
@@ -315,6 +324,16 @@ footer.site-footer b{color:var(--navy)}
     <li><p class="q">Q. 납품 범위와 설치는 어떻게 되나요?</p><p class="a">A. 벽걸이 모듈(패널) 단품으로 제작·공급합니다. 현장 배관과의 연결, 벽면 고정, 가스 배관 시공(가스시설시공업 제1종 해당 공사 등)은 공급 범위에 포함되지 않으며 시공 자격을 갖춘 업체 또는 고객 측에서 진행합니다.</p></li>
     <li><p class="q">Q. 가격과 납기는요?</p><p class="a">A. 가격은 별도 견적 문의입니다. 사용 가스·압력·유량·접속 규격·수량을 알려 주시면 구성과 납기를 함께 회신드립니다.</p></li>
   </ul>
+</section>
+
+<!-- 용기 규격표 슬림 안내 -->
+<section class="block" id="size-guide">
+  <a class="size-guide" href="../guide-cylinder-sizes.html" aria-label="고압가스 용기 규격표 보기 (170cm 사람 키 비교)">
+    <svg class="sg-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16.5 16.5 3 21 7.5 7.5 21z"/><path d="M7.5 12.5 9 14"/><path d="M10.5 9.5 12 11"/><path d="M13.5 6.5 15 8"/></svg>
+    <span class="sg-k">SIZE GUIDE</span>
+    <span class="sg-t">고압가스 용기 규격표 (170cm 사람 키 비교) — 3.4L ~ 46.7L 높이·지름 실제 비율</span>
+    <span class="sg-a" aria-hidden="true">→</span>
+  </a>
 </section>
 
 <!-- ⑤ 1클릭 견적요청 -->

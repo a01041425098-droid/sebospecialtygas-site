@@ -464,6 +464,15 @@ ol.steps{grid-template-columns:1fr}
 .faq-a{font-size:13.5px}
 }
 
+
+.size-guide{display:flex;align-items:center;gap:10px;background:#f4f7fb;border:1px solid #cfdae6;border-radius:10px;color:var(--navy);font-size:13.5px;font-weight:700;line-height:1.5;text-decoration:none;padding:10px 14px;margin:0}
+.size-guide:hover,.size-guide:focus-visible{background:#eaf1f8;border-color:var(--navy);outline:none}
+.size-guide:hover .sg-t{text-decoration:underline;text-underline-offset:3px}
+.size-guide .sg-ic{flex:0 0 auto;width:18px;height:18px;color:var(--navy)}
+.size-guide .sg-k{flex:0 0 auto;font-size:11px;font-weight:800;letter-spacing:.05em;color:#fff;background:var(--navy);border-radius:4px;padding:1px 7px;white-space:nowrap}
+.size-guide .sg-t{flex:1 1 auto;min-width:0}
+.size-guide .sg-a{flex:0 0 auto;color:var(--red);font-weight:800}
+@media(max-width:760px){.size-guide{font-size:12.5px;gap:8px;padding:9px 12px}.size-guide .sg-k{display:none}}
 </style>
 </head>
 <body>
@@ -570,6 +579,18 @@ ol.steps{grid-template-columns:1fr}
     <p class="faq-a"><span class="mk mk-a" aria-hidden="true">A</span><span class="at">벽걸이 모듈 단품으로 제작·공급합니다. 현장 배관 연결·벽면 고정·가스 배관 시공(가스시설시공업 제1종 해당 공사 등)은 공급 범위에 포함되지 않으며 시공 자격을 갖춘 업체 또는 고객 측에서 진행합니다.</span></p>
   </div>
     </div>
+  </div>
+</section>
+
+<!-- 용기 규격표 슬림 안내 -->
+<section class="sec-pad" id="size-guide">
+  <div class="wrap">
+  <a class="size-guide" href="guide-cylinder-sizes.html" aria-label="고압가스 용기 규격표 보기 (170cm 사람 키 비교)">
+    <svg class="sg-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16.5 16.5 3 21 7.5 7.5 21z"/><path d="M7.5 12.5 9 14"/><path d="M10.5 9.5 12 11"/><path d="M13.5 6.5 15 8"/></svg>
+    <span class="sg-k">SIZE GUIDE</span>
+    <span class="sg-t">고압가스 용기 규격표 (170cm 사람 키 비교) — 3.4L ~ 46.7L 높이·지름 실제 비율</span>
+    <span class="sg-a" aria-hidden="true">→</span>
+  </a>
   </div>
 </section>
 
