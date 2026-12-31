@@ -187,34 +187,40 @@ footer.site-footer b{color:var(--navy)}
   <p class="hint" style="text-align:center">수분 트랩 실린더에는 H2O Trap 표기를 넣어 라인별 역할을 구분할 수 있게 했습니다.</p>
 
   <h3 style="margin-top:26px">배관 도식 — 좌우 2라인 교대 구성</h3>
-  <div class="diagram"><svg viewBox="0 0 760 300" role="img" aria-label="상단 유입 티에서 좌우 두 라인으로 갈라져 볼밸브·필터·수분 트랩·체크밸브를 지나 하단에서 합류하는 도식">
-  <rect x="0" y="0" width="760" height="300" rx="12" fill="#f8fbff"/>
-  <text x="380" y="34" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="13" font-weight="700" fill="#c8232c">유입 → 좌우 분기 → 정제·수분 제거 → 합류 → 출구</text>
+  <div class="diagram"><svg viewBox="0 0 760 360" role="img" aria-label="상단 유입 티에서 좌우 두 라인으로 갈라져 볼밸브·필터·수분 트랩·체크밸브를 지나 하단에서 합류하는 도식">
+  <rect x="0" y="0" width="760" height="360" rx="12" fill="#f8fbff"/>
+  <text x="380" y="30" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="13" font-weight="700" fill="#c8232c">유입 → 좌우 분기 → 정제·수분 제거 → 합류 → 출구</text>
   <g fill="none" stroke="#0f2a4d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M380 48 v22"/>
-    <path d="M380 70 h-190 h380"/>
-    <path d="M190 70 v26 M570 70 v26"/>
-    <path d="M190 150 v26 M570 150 v26"/>
-    <path d="M190 230 v18 h190 h-380"/>
-    <path d="M380 248 v20"/>
+    <path d="M380 44 V70"/>
+    <path d="M150 70 H610"/>
+    <path d="M150 70 V84 M150 114 V146 M150 178 V206 M150 266 V310"/>
+    <path d="M610 70 V84 M610 114 V146 M610 178 V206 M610 266 V310"/>
+    <path d="M150 310 H610"/>
+    <path d="M380 310 V340"/>
   </g>
-  <g fill="none" stroke="#0f2a4d" stroke-width="4">
-    <rect x="172" y="96" width="36" height="26" rx="4"/>
-    <rect x="552" y="96" width="36" height="26" rx="4"/>
-    <rect x="168" y="176" width="44" height="24" rx="4"/>
-    <rect x="548" y="176" width="44" height="24" rx="4"/>
+  <g fill="#ffffff" stroke="#0f2a4d" stroke-width="4">
+    <rect x="126" y="84" width="48" height="30" rx="5"/>
+    <rect x="114" y="146" width="72" height="32" rx="5"/>
+    <rect x="128" y="206" width="44" height="60" rx="5"/>
+    <rect x="586" y="84" width="48" height="30" rx="5"/>
+    <rect x="574" y="146" width="72" height="32" rx="5"/>
+    <rect x="588" y="206" width="44" height="60" rx="5"/>
   </g>
   <g stroke="#c8232c" stroke-width="4" stroke-linecap="round">
-    <path d="M196 96 l-16 -14 M554 96 l16 -14"/>
+    <path d="M150 84 l-12 -10 M610 84 l12 -10"/>
   </g>
-  <text x="190" y="140" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#0f2a4d">볼밸브</text>
-  <text x="570" y="140" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#0f2a4d">볼밸브</text>
-  <text x="190" y="168" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#0f2a4d">미스트·수분 필터</text>
-  <text x="570" y="168" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#0f2a4d">미스트·수분 필터</text>
-  <text x="190" y="222" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#0f2a4d">H2O 트랩·체크</text>
-  <text x="570" y="222" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#0f2a4d">H2O 트랩·체크</text>
-  <text x="380" y="66" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#5a6b7c">유입</text>
-  <text x="380" y="278" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#5a6b7c">출구</text>
+  <g font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#0f2a4d">
+    <text x="118" y="104" text-anchor="end">볼밸브</text>
+    <text x="118" y="166" text-anchor="end">미스트·수분 필터</text>
+    <text x="118" y="240" text-anchor="end">H2O 트랩·체크</text>
+    <text x="642" y="104" text-anchor="start">볼밸브</text>
+    <text x="642" y="166" text-anchor="start">미스트·수분 필터</text>
+    <text x="642" y="240" text-anchor="start">H2O 트랩·체크</text>
+    <text x="394" y="56" text-anchor="start" fill="#5a6b7c">유입 (좌우 분기)</text>
+    <text x="394" y="336" text-anchor="start" fill="#5a6b7c">출구 (합류)</text>
+    <text x="118" y="300" text-anchor="end" fill="#5a6b7c" font-weight="600">좌 라인</text>
+    <text x="642" y="300" text-anchor="start" fill="#5a6b7c" font-weight="600">우 라인</text>
+  </g>
   </svg></div>
   <p class="hint">한쪽 라인을 잠그고 정비해도 다른 라인으로 공급이 이어집니다. 실제 배관 방향·길이는 현장 조건에 맞춰 제작합니다.</p>
 </section>
