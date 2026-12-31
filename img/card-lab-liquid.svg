@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="실험실 액체 취급·시료 보관 소모품 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 160 v50 l-14 60 v90 h60 v-90 l-14 -60 v-50"/>
+    <path d="M166 300 h60" stroke="#c8232c" stroke-width="10"/>
+    <path d="M216 170 h30"/>
+    <rect x="300" y="230" width="70" height="150" rx="12"/>
+    <path d="M310 230 v-24 h50 v24"/>
+    <path d="M310 280 h50 M310 320 h50" stroke="#c8232c" stroke-width="10"/>
+    <rect x="410" y="210" width="58" height="170" rx="8"/>
+    <path d="M420 250h38 M420 290h38 M420 330h30"/>
+    <path d="M439 210 v-20"/>
+    <path d="M439 380 v26 h-190"/>
+  </g>
+  <text x="300" y="492" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="36" font-weight="800" fill="#0f2a4d">액체 취급·시료 보관</text>
+  <text x="300" y="540" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="25" font-weight="600" fill="#5a6b7c">피펫팁 · 바이알 · 분액깔때기</text>
+</svg>

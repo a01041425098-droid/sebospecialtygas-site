@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="산업용 보호구·누출 대응 소모품 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M170 250 a70 70 0 0 1 140 0 v40 a20 20 0 0 1 -20 20 h-24 v-50 h-52 v50 h-24 a20 20 0 0 1 -20 -20z"/>
+    <circle cx="205" cy="270" r="18"/>
+    <circle cx="275" cy="270" r="18"/>
+    <path d="M196 270 h18 M266 270 h18" stroke="#c8232c" stroke-width="10"/>
+    <path d="M340 400 h150 a30 30 0 0 0 30 -30 v-70 a30 30 0 0 0 -30 -30 h-150 a30 30 0 0 0 -30 30 v70 a30 30 0 0 0 30 30z" stroke-width="12"/>
+    <path d="M350 330 h130" stroke="#c8232c" stroke-width="10"/>
+    <path d="M415 270 v-40 M395 250 l20 -20 l20 20"/>
+  </g>
+  <text x="300" y="500" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="36" font-weight="800" fill="#0f2a4d">보호구 · 누출 대응</text>
+  <text x="300" y="546" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="25" font-weight="600" fill="#5a6b7c">정화통 · 흡착 · 비상 설비</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="데이터센터 액침·수랭식 냉각 배관·퀵커플링 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="150" y="150" width="120" height="230" rx="10"/>
+    <path d="M172 190h76 M172 232h76 M172 274h76 M172 316h50"/>
+    <path d="M270 210h90 a30 30 0 0 1 30 30 v70 a30 30 0 0 1 -30 30 h-90"/>
+    <path d="M390 178 v150"/>
+    <path d="M390 230 h60 M390 280 h60"/>
+    <path d="M430 330 a22 22 0 0 1 0 44 c-14 0 -22 -10 -22 -22 c0 -8 4 -14 10 -18 c-2 10 4 18 12 18"/>
+  </g>
+  <circle cx="330" cy="210" r="16" fill="#c8232c"/>
+  <text x="300" y="492" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="36" font-weight="800" fill="#0f2a4d">데이터센터 수랭 냉각</text>
+  <text x="300" y="540" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="25" font-weight="600" fill="#5a6b7c">UQD · 매니폴드 · 누수 감지</text>
+</svg>

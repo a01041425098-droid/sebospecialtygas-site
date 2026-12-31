@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="소형 칠러·열교환기·냉각수 관리 소모품 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="130" y="150" width="230" height="220" rx="16"/>
+    <circle cx="205" cy="260" r="48"/>
+    <path d="M205 260 l24 -24 M205 260 v-34 M205 260 l-22 -22"/>
+    <path d="M285 200h50 M285 240h50 M285 280h50 M285 320h34" stroke="#c8232c" stroke-width="10"/>
+    <path d="M400 170 l60 0 l0 170 l-60 0 M400 250 l60 0 M420 170 l0 170 M440 170 l0 170" stroke-width="10"/>
+    <path d="M360 400 h120 M420 400 v40"/>
+  </g>
+  <text x="300" y="492" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="36" font-weight="800" fill="#0f2a4d">칠러 · 열교환 · 냉각수</text>
+  <text x="300" y="540" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="25" font-weight="600" fill="#5a6b7c">칠러 · BPHE · 필터 · 굴절계</text>
+</svg>

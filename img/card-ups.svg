@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="UPS 배터리실 N₂ 퍼지·리크테스트 부속 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="120" y="180" width="180" height="200" rx="10"/>
+    <path d="M150 220h120 M150 262h120 M150 304h120 M150 346h70"/>
+    <rect x="340" y="150" width="60" height="230" rx="26"/>
+    <path d="M370 150 v-24 h0"/>
+    <path d="M370 380 v30 h-70 v-150"/>
+    <circle cx="470" cy="250" r="44"/>
+    <path d="M470 250 l20 -20" stroke="#c8232c" stroke-width="10"/>
+    <path d="M400 210 v-40 h60 v40"/>
+  </g>
+  <text x="300" y="492" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="36" font-weight="800" fill="#0f2a4d">UPS 배터리실 퍼지</text>
+  <text x="300" y="540" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="25" font-weight="600" fill="#5a6b7c">N₂ 퍼지 · 산소결핍 · 압력 로거</text>
+</svg>

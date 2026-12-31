@@ -1,5 +1,5 @@
 /* 세보스페셜티가스 — 헤더 상품 검색 (클라이언트) : 입력 즉시 드롭다운 결과 + search.html 결과 페이지
-   인덱스: search-index.json (855종 · 상품명/코드/분류/타이틀/설명/연관검색어) */
+   인덱스: search-index.json (885종 · 상품명/코드/분류/타이틀/설명/연관검색어) */
 (function () {
   'use strict';
   var script = document.currentScript || (function () { var s = document.getElementsByTagName('script'); return s[s.length - 1]; })();
