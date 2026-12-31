@@ -200,15 +200,28 @@ button{font-family:inherit}
 .cat-card li{font-size:12.5px;color:#33414f;line-height:1.7;padding-left:10px;position:relative}
 .cat-card li:before{content:"";position:absolute;left:0;top:9px;width:4px;height:4px;border-radius:50%;background:var(--red)}
 .pkg-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.pkg-card{display:flex;flex-direction:column;border-radius:14px;padding:16px;background:linear-gradient(135deg,#0f2a4d 0%,#1b4477 100%);color:#fff;min-height:132px;min-width:0}
-.pkg-card .n{font-size:11.5px;font-weight:800;color:#b9c9dc;letter-spacing:.04em}
-.pkg-card b{display:block;font-size:17.5px;line-height:1.4;margin:4px 0 4px;font-weight:800}
-.pkg-card span{font-size:12.5px;color:#c8d6e6;line-height:1.6}
-.pkg-card .go{margin-top:auto;padding-top:8px;font-size:12.5px;font-weight:800;color:#fff}
-.pkg-card.off{background:#eef2f7;color:var(--navy)}
-.pkg-card.off .n{color:var(--muted)}
-.pkg-card.off span{color:var(--muted)}
-.pkg-card.off .go{color:var(--muted);font-weight:700}
+.pkg-card{display:flex;flex-direction:column;border-radius:14px;padding:16px;background:#fff;border:1px solid var(--line);color:var(--ink);min-height:132px;min-width:0;text-decoration:none}
+.pkg-card .n{font-size:11.5px;font-weight:800;color:var(--muted);letter-spacing:.04em}
+.pkg-card b{display:block;font-size:17.5px;line-height:1.4;margin:4px 0 4px;font-weight:800;color:var(--ink)}
+.pkg-card span{font-size:12.5px;color:var(--muted);line-height:1.6}
+.pkg-card .go{margin-top:auto;padding-top:8px;font-size:12.5px;font-weight:800;color:var(--red)}
+.pkg-card[href]{border:1.5px solid #e28a93;box-shadow:0 2px 8px rgba(200,35,44,.06)}
+.pkg-card[href]:hover{border-color:var(--red);background:#fffafa}
+.pkg-card.off{background:#f5f7fa;border:1px solid #e2e8f0}
+.pkg-card.off b{color:#6b7a8c}
+.pkg-card.off .n{color:#8a97a6}
+.pkg-card.off span{color:#7b8998}
+.pkg-card.off .go{color:#7b8998;font-weight:700}
+.xlist-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.xlist-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;min-width:0}
+.xlist-card:target{border-color:#e28a93;box-shadow:0 0 0 3px rgba(200,35,44,.08)}
+.xlist-card h3{margin:0 0 4px;font-size:16px;font-weight:800;color:var(--ink)}
+.xlist-card p{margin:0 0 8px;font-size:12.5px;color:var(--muted);line-height:1.55}
+.xlist-card ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.xlist-card li{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;font-size:13px;line-height:1.5}
+.xlist-card li a{color:#b01e27;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.xlist-card li a:hover{color:var(--red)}
+.xlist-card li em{font-style:normal;font-size:11.5px;color:#7b8998}
 
 /* 상품 카드 */
 .pcard-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
@@ -466,12 +479,14 @@ table.spec td{padding:9px 10px}
 .axis4-card p{margin:0 0 10px;font-size:13px;color:var(--muted);line-height:1.5}
 .axis4-chips{display:flex;flex-wrap:wrap;gap:6px}
 .axis4-chips a,.axis4-chips span{display:inline-flex;align-items:center;font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;background:#f1f5f9;color:var(--navy);border:1px solid #e2e8f0;text-decoration:none}
-.axis4-chips a.live{background:#fff1f2;color:var(--red);border-color:#fecdd3}
-.axis4-chips a.live:hover{background:var(--red);color:#fff}
+.axis4-chips a.live{background:#fff;color:#b01e27;border-color:#e28a93}
+.axis4-chips a.live:hover{background:var(--red);border-color:var(--red);color:#fff}
+.axis4-chips a.live:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 .axis4-note{margin-top:14px;background:#f8fafc;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:12.5px;color:#334155;line-height:1.6}
 @media (max-width:640px){
 .qf-row{grid-template-columns:1fr}
 .axis4-grid{grid-template-columns:1fr}
+.xlist-grid{grid-template-columns:1fr}
 }
 @media (max-width:560px){
 .cat-grid,.pkg-grid,.trust-grid,.guide-grid{grid-template-columns:1fr}
@@ -589,26 +604,26 @@ ol.steps{grid-template-columns:1fr}
       var MAP={
         gas:[
           ["n2","질소 (N₂) · 5N/6N · CAS 7727-37-9","고순도 질소 3.4L·10L·47L 풀세트 — 1단·2단 감압식 스테인리스 압력조정기 포함, 별도 견적 문의","세보스페셜티가스-product-731-질소3.4L.html","질소 풀세트 보기"],
-          ["o2ar","산소(O₂)·아르곤(Ar)·수소(H₂)·헬륨(He)·CO₂","연구실 상시 재고품 · 3.4L~47L · 용도별 레귤레이터 동시 견적 (헬륨 별도문의)","#cat-gas","가스 목록 보기"],
-          ["rare","희귀가스 · 안정동위원소 (¹⁸O₂·¹³CO₂·¹⁵N₂·D₂·²²Ne)","대학·출연연 납품 품목 — 규격·순도별 별도문의 (1시간 회신 목표)","#cat-rare","희귀가스·동위원소 →"],
-          ["mix","표준·혼합가스 (ppm/% 주문조제)","성분·농도·밸런스 가스·인증서 필요 여부 알려 주시면 당일 견적 검토","#contact","견적 문의하기"]
+          ["o2ar","산소(O₂)·아르곤(Ar)·수소(H₂)·헬륨(He)·CO₂","연구실 상시 재고품 · 3.4L~47L · 용도별 레귤레이터 동시 견적 (헬륨 별도문의)","세보스페셜티가스-category-48.html","연구용 가스 보기 →"],
+          ["rare","희귀가스 · 안정동위원소 (¹⁸O₂·¹³CO₂·¹⁵N₂·D₂·²²Ne)","대학·출연연 납품 품목 — 규격·순도별 별도문의 (1시간 회신 목표)","세보스페셜티가스-동위원소-전용관.html","동위원소 전용관 보기 →"],
+          ["mix","표준·혼합가스 (ppm/% 주문조제)","성분·농도·밸런스 가스·인증서 필요 여부 알려 주시면 당일 견적 검토","세보스페셜티가스-category-57.html","혼합가스 보기 →"]
         ],
         use:[
           ["gc","GC · LC-MS 분석실","질소 풀세트 3종 + 200cc 캐리어 가스 정제 트랩 + 1단 감압식 스테인리스 압력조정기 + 누출 검지액","세보스페셜티가스-category-gc.html","GC·분석실 패키지 →"],
-          ["bio","바이오 · 세포배양 · 글로브박스","배양기용 3성분 혼합가스·CO₂·N₂·글로브박스 퍼지용 (목록 확장 중)","#cat-package","용도별 패키지 보기"],
-          ["cryo","초저온 (LN₂ 듀어·보냉·안전)","액체질소 용기(LGC/듀어) · 보냉 장갑 · 산소결핍 안전 점검 세트","#cat-package","용도별 패키지 보기"],
-          ["semi","반도체 · 레이저 · 센서 검교정","고순도 캐리어·희귀가스·고정밀 혼합 표준가스 (별도문의)","#cat-rare","문의하기 →"]
+          ["bio","바이오 · 세포배양 · 글로브박스","배양기용 3성분 혼합가스·CO₂·N₂·글로브박스 퍼지용 (목록 확장 중)","세보스페셜티가스-category-218.html","세포배양 품목 보기 →"],
+          ["cryo","초저온 (LN₂ 듀어·보냉·안전)","액체질소 용기(LGC/듀어) · 보냉 장갑 · 산소결핍 안전 점검 세트","세보스페셜티가스-product-P00000BF.html","액체질소 보기 →"],
+          ["semi","반도체 · 레이저 · 센서 검교정","고순도 캐리어·희귀가스·고정밀 혼합 표준가스 (별도문의)","세보스페셜티가스-category-181.html","반도체·레이저 품목 →"]
         ],
         cyl:[
           ["c34","3.4L 소형 실린더 (철·알루미늄)","공간 적은 분석실·출장·시연용 — 질소 5N 풀세트 (1단 감압식 스테인리스 압력조정기) · 별도 견적 문의","세보스페셜티가스-product-731-질소3.4L.html","3.4L 상세 보기"],
           ["c10","10L 중형 실린더 (철·알루미늄)","실험대 옆 상시 사용 — 질소 6N 풀세트 (2단 감압식 스테인리스 압력조정기) · 별도 견적 문의","세보스페셜티가스-product-733-질소10L.html","10L 상세 보기"],
           ["c47","40L·47L 대용량 실린더","장시간 연속 공급·설비 직결 — 질소 5N 풀세트 (1단 감압식 스테인리스 압력조정기) · 별도 견적 문의","세보스페셜티가스-product-732-질소47L.html","47L 상세 보기"],
-          ["kscga","KS B 6214 ↔ CGA V-1 밸브 규격 호환","한국·미국 밸브 나사산 호환표 확인 후 레귤레이터·어댑터 오발주 방지","#axis4","4축 색인 확인 →"]
+          ["kscga","KS B 6214 ↔ CGA V-1 밸브 규격 호환","한국·미국 밸브 나사산 호환표 확인 후 레귤레이터·어댑터 오발주 방지","세보스페셜티가스-category-211.html","맞춤 어댑터 보기 →"]
         ],
         part:[
           ["reg","압력조절기 (1단 감압식 · 재질별)","연구용 1단 감압식 스테인리스(입·출구 2게이지) · 아웃렛 맞춤 · 별도 견적 문의","세보스페셜티가스-product-regulator.html","조절기 상세 보기"],
-          ["val","니들·볼·다이어프램·체크밸브","가스 순도·압력별 라인 차단 및 역류 방지 밸브류","#cat-fitting","밸브·피팅 보기"],
-          ["fit","튜브 피팅·페룰·호스 (1/16in~1/2in)","분석기기·레귤레이터 연결용 인치/미터 피팅·스테인리스 튜빙","#cat-fitting","밸브·피팅 보기"],
+          ["val","니들·볼·다이어프램·체크밸브","가스 순도·압력별 라인 차단 및 역류 방지 밸브류","세보스페셜티가스-category-70.html","고순도 밸브·피팅 보기 →"],
+          ["fit","튜브 피팅·페룰·호스 (1/16in~1/2in)","분석기기·레귤레이터 연결용 인치/미터 피팅·스테인리스 튜빙","세보스페셜티가스-category-217.html","Hy-Lok 튜브 피팅 보기 →"],
           ["safe","홀더·지지대·역화방지기·누출검지","벽고정형 홀더 · 단독형 지지대 · 누출 검지액 — 규격별 별도 견적 문의","세보스페셜티가스-product-holder-wall.html","홀더 상세 보기"]
         ]
       };
@@ -641,7 +656,7 @@ ol.steps{grid-template-columns:1fr}
       <a href="#cat-fitting"><span class="ci">FIT</span><span><b>가스밸브·피팅</b><em>레귤레이터·밸브·튜빙·피팅</em></span></a>
       <a href="#cat-safety"><span class="ci">OK</span><span><b>안전장비</b><em>홀더·지지대·누출 검지</em></span></a>
       <a href="#cat-package"><span class="ci">PKG</span><span><b>용도별 패키지</b><em>GC·분석실 · 바이오·배양 · 초저온·안전</em></span></a>
-      <a href="#cat-rare"><span class="ci">18O</span><span><b>희귀가스·동위원소</b><em>¹⁸O₂·¹³CO₂·¹⁵N₂·D₂·²²Ne</em></span></a>
+      <a href="세보스페셜티가스-동위원소-전용관.html"><span class="ci">18O</span><span><b>희귀가스·동위원소</b><em>¹⁸O₂·¹³CO₂·¹⁵N₂·D₂·²²Ne</em></span></a>
     </div>
   </div>
 </section>
@@ -660,13 +675,13 @@ ol.steps{grid-template-columns:1fr}
         <p>화학식·순도(5N/6N)·CAS 번호 기준으로 먼저 좁힙니다.</p>
         <div class="axis4-chips">
           <a class="live" href="세보스페셜티가스-product-731-질소3.4L.html">질소 N₂ (5N·6N)</a>
-          <span>산소 O₂</span>
-          <span>아르곤 Ar</span>
-          <span>수소 H₂</span>
-          <span>헬륨 He (별도문의)</span>
-          <span>탄산 CO₂</span>
-          <span>혼합·표준가스</span>
-          <a class="live" href="#cat-rare">희귀가스 (Xe·Kr·Ne)</a>
+          <a class="live" href="세보스페셜티가스-product-P00000BE.html">산소 O₂</a>
+          <a class="live" href="세보스페셜티가스-product-P00000BD.html">아르곤 Ar</a>
+          <a class="live" href="세보스페셜티가스-product-P00000BB.html">수소 H₂</a>
+          <a class="live" href="세보스페셜티가스-product-P000000W.html">헬륨 He (별도문의)</a>
+          <a class="live" href="세보스페셜티가스-product-P00000BK.html">탄산 CO₂</a>
+          <a class="live" href="세보스페셜티가스-category-57.html">혼합·표준가스</a>
+          <a class="live" href="세보스페셜티가스-product-P00000CG.html">희귀가스 (Xe·Kr·Ne)</a>
           <a class="live" href="세보스페셜티가스-동위원소-전용관.html">안정동위원소 전용관 →</a>
         </div>
       </div>
@@ -675,12 +690,12 @@ ol.steps{grid-template-columns:1fr}
         <p>장비 이름만 알면 가스·조절기·정제트랩·안전장비를 한 번에 묶습니다.</p>
         <div class="axis4-chips">
           <a class="live" href="세보스페셜티가스-category-gc.html">GC · LC-MS 분석실</a>
-          <span>바이오 · 세포배양</span>
-          <span>글로브박스 퍼지</span>
-          <span>초저온 LN₂ · 안전</span>
-          <span>반도체 · 박막</span>
-          <span>레이저 · 용접</span>
-          <span>센서 검교정</span>
+          <a class="live" href="세보스페셜티가스-category-218.html">바이오 · 세포배양</a>
+          <a class="live" href="#x-glovebox">글로브박스 퍼지</a>
+          <a class="live" href="세보스페셜티가스-product-P00000BF.html">초저온 LN₂ · 안전</a>
+          <a class="live" href="세보스페셜티가스-category-181.html">반도체 · 박막</a>
+          <a class="live" href="세보스페셜티가스-category-24.html">레이저 · 용접</a>
+          <a class="live" href="#x-calib">센서 검교정</a>
         </div>
       </div>
       <div class="axis4-card" id="cat-cylinder">
@@ -690,24 +705,24 @@ ol.steps{grid-template-columns:1fr}
           <a class="live" href="세보스페셜티가스-product-731-질소3.4L.html">3.4L 소형</a>
           <a class="live" href="세보스페셜티가스-product-733-질소10L.html">10L 중형</a>
           <a class="live" href="세보스페셜티가스-product-732-질소47L.html">40L · 47L 대용량</a>
-          <span>철 vs 알루미늄</span>
-          <span>듀어 · LGC 액체용기</span>
-          <span>렉처보틀</span>
-          <span>KS B 6214 ↔ CGA V-1 호환</span>
+          <a class="live" href="세보스페셜티가스-product-cylinder.html">철 vs 알루미늄</a>
+          <a class="live" href="세보스페셜티가스-product-P00000CY.html">듀어 · LGC 액체용기</a>
+          <a class="live" href="#x-lecture">렉처보틀</a>
+          <a class="live" href="세보스페셜티가스-category-211.html">KS B 6214 ↔ CGA V-1 호환</a>
         </div>
       </div>
       <div class="axis4-card" id="cat-fitting">
         <div class="axis4-top"><span class="axis4-badge">4</span><h3>제어 · 배관 · 안전 부품</h3></div>
         <p>압력조절기부터 피팅·튜빙·고정/누출 안전장비까지 규격별로 잇습니다.</p>
         <div class="axis4-chips">
-          <span>레귤레이터 (1단·2단 감압식 · 스테인리스)</span>
-          <span>볼 · 니들 · 체크밸브</span>
-          <span>다이어프램 밸브</span>
+          <a class="live" href="세보스페셜티가스-category-222.html">레귤레이터 (1단·2단 감압식 · 스테인리스)</a>
+          <a class="live" href="세보스페셜티가스-category-225.html">볼 · 니들 · 체크밸브</a>
+          <a class="live" href="세보스페셜티가스-category-225.html">다이어프램 밸브</a>
           <a class="live" href="세보스페셜티가스-Hy-Lok-튜브피팅-가이드.html">Hy-Lok 튜브 피팅 40종 · 3초 확인 가이드 →</a>
-          <span id="cat-safety">실린더 홀더 · 지지대</span>
-          <span>역화방지기</span>
-          <span>누출 검지액</span>
-          <span>Sanitary Clamp</span>
+          <a class="live" id="cat-safety" href="세보스페셜티가스-category-24.html">실린더 홀더 · 지지대</a>
+          <a class="live" href="#x-reflash">역화방지기</a>
+          <a class="live" href="세보스페셜티가스-product-leak-detector.html">누출 검지액</a>
+          <a class="live" href="세보스페셜티가스-category-117.html">Sanitary Clamp</a>
         </div>
       </div>
     </div>
@@ -715,7 +730,7 @@ ol.steps{grid-template-columns:1fr}
       <b>비공개 원칙 &amp; 자료 다운로드 기준:</b> 이 프로토타입은 <code>noindex,nofollow</code> 로컬 검토본이며, <b>기존 가스킹(<code>https://가스킹.com</code>)은 1도 수정하지 않았습니다.</b> 가스 품목에는 <b>MSDS(물질안전보건자료) PDF</b>, 하드웨어·안전장비 품목에는 <b>제품 사양서 PDF</b> 내려받기 버튼을 기본으로 제공합니다. (완성: 상세 11종 — 고순도 질소 MSDS PDF 1종 · 제품 사양서 PDF 8종 · 예: <a href="spec/단독형-가스지지대-스탠드형-사양서.pdf" target="_blank" style="color:var(--red);font-weight:700">단독형 가스지지대 사양서 PDF ↗</a>)
     </div>
 
-    <div class="sub-head" id="cat-rare">
+    <div class="sub-head" id="pkg-list">
       <h3>용도별 패키지</h3>
       <p>연구실 용도에 맞춰 가스·부품을 한 번에 구성해 견적합니다.</p>
     </div>
@@ -726,24 +741,77 @@ ol.steps{grid-template-columns:1fr}
         <span>질소 풀세트 3종 · GC 정제 트랩 · 압력조절기 · 누출 검지액</span>
         <span class="go">패키지 보기 →</span>
       </a>
-      <div class="pkg-card off">
+      <a class="pkg-card" href="세보스페셜티가스-category-218.html">
         <span class="n">182</span>
         <b>바이오·배양</b>
-        <span>배양기·글로브박스용 가스와 조절기 — 이번 시범에서는 목록만 준비</span>
-        <span class="go">준비 중</span>
-      </div>
-      <div class="pkg-card off">
+        <span>세포배양 플라스크·96웰 플레이트·여과 시스템 등 세포배양 소모품 8종</span>
+        <span class="go">품목 보기 →</span>
+      </a>
+      <a class="pkg-card" href="세보스페셜티가스-category-205.html">
         <span class="n">183</span>
         <b>초저온·안전</b>
-        <span>액체질소 용기·보냉·안전장비 — 이번 시범에서는 목록만 준비</span>
-        <span class="go">준비 중</span>
-      </div>
+        <span>액화질소용 방한장갑·고압용기 보관함 등 실린더 안전 6종</span>
+        <span class="go">품목 보기 →</span>
+      </a>
       <a class="pkg-card" href="세보스페셜티가스-동위원소-전용관.html">
         <span class="n">216</span>
         <b>동위원소 전용관</b>
         <span>안정동위원소 가스(¹³CO₂·¹⁸O₂·¹⁵N₂·D₂ 등) + 동위원소 전용 316L 조정기·밸브 어댑터 12종 — 별도 견적 문의</span>
         <span class="go">전용관 보기 →</span>
       </a>
+    </div>
+  </div>
+</section>
+
+<section class="sec-pad" id="extra-list">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>관련 품목 빠른 목록</h2><p>전용 분류 페이지가 없는 4축 항목은 아래 관련 품목 목록으로 연결합니다. 품목명을 누르면 상세 페이지로 이동합니다.</p></div>
+    </div>
+    <div class="xlist-grid">
+      <div class="xlist-card" id="x-glovebox">
+        <h3>글로브박스 퍼지</h3>
+        <p>글로브박스·저장 용기 내부 치환(퍼징)에 쓰는 불활성 가스와 퍼지 부품입니다.</p>
+        <ul>
+          <li><a href="세보스페셜티가스-product-P00000BC.html">연구용 질소가스 (N₂)</a><em>글로브박스·저장 용기 내부 치환</em></li>
+          <li><a href="세보스페셜티가스-product-P00000BD.html">연구용 고순도 아르곤 (Ar)</a><em>불활성 분위기·퍼징</em></li>
+          <li><a href="products/pp-01.html">크로스 퍼지 어셈블리 1/4″ 4포트</a><em>퍼지 라인 구성</em></li>
+          <li><a href="세보스페셜티가스-category-226.html">매니폴드·체인지오버·퍼지 패널 5종</a><em>분류 전체 보기</em></li>
+          <li><a href="products/iso-08.html">헬륨 리크 테스트·퍼징 밸브 키트</a><em>퍼징·리크 시험</em></li>
+        </ul>
+      </div>
+      <div class="xlist-card" id="x-calib">
+        <h3>센서 검교정</h3>
+        <p>센서·계측기 검교정에 쓰는 표준가스(혼합가스 주문 조제)와 교정용 가스입니다.</p>
+        <ul>
+          <li><a href="세보스페셜티가스-product-P00000EV.html">혼합가스 (주문 조제·표준가스)</a><em>원하는 비율로 혼합</em></li>
+          <li><a href="세보스페셜티가스-product-P00000BK.html">연구용 탄산가스 (CO₂)</a><em>실험실 배관·장비 교정용</em></li>
+          <li><a href="세보스페셜티가스-category-57.html">동위원소·혼합가스 4종</a><em>분류 전체 보기</em></li>
+          <li><a href="products/45-04.html">휴대용 복합가스측정기 4성분</a><em>O₂·CO·H₂S·EX 측정</em></li>
+        </ul>
+      </div>
+      <div class="xlist-card" id="x-lecture">
+        <h3>렉처보틀 (1L·3.4L 소형 용기)</h3>
+        <p>1L·3.4L 소형 렉처보틀과 렉처보틀 전용 조정기·거치대·패키지입니다.</p>
+        <ul>
+          <li><a href="products/iso-06.html">동위원소 전용 턴키 스타터 패키지 — 1L·3.4L 렉처보틀</a><em>가스+조정기+어댑터</em></li>
+          <li><a href="products/iso-01.html">동위원소 전용 1단 저데드볼륨 다이어프램 조정기 (316L)</a><em>1L·3.4L 렉처보틀용</em></li>
+          <li><a href="products/iso-10.html">동위원소 용기 거치대·운반 케이스 세트</a><em>렉처보틀·소형실린더용</em></li>
+          <li><a href="세보스페셜티가스-product-P00000CG.html">희귀가스 네온 / 제논 / 크립톤</a><em>1L~10L 소형 실린더(렉처보틀) 중심</em></li>
+          <li><a href="세보스페셜티가스-동위원소-전용관.html">동위원소 전용관</a><em>전용 조정기·어댑터 12종</em></li>
+        </ul>
+      </div>
+      <div class="xlist-card" id="x-reflash">
+        <h3>역화방지기</h3>
+        <p>현재 역화방지기 단품은 진열되어 있지 않습니다. 역류·화염 차단과 함께 쓰는 체크·릴리프 밸브, 용접용품을 모았습니다.</p>
+        <ul>
+          <li><a href="세보스페셜티가스-product-P00000GU.html">체크 밸브 — 고순도 밸브·필터</a><em>역류 방지</em></li>
+          <li><a href="세보스페셜티가스-product-P00000GG.html">완전 용접 체크 밸브</a><em>튜브·용접 피팅</em></li>
+          <li><a href="세보스페셜티가스-category-225.html">계장용 밸브 10종</a><em>니들·볼·체크·릴리프·다이어프램·벨로우즈</em></li>
+          <li><a href="세보스페셜티가스-product-P00000FI.html">아르곤 용접 패키지</a><em>용접용품</em></li>
+          <li><a href="세보스페셜티가스-category-24.html">가스장비·조정기·안전 45종</a><em>조정기·지지대·실린더·용접용품</em></li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -846,6 +914,7 @@ ol.steps{grid-template-columns:1fr}
   </span>
 </a>
     </div>
+    <p class="img-note" style="margin:12px 0 0;font-size:12px;line-height:1.55;color:#666">※ 게재된 이미지는 대표 이미지이며, 실제 납품 시 동종 그레이드의 제품으로 대체될 수 있습니다.</p>
     <p class="fineprint">* 대표 상품 9종 모두 상세 페이지가 있고, 상세 페이지에서 고순도 질소 MSDS·제품 사양서 PDF를 내려받을 수 있습니다. 가격은 별도 견적 문의입니다.</p>
   </div>
 </section>
