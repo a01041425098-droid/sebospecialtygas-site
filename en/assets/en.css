@@ -235,3 +235,21 @@ table.opts td:first-child{white-space:nowrap;font-weight:700;color:var(--accent)
 .buyback-strip:hover .bb-t{text-decoration:underline;text-underline-offset:3px}
 .buyback-strip .bb-a{flex:0 0 auto;color:var(--accent-2);font-weight:700}
 @media (max-width:680px){.buyback-strip{font-size:12.5px}.buyback-strip .bb-in{gap:8px;padding-top:7px;padding-bottom:7px}.buyback-strip .bb-k{display:none}}
+
+/* Size-guide strip (2027-01-01) — static, no animation */
+.size-strip{display:block;background:#eef5f5;border-bottom:1px solid #b8dadb;color:var(--accent);font-size:13.5px;font-weight:600;line-height:1.5;text-decoration:none}
+.size-strip:hover,.size-strip:focus-visible{background:#e2efef;border-bottom-color:var(--accent);outline:none}
+.size-strip .ss-in{display:flex;align-items:center;gap:10px;min-width:0;padding-top:8px;padding-bottom:8px}
+.size-strip .ss-k{flex:0 0 auto;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--accent);border-radius:4px;padding:1px 7px;white-space:nowrap}
+.size-strip .ss-ic{flex:0 0 auto;width:17px;height:17px;color:var(--accent)}
+.size-strip .ss-t{flex:1 1 auto;min-width:0}
+.size-strip:hover .ss-t{text-decoration:underline;text-underline-offset:3px}
+.size-strip .ss-a{flex:0 0 auto;color:var(--accent-2);font-weight:700}
+@media (max-width:680px){.size-strip{font-size:12.5px}.size-strip .ss-in{gap:8px;padding-top:7px;padding-bottom:7px}.size-strip .ss-k{display:none}}
+
+
+/* Cylinder size guide figure (2027-01-01) */
+.size-fig{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:10px 10px 8px}
+.size-fig img{display:block;width:100%;height:auto;border-radius:6px}
+.size-fig figcaption{margin-top:6px;font-size:12.5px;color:var(--muted);line-height:1.5}
+

@@ -481,6 +481,18 @@ ol.steps{grid-template-columns:1fr}
 }
 
 </style>
+<style>
+/* 용기 규격 비교표 슬림 띠 (2027-01-01) — 고정형, 애니메이션 없음 */
+.size-strip{display:block;background:#f4f7fb;border-bottom:1px solid #cfdae6;color:var(--navy);font-size:13.5px;font-weight:700;line-height:1.5;text-decoration:none}
+.size-strip:hover,.size-strip:focus-visible{background:#eaf1f8;border-bottom-color:var(--navy);outline:none}
+.size-strip .ss-in{display:flex;align-items:center;gap:10px;min-width:0;padding:8px 0}
+.size-strip .ss-k{flex:0 0 auto;font-size:11px;font-weight:800;letter-spacing:.05em;color:#fff;background:var(--navy);border-radius:4px;padding:1px 7px;white-space:nowrap}
+.size-strip .ss-ic{flex:0 0 auto;width:17px;height:17px;color:var(--navy)}
+.size-strip .ss-t{flex:1 1 auto;min-width:0}
+.size-strip:hover .ss-t{text-decoration:underline;text-underline-offset:3px}
+.size-strip .ss-a{flex:0 0 auto;color:var(--red);font-weight:800}
+@media (max-width:760px){.size-strip{font-size:12.5px}.size-strip .ss-in{gap:8px;padding:7px 0}.size-strip .ss-k{display:none}}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -507,6 +519,15 @@ ol.steps{grid-template-columns:1fr}
     </nav>
   </div>
 </header>
+
+<a class="size-strip" href="guide-cylinder-sizes.html" aria-label="고압가스 용기 규격 비교표 보기 (3.4L ~ 46.7L)">
+  <span class="wrap ss-in">
+    <svg class="ss-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16.5 16.5 3 21 7.5 7.5 21z"/><path d="M7.5 12.5 9 14"/><path d="M10.5 9.5 12 11"/><path d="M13.5 6.5 15 8"/></svg>
+    <span class="ss-k">SIZE GUIDE</span>
+    <span class="ss-t">용기 크기 비교표 보기 (3.4L ~ 46.7L) — 높이·지름 실제 비율, 성인 170cm 기준</span>
+    <span class="ss-a" aria-hidden="true">→</span>
+  </span>
+</a>
 
 <main>
 
