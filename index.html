@@ -520,6 +520,16 @@ ol.steps{grid-template-columns:1fr}
 .promise-guide{font-size:13px}
 .promise-note{font-size:11px}
 }
+
+/* 유가 매입 슬림 띠 (2026-12-31) — 고정형, 애니메이션 없음 */
+.buyback-strip{display:block;background:#f4f7fb;border-bottom:1px solid #cfdae6;color:var(--navy);font-size:13.5px;font-weight:700;line-height:1.5;text-decoration:none}
+.buyback-strip:hover,.buyback-strip:focus-visible{background:#eaf1f8;border-bottom-color:var(--navy);outline:none}
+.buyback-strip .bb-in{display:flex;align-items:center;gap:10px;min-width:0;padding:8px 0}
+.buyback-strip .bb-k{flex:0 0 auto;font-size:11px;font-weight:800;letter-spacing:.05em;color:#fff;background:var(--navy);border-radius:4px;padding:1px 7px;white-space:nowrap}
+.buyback-strip .bb-t{flex:1 1 auto;min-width:0}
+.buyback-strip:hover .bb-t{text-decoration:underline;text-underline-offset:3px}
+.buyback-strip .bb-a{flex:0 0 auto;color:var(--red);font-weight:800}
+@media (max-width:760px){.buyback-strip{font-size:12.5px}.buyback-strip .bb-in{gap:8px;padding:7px 0}.buyback-strip .bb-k{display:none}}
 </style>
 </head>
 <body>
@@ -549,6 +559,14 @@ ol.steps{grid-template-columns:1fr}
     </nav>
   </div>
 </header>
+
+<a class="buyback-strip" href="buyback/" aria-label="유휴 동위원소·잔여 희귀가스·고순도 밸브와 실린더 유가 매입 안내">
+  <span class="wrap bb-in">
+    <span class="bb-k">BUYBACK</span>
+    <span class="bb-t">유휴 동위원소 · 잔여 희귀가스 · 고순도 밸브/실린더 — 유가 매입 안내</span>
+    <span class="bb-a" aria-hidden="true">→</span>
+  </span>
+</a>
 
 <section class="promise-band" aria-label="회신·배송 안내">
   <div class="wrap">
