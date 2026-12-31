@@ -1,7 +1,7 @@
 # SEBO SPECIALTY GAS — Global English Catalogue
 
 > English catalogue of SEBO SPECIALTY GAS, the export brand of SAEBO ENERGY Co., Ltd., Daejeon, Republic of Korea.
-> 50 core items: 10 stable isotope gases, 12 isotope-grade regulators/adapters/turnkey packages, 3 rare gases, 9 research-grade gases, custom mixed gases and 15 316L fittings/valves/regulator.
+> 58 core items: 10 stable isotope gases, 12 isotope-grade regulators/adapters/turnkey packages, 3 rare gases, 9 research-grade gases, custom mixed gases, 15 316L fittings/valves/regulator and 8 Korean-made KGS-certified cryogenic liquid cylinders & accessories (50 L to 320 L).
 > Quotation only — no prices are published. Reply within one business day (KST). All pages are noindex during private review.
 
 ## Contact
@@ -16,6 +16,7 @@
 - Controlled items: deuterium D2 (strategic 0C003) and helium-3 3He (dual-use 1C232) need end-use and export-licence review before quotation.
 - Inquiry only: 13CO (toxic), 15NH3 (corrosive/toxic), 28SiH4 (pyrophoric).
 - Scope: research, laboratory and industrial supply only.
+- Cryogenic liquid cylinders (LGC): Korean-made, KGS-certified (KGS Code, Korea); export compliance confirmed per destination. No PED (EU) or DOT/ASME (US) marks are held. Supplied new and unfilled, ready for service. Representative image; actual supplied equipment may be an equivalent grade depending on availability.
 
 ## Hubs
 - Home: https://sebospecialtygas.com/en/
@@ -26,6 +27,7 @@
 - Research & high-purity gases: https://sebospecialtygas.com/en/gases/high-purity/
 - Custom mixed gases: https://sebospecialtygas.com/en/gases/custom-mixtures/
 - Fittings, valves & regulators: https://sebospecialtygas.com/en/fittings/
+- Cryogenic liquid gas cylinders (LGC) — Made in Korea, KGS-certified: https://sebospecialtygas.com/en/cryogenic-cylinders/
 - Guides: https://sebospecialtygas.com/en/guides/
 - RFQ: https://sebospecialtygas.com/en/rfq/
 - About: https://sebospecialtygas.com/en/about/
@@ -87,6 +89,17 @@
 - SUS316L Needle Valve 1/4″ LOK — 345 bar — 1/4″ LOK tube · SUS316L · 345 bar (5,000 psig) — https://sebospecialtygas.com/en/fittings/needle-valve-1-4-lok/
 - Custom Cylinder Valve Adapter — CGA / JIS / DISS / DIN 477 / BS 341 — Made to order · CGA 110/170/180 · JIS · DISS · DIN 477 · BS 341 · 316 SS or brass — https://sebospecialtygas.com/en/fittings/cylinder-valve-adapter/
 - Harris H-891 Two-Stage Precision Regulator (891-1.5 / 891-10) — H-891 · outlet 0–1.5 bar or 0–10 bar · max inlet 230 bar · 2 gauges · 9 mm hose nipple — https://sebospecialtygas.com/en/fittings/harris-h-891-regulator/
+
+
+## Cryogenic liquid gas cylinders & accessories (8)
+- 50 L Compact Cryogenic Cylinder (50 Series) — Ø300 × 1,345 mm · 50 L gross / 45 L net · VLC or DLC · LP · MP · HP — https://sebospecialtygas.com/en/cryogenic-cylinders/lgc-50-compact-cryogenic-cylinder/
+- 90 L Laboratory Cryogenic Cylinder (85–90 L class) — Ø500 × 920 mm · 85 L gross / 77 L net · DLC or VLC · LP · MP · IP · HP — https://sebospecialtygas.com/en/cryogenic-cylinders/lgc-90-laboratory-cryogenic-cylinder/
+- 175 L DLC Cryogenic Cylinder — LP / MP / IP / HP — Ø500 × 1,480 mm · 175 L gross / 158 L net · Liquid withdrawal · LP · MP · IP · HP — https://sebospecialtygas.com/en/cryogenic-cylinders/lgc-175-dlc-cryogenic-cylinder/
+- 175 L VLC Cryogenic Cylinder with Built-in Vaporizer — Ø500 × 1,480 mm · 175 L gross / 158 L net · Built-in vaporizer · MP · IP · HP — https://sebospecialtygas.com/en/cryogenic-cylinders/lgc-175-vlc-cryogenic-cylinder-with-vaporizer/
+- 185 L High-Capacity Cryogenic Cylinder — DLC / VLC, MP / HP — Ø500 × 1,545 mm · 185 L gross / 167 L net · DLC or VLC · MP · HP — https://sebospecialtygas.com/en/cryogenic-cylinders/lgc-185-high-capacity-cryogenic-cylinder/
+- 230 / 240 L Industrial Cryogenic Cylinder (Ø660 mm) — Ø660 × 1,220 mm · 240 L gross / 216 L net · DLC or VLC · LP · MP · HP — https://sebospecialtygas.com/en/cryogenic-cylinders/lgc-240-industrial-cryogenic-cylinder/
+- 320 L Heavy-Duty Cryogenic Cylinder — LP / MP / HP — Ø660 × 1,520 mm · 320 L gross / 288 L net · DLC or VLC · LP · MP · HP — https://sebospecialtygas.com/en/cryogenic-cylinders/lgc-320-heavy-duty-cryogenic-cylinder/
+- LGC Accessories & Cryogenic Safety Kit — Cryogenic hose · safety relief valve · rupture disc · level gauge · caster set — https://sebospecialtygas.com/en/cryogenic-cylinders/lgc-accessories-cryogenic-safety-kit/
 
 ## Guides
 - How to choose a regulator for stable-isotope gases — https://sebospecialtygas.com/en/guides/choosing-a-regulator-for-isotope-gases/
