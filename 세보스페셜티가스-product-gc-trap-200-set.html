@@ -58,7 +58,7 @@
     {
       "@type": "PropertyValue",
       "name": "사용압력·유량",
-      "value": "[확인 후 기입] — 주문 시 협의"
+      "value": "문의 시 안내 — 주문 시 협의"
     }
   ]
 }
@@ -505,7 +505,6 @@ ol.steps{grid-template-columns:1fr}
 </style>
 </head>
 <body class="shopbg">
-<div class="demo-ribbon">세보스페셜티가스 시범 프로토타입 · <b>라이브 아님</b> · 비공개 검토용 (noindex,nofollow) · 2026-12-26</div>
 <header class="site-header">
   <div class="wrap">
     <div class="hdr">
@@ -513,8 +512,8 @@ ol.steps{grid-template-columns:1fr}
         <img class="logo-img" src="img/logo-se-official.png" alt="세보에너지 공식 로고">
         <span class="logo-text"><b>세보스페셜티가스</b><em>SEBO SPECIALTY GAS · (주)세보에너지</em></span>
       </a>
-      <form class="search" role="search" action="#search" onsubmit="return false">
-        <input type="search" placeholder="가스·실린더·조절기·피팅 검색 (예: 질소 3.4L)" aria-label="상품 검색">
+      <form class="search" role="search" action="search.html" method="get">
+        <input type="search" name="q" placeholder="가스·실린더·조절기·피팅 검색 (예: 질소 3.4L)" aria-label="상품 검색" autocomplete="off">
         <button type="submit">검색</button>
       </form>
       <a class="quote-btn" href="세보스페셜티가스-index.html#contact">견적·문의</a>
@@ -549,6 +548,10 @@ ol.steps{grid-template-columns:1fr}
       <li>튜빙 1/8″ × 2 m</li>
       <li>더블 페룰 1/8″ 10조</li>
     </ul>
+    <div class="btn-row" style="margin-top:14px">
+      <a class="btn btn-red" href="mailto:a01041425098@gmail.com?subject=%5B%EA%B2%AC%EC%A0%81%EC%9A%94%EC%B2%AD%5D%20GC%20%EC%BA%90%EB%A6%AC%EC%96%B4%20%EA%B0%80%EC%8A%A4%20%EC%A0%95%EC%A0%9C%20200cc%20%ED%92%80%EC%84%B8%ED%8A%B8%20%281%2F8%E2%80%B3%29%20%5B%ED%8A%B8%EB%9E%A9%20%2B%20GC%20%ED%8A%9C%EB%B9%99%202m%20%2B%20%EB%8D%94%EB%B8%94%20%ED%8E%98%EB%A3%B0%2010%EC%A1%B0%5D%20%28gc-trap-200-set%29&amp;body=%ED%92%88%EB%AA%A9%3A%20GC%20%EC%BA%90%EB%A6%AC%EC%96%B4%20%EA%B0%80%EC%8A%A4%20%EC%A0%95%EC%A0%9C%20200cc%20%ED%92%80%EC%84%B8%ED%8A%B8%20%281%2F8%E2%80%B3%29%20%5B%ED%8A%B8%EB%9E%A9%20%2B%20GC%20%ED%8A%9C%EB%B9%99%202m%20%2B%20%EB%8D%94%EB%B8%94%20%ED%8E%98%EB%A3%B0%2010%EC%A1%B0%5D%20%28gc-trap-200-set%29%0A%EB%B6%84%EB%A5%98%3A%20%EC%9A%A9%EB%8F%84%EB%B3%84%20%ED%8C%A8%ED%82%A4%EC%A7%80%20%C2%B7%20GC%C2%B7%EB%B6%84%EC%84%9D%EC%8B%A4%0A%EC%88%98%EB%9F%89%3A%20%0A%EC%82%AC%EC%9A%A9%20%EA%B0%80%EC%8A%A4%3A%20%0A%EC%82%AC%EC%9A%A9%20%EC%95%95%EB%A0%A5%C2%B7%EC%9C%A0%EB%9F%89%3A%20%0A%EC%A0%91%EC%86%8D%C2%B7%ED%8F%AC%ED%8A%B8%20%EA%B7%9C%EA%B2%A9%3A%20%0A%EC%9E%AC%EC%A7%88%C2%B7%EC%98%B5%EC%85%98%3A%20%0A%EB%82%A9%EA%B8%B0%20%ED%9D%AC%EB%A7%9D%EC%9D%BC%3A%20%0A%EC%86%8C%EC%86%8D%2F%EC%84%B1%ED%95%A8%3A%20%0A%EC%97%B0%EB%9D%BD%EC%B2%98%3A%20%0A">1클릭 견적요청</a>
+      <a class="btn btn-ghost" href="tel:1522-1506">전화 1522-1506</a>
+    </div>
     <div class="pdf-row">
       <a class="pdf-btn" href="spec/GC-가스정제-200cc-풀세트-사양서.pdf" target="_blank" rel="noopener">📄 제품 사양서 PDF 다운로드</a>
       <span class="pdf-hint">1쪽 · 200cc 풀세트 구성·정제 성능·규격 요약 (PDF · SSG-SPEC-GC02)</span>
@@ -596,7 +599,7 @@ ol.steps{grid-template-columns:1fr}
     <tr><th scope="row">연결 규격</th><td>1/8″ 피팅 기본(1/4″ 사양은 문의) · 너트 10 + 전위 페룰 10 + 후위 페룰 10</td></tr>
     <tr><th scope="row">튜빙 규격</th><td>SUS316L 심리스 · 1/8″ OD × 0.028″ W × 2 m (1 m × 2본 절단 출고)</td></tr>
     <tr><th scope="row">용량·재질</th><td>200cc · 알루미늄 일체형 트랩</td></tr>
-    <tr><th scope="row">사용압력·유량</th><td>[확인 후 기입] — 주문 시 협의</td></tr>
+    <tr><th scope="row">사용압력·유량</th><td>문의 시 안내 — 주문 시 협의</td></tr>
     <tr><th scope="row">가격</th><td>별도 견적 문의</td></tr>
     <tr><th scope="row">문의</th><td>1522-1506 · a01041425098@gmail.com</td></tr>
   </table>
@@ -685,7 +688,7 @@ ol.steps{grid-template-columns:1fr}
     <li>실린더 교체 시 트랩 전단 밸브를 잠가 공기 역유입을 막으세요.</li>
     <li>트랩은 세로로 세워 설치하면 포집 용량이 늘어납니다.</li>
     <li>1/8″ 튜빙은 1 m씩 2본으로 절단 출고되며, 현장에서 길이에 맞게 잘라 사용합니다.</li>
-    <li>사용압력·유량은 [확인 후 기입]이므로 주문 시 협의해 주세요.</li>
+    <li>사용압력·유량은 문의 시 안내드리므로 주문 시 협의해 주세요.</li>
   </ul>
   <p class="pdf-more"><a href="spec/GC-가스정제-200cc-풀세트-사양서.pdf" target="_blank" rel="noopener">📄 제품 사양서 PDF 다운로드 →</a></p>
 </section>
@@ -704,6 +707,7 @@ ol.steps{grid-template-columns:1fr}
   <p class="k">GC 캐리어 가스 정제 200cc 풀세트 · 1/8″</p>
   <p class="p">별도 견적 문의</p>
   <p class="s">200cc 트랩 + SUS316L 튜빙 2m + 더블 페룰 10조 — 한 번에 주문하세요.</p>
+  <p class="l"><a class="btn btn-red" href="mailto:a01041425098@gmail.com?subject=%5B%EA%B2%AC%EC%A0%81%EC%9A%94%EC%B2%AD%5D%20GC%20%EC%BA%90%EB%A6%AC%EC%96%B4%20%EA%B0%80%EC%8A%A4%20%EC%A0%95%EC%A0%9C%20200cc%20%ED%92%80%EC%84%B8%ED%8A%B8%20%281%2F8%E2%80%B3%29%20%5B%ED%8A%B8%EB%9E%A9%20%2B%20GC%20%ED%8A%9C%EB%B9%99%202m%20%2B%20%EB%8D%94%EB%B8%94%20%ED%8E%98%EB%A3%B0%2010%EC%A1%B0%5D%20%28gc-trap-200-set%29&amp;body=%ED%92%88%EB%AA%A9%3A%20GC%20%EC%BA%90%EB%A6%AC%EC%96%B4%20%EA%B0%80%EC%8A%A4%20%EC%A0%95%EC%A0%9C%20200cc%20%ED%92%80%EC%84%B8%ED%8A%B8%20%281%2F8%E2%80%B3%29%20%5B%ED%8A%B8%EB%9E%A9%20%2B%20GC%20%ED%8A%9C%EB%B9%99%202m%20%2B%20%EB%8D%94%EB%B8%94%20%ED%8E%98%EB%A3%B0%2010%EC%A1%B0%5D%20%28gc-trap-200-set%29%0A%EB%B6%84%EB%A5%98%3A%20%EC%9A%A9%EB%8F%84%EB%B3%84%20%ED%8C%A8%ED%82%A4%EC%A7%80%20%C2%B7%20GC%C2%B7%EB%B6%84%EC%84%9D%EC%8B%A4%0A%EC%88%98%EB%9F%89%3A%20%0A%EC%82%AC%EC%9A%A9%20%EA%B0%80%EC%8A%A4%3A%20%0A%EC%82%AC%EC%9A%A9%20%EC%95%95%EB%A0%A5%C2%B7%EC%9C%A0%EB%9F%89%3A%20%0A%EC%A0%91%EC%86%8D%C2%B7%ED%8F%AC%ED%8A%B8%20%EA%B7%9C%EA%B2%A9%3A%20%0A%EC%9E%AC%EC%A7%88%C2%B7%EC%98%B5%EC%85%98%3A%20%0A%EB%82%A9%EA%B8%B0%20%ED%9D%AC%EB%A7%9D%EC%9D%BC%3A%20%0A%EC%86%8C%EC%86%8D%2F%EC%84%B1%ED%95%A8%3A%20%0A%EC%97%B0%EB%9D%BD%EC%B2%98%3A%20%0A">1클릭 견적요청 (메일 열기)</a></p>
   <p class="l">전화 1522-1506 &nbsp;|&nbsp; 이메일 a01041425098@gmail.com</p>
   <p class="c">(주)세보에너지 · 대전광역시 대덕구 벚꽃길 116-1 · https://sebospecialtygas.com/</p>
 </div>
@@ -725,8 +729,8 @@ ol.steps{grid-template-columns:1fr}
         <div><dt>현행 몰</dt><dd>기존 가스킹 <a href="https://가스킹.com" target="_blank" rel="noopener">https://가스킹.com</a> — 그대로 운영 중</dd></div>
       </dl>
     </div>
-    <p class="ftr-note">세보스페셜티가스 시범 프로토타입 · 라이브 아님 · 비공개 검토용 (noindex,nofollow) · 2026-12-26 제작 · 이 페이지의 가격·구성은 실제 판매 정보를 옮긴 시범안입니다.</p>
   </div>
 </footer>
+<script src="search.js" defer></script>
 </body>
 </html>

@@ -61,7 +61,7 @@
     "@type": "SearchAction",
     "target": {
       "@type": "EntryPoint",
-      "urlTemplate": "https://sebospecialtygas.com/search?q={search_term_string}"
+      "urlTemplate": "https://sebospecialtygas.com/search.html?q={search_term_string}"
     },
     "query-input": "required name=search_term_string"
   }
@@ -523,7 +523,6 @@ ol.steps{grid-template-columns:1fr}
 </style>
 </head>
 <body>
-<div class="demo-ribbon">세보스페셜티가스 시범 프로토타입 · <b>라이브 아님</b> · 비공개 검토용 (noindex,nofollow) · 2026-12-26</div>
 <header class="site-header">
   <div class="wrap">
     <div class="hdr">
@@ -531,8 +530,8 @@ ol.steps{grid-template-columns:1fr}
         <img class="logo-img" src="img/logo-se-official.png" alt="세보에너지 공식 로고">
         <span class="logo-text"><b>세보스페셜티가스</b><em>SEBO SPECIALTY GAS · (주)세보에너지</em></span>
       </a>
-      <form class="search" role="search" action="#search" onsubmit="return false">
-        <input type="search" placeholder="가스·실린더·조절기·피팅 검색 (예: 질소 3.4L)" aria-label="상품 검색">
+      <form class="search" role="search" action="search.html" method="get">
+        <input type="search" name="q" placeholder="가스·실린더·조절기·피팅 검색 (예: 질소 3.4L)" aria-label="상품 검색" autocomplete="off">
         <button type="submit">검색</button>
       </form>
       <a class="quote-btn" href="세보스페셜티가스-index.html#contact">견적·문의</a>
@@ -582,7 +581,7 @@ ol.steps{grid-template-columns:1fr}
     <div class="qf-box" id="quick-finder" aria-label="4축 3초 빠른 찾기">
       <div class="qf-head">
         <b>⚡ 3초 빠른 찾기 — 4축 색인</b>
-        <span>가스킹의 단순 나열 대신 <b>가스 · 용도 · 용기/규격(KS·CGA) · 부품</b> 네 축으로 바로 좁힙니다.</span>
+        <span><b>가스 · 용도 · 용기/규격(KS·CGA) · 부품</b> 네 축으로 원하는 품목을 바로 좁힙니다.</span>
       </div>
       <div class="qf-row">
         <select id="qfAxis" aria-label="분류 축 선택">
@@ -666,7 +665,7 @@ ol.steps{grid-template-columns:1fr}
     <div class="sec-head">
       <div>
         <h2>4축 색인 · 분류 체계</h2>
-        <p>기존 가스킹의 <b>단점(단순 나열·흩어진 규격)</b>은 고치고, <b>장점(공개가·안전자료·1시간 회신·5단계 원스톱)</b>은 그대로 가져왔습니다.</p>
+        <p>가스 종류·순도·CAS부터 용도·장비별 패키지, 용기·밸브 규격, 제어·배관·안전 부품까지 — 네 축으로 원하는 품목을 바로 찾습니다.</p>
       </div>
     </div>
     <div class="axis4-grid">
@@ -728,7 +727,7 @@ ol.steps{grid-template-columns:1fr}
       </div>
     </div>
     <div class="axis4-note">
-      <b>비공개 원칙 &amp; 자료 다운로드 기준:</b> 이 프로토타입은 <code>noindex,nofollow</code> 로컬 검토본이며, <b>기존 가스킹(<code>https://가스킹.com</code>)은 1도 수정하지 않았습니다.</b> 가스 품목에는 <b>MSDS(물질안전보건자료) PDF</b>, 하드웨어·안전장비 품목에는 <b>제품 사양서 PDF</b> 내려받기 버튼을 기본으로 제공합니다. (완성: 상세 11종 — 고순도 질소 MSDS PDF 1종 · 제품 사양서 PDF 8종 · 예: <a href="spec/단독형-가스지지대-스탠드형-사양서.pdf" target="_blank" style="color:var(--red);font-weight:700">단독형 가스지지대 사양서 PDF ↗</a>)
+      <b>자료 다운로드 안내:</b> 가스 품목에는 <b>MSDS(물질안전보건자료) PDF</b>, 하드웨어·안전장비 품목에는 <b>제품 사양서 PDF</b> 내려받기 버튼을 제공합니다. 예: <a href="spec/단독형-가스지지대-스탠드형-사양서.pdf" target="_blank" style="color:var(--red);font-weight:700">단독형 가스지지대 사양서 PDF ↗</a>
     </div>
 
     <div class="sub-head" id="pkg-list">
@@ -1135,16 +1134,6 @@ ol.steps{grid-template-columns:1fr}
         <ul><li>맞춤 가스 용기 변환 어댑터 (CGA · JIS · DISS · DIN477 · BS341)</li><li>전체 목록 보기</li></ul>
       </a>
     </div>
-    <p class="fineprint">* 2026-12-24 카페24 상품 CSV에서 진열상태·판매상태 모두 Y인 상품 612종을 옮겼습니다. 기존 시범 상세 11종은 그대로 두고 나머지 601종을 같은 양식으로 자동 생성했습니다.</p>
-    <p class="fineprint">* 2026-12-29 45종을 추가했습니다(612 + 45 = 657종) — 신규 45종(대분류 201~206)은 전원 별도 견적 문의이며, 상세 페이지에서 1클릭 견적요청을 받습니다.</p>
-    <p class="fineprint">* 2026-12-29 1회차 30종을 추가했습니다(657 + 30 = 687종) — 신규 30종(대분류 207~210)은 전원 별도 견적 문의이며, 상세 페이지에서 1클릭 견적요청을 받습니다.</p>
-    <p class="fineprint">* 2026-12-29 세스 맞춤(단독) 라인으로 '맞춤 가스 용기 변환 어댑터' 1종을 추가했습니다(687 + 1 = 688종) — 대분류 211, 별도 견적 문의이며 상세 페이지에서 1클릭 견적요청을 받습니다.</p>
-    <p class="fineprint">* 2026-12-30 2회차 30종을 추가했습니다(688 + 30 = 718종) — 신규 30종(대분류 212~215)은 전원 별도 견적 문의이며, 상세 페이지에서 1클릭 견적요청을 받습니다.</p>
-    <p class="fineprint">* 2026-12-30 동위원소 전용관을 신설했습니다(718 + 12 = 730종) — 대분류 216, 안정동위원소 가스 10종 라인과 동위원소 전용(Isotope-Grade) 316L 저데드볼륨 다이어프램 조정기·밸브 어댑터·턴키 패키지 12종이며 전원 별도 견적 문의입니다.</p>
-    <p class="fineprint">* 2026-12-30 Hy-Lok 튜브 피팅 40종을 추가했습니다(730 + 40 = 770종) — 대분류 217, Hy-Lok 공식 코드(H-200TF 2020: CUA·CUR·CLA·CAL·CTA·CTR·CMC·CFC·CBMC·CAM·CBU·CFS·CN·CCA·CPA·ZCR) 기준 40종과 '품번 규칙·주문 전 3초 확인 가이드'를 신설했으며 전원 별도 견적 문의입니다.</p>
-    <p class="fineprint">* 2026-12-31 3회차 30종을 추가했습니다(770 + 30 = 800종) — 신규 30종(대분류 218~221)은 전원 별도 견적 문의이며, 상세 페이지에서 1클릭 견적요청을 받습니다.</p>
-    <p class="fineprint">* 2026-12-31 1차 핵심 47종을 추가했습니다(800 + 47 = 847종) — 신규 47종(대분류 222~227: 고순도 1·2단 조정기 8 · 반도체 UHP 조정기 9 · VCR 피팅 12 · 계장용 밸브 10 · 매니폴드·패널 5 · CGA·필터 3)은 전원 별도 견적 문의이고, 확정되지 않은 사양은 지어내지 않고 '별도 문의'로 표기했습니다.</p>
-    <p class="fineprint">* 2026-12-31 국산 초저온 액화가스용기(LGC) 8종을 추가했습니다(847 + 8 = 855종) — 신규 8종(대분류 228: 50L 컴팩트 · 90L 연구실(85~90L급) · 175L DLC · 175L VLC(자체 기화기) · 185L · 230/240L · 320L · 액세서리)은 전원 별도 견적 문의이고, Made in Korea · KGS 인증(KGS Code)이며, 국내 KGS 외 해외 인증(PED·DOT/ASME)은 보유하지 않아 목적지별 요건은 견적 시 확인합니다.</p>
   </div>
 </section>
 
@@ -1245,8 +1234,8 @@ ol.steps{grid-template-columns:1fr}
         <div><dt>현행 몰</dt><dd>기존 가스킹 <a href="https://가스킹.com" target="_blank" rel="noopener">https://가스킹.com</a> — 그대로 운영 중</dd></div>
       </dl>
     </div>
-    <p class="ftr-note">세보스페셜티가스 시범 프로토타입 · 라이브 아님 · 비공개 검토용 (noindex,nofollow) · 2026-12-26 제작 · 이 페이지의 가격·구성은 실제 판매 정보를 옮긴 시범안입니다.</p>
   </div>
 </footer>
+<script src="search.js" defer></script>
 </body>
 </html>

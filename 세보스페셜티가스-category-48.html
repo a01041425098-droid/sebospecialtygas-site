@@ -483,7 +483,6 @@ ol.steps{grid-template-columns:1fr}
 </style>
 </head>
 <body>
-<div class="demo-ribbon">세보스페셜티가스 시범 프로토타입 · <b>라이브 아님</b> · 비공개 검토용 (noindex,nofollow) · 2026-12-26</div>
 <header class="site-header">
   <div class="wrap">
     <div class="hdr">
@@ -491,8 +490,8 @@ ol.steps{grid-template-columns:1fr}
         <img class="logo-img" src="img/logo-se-official.png" alt="세보에너지 공식 로고">
         <span class="logo-text"><b>세보스페셜티가스</b><em>SEBO SPECIALTY GAS · (주)세보에너지</em></span>
       </a>
-      <form class="search" role="search" action="#search" onsubmit="return false">
-        <input type="search" placeholder="가스·실린더·조절기·피팅 검색 (예: 질소 3.4L)" aria-label="상품 검색">
+      <form class="search" role="search" action="search.html" method="get">
+        <input type="search" name="q" placeholder="가스·실린더·조절기·피팅 검색 (예: 질소 3.4L)" aria-label="상품 검색" autocomplete="off">
         <button type="submit">검색</button>
       </form>
       <a class="quote-btn" href="세보스페셜티가스-index.html#contact">견적·문의</a>
@@ -650,7 +649,6 @@ ol.steps{grid-template-columns:1fr}
         <div><dt>현행 몰</dt><dd>기존 가스킹 <a href="https://가스킹.com" target="_blank" rel="noopener">https://가스킹.com</a> — 그대로 운영 중</dd></div>
       </dl>
     </div>
-    <p class="ftr-note">세보스페셜티가스 시범 프로토타입 · 라이브 아님 · 비공개 검토용 (noindex,nofollow) · 2026-12-26 제작 · 이 페이지의 가격·구성은 실제 판매 정보를 옮긴 시범안입니다.</p>
   </div>
 </footer>
 
@@ -678,5 +676,6 @@ ol.steps{grid-template-columns:1fr}
   }
 })();
 </script>
+<script src="search.js" defer></script>
 </body>
 </html>
