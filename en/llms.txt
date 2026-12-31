@@ -105,6 +105,7 @@
 - How to choose a regulator for stable-isotope gases — https://sebospecialtygas.com/en/guides/choosing-a-regulator-for-isotope-gases/
 - CGA cylinder valve connections — what to check before ordering an adapter — https://sebospecialtygas.com/en/guides/cga-cylinder-valve-adapters/
 - Ordering stable-isotope and specialty gases from Korea — documents, licences and shipping review — https://sebospecialtygas.com/en/guides/ordering-stable-isotope-gases-internationally/
+- Gas cylinder size guide — 3.4 L to 46.7 L, height and diameter drawn to scale — https://sebospecialtygas.com/en/guide-cylinder-sizes.html
 
 ## Sitemap
 - https://sebospecialtygas.com/en/sitemap.xml
