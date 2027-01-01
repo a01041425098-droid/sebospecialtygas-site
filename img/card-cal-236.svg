@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="가스검지기·안전 교정 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+
+    <rect x="222" y="160" width="150" height="248" rx="26"/>
+    <rect x="252" y="196" width="90" height="70" rx="8"/>
+    <path d="M262 300 h70 M262 336 h46"/>
+    <path d="M297 160 v-30"/>
+    <circle cx="297" cy="112" r="18" stroke="#c8232c"/>
+    <path d="M384 260 q34 -14 60 -8 M384 300 q34 14 60 8 M384 340 q26 16 44 34" stroke="#c8232c" stroke-width="10"/>
+
+  </g>
+  <text x="300" y="500" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="38" font-weight="800" fill="#0f2a4d">가스검지기·안전 교정</text>
+  <text x="300" y="546" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="24" font-weight="600" fill="#5a6b7c">LEL·산소·독성·추적가스</text>
+  <text x="300" y="582" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="19" font-weight="700" fill="#c8232c">혼합가스·표준가스 전용관 · 236</text>
+</svg>

@@ -1,7 +1,7 @@
 # SEBO SPECIALTY GAS — Global English Catalogue
 
 > English catalogue of SEBO SPECIALTY GAS, the export brand of SAEBO ENERGY Co., Ltd., Daejeon, Republic of Korea.
-> 58 core items: 10 stable isotope gases, 12 isotope-grade regulators/adapters/turnkey packages, 3 rare gases, 9 research-grade gases, custom mixed gases, 15 316L fittings/valves/regulator and 8 Korean-made KGS-certified cryogenic liquid cylinders & accessories (50 L to 320 L).
+> 74 core items: 10 stable isotope gases, 12 isotope-grade regulators/adapters/turnkey packages, 3 rare gases, 9 research-grade gases, custom mixed gases, 16 non-toxic calibration gases (sales licence No. 2009-01), 15 316L fittings/valves/regulator and 8 Korean-made KGS-certified cryogenic liquid cylinders & accessories (50 L to 320 L).
 > Quotation only — no prices are published. Reply within one business day (KST). Open to search engines since 1 January 2027.
 
 ## Contact
@@ -26,6 +26,7 @@
 - Rare gases (Ne, Kr, Xe): https://sebospecialtygas.com/en/gases/rare-gases/
 - Research & high-purity gases: https://sebospecialtygas.com/en/gases/high-purity/
 - Custom mixed gases: https://sebospecialtygas.com/en/gases/custom-mixtures/
+- Calibration & specialty gas mixtures (16): https://sebospecialtygas.com/en/calibration-gases/
 - Fittings, valves & regulators: https://sebospecialtygas.com/en/fittings/
 - Cryogenic liquid gas cylinders (LGC) — Made in Korea, KGS-certified: https://sebospecialtygas.com/en/cryogenic-cylinders/
 - Guides: https://sebospecialtygas.com/en/guides/
@@ -100,6 +101,24 @@
 - 230 / 240 L Industrial Cryogenic Cylinder (Ø660 mm) — Ø660 × 1,220 mm · 240 L gross / 216 L net · DLC or VLC · LP · MP · HP — https://sebospecialtygas.com/en/cryogenic-cylinders/lgc-240-industrial-cryogenic-cylinder/
 - 320 L Heavy-Duty Cryogenic Cylinder — LP / MP / HP — Ø660 × 1,520 mm · 320 L gross / 288 L net · DLC or VLC · LP · MP · HP — https://sebospecialtygas.com/en/cryogenic-cylinders/lgc-320-heavy-duty-cryogenic-cylinder/
 - LGC Accessories & Cryogenic Safety Kit — Cryogenic hose · safety relief valve · rupture disc · level gauge · caster set — https://sebospecialtygas.com/en/cryogenic-cylinders/lgc-accessories-cryogenic-safety-kit/
+
+## Calibration & specialty gas mixtures (16)
+- CO₂ 5–10% in Air — Calibration Gas for CO₂ Monitors, Incubators and Cold Rooms — CO₂ 5–10% in Air · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/co2-air/
+- H₂ 2–10% in N₂ — Calibration Gas for Hydrogen Detectors and Leak Monitors — H₂ 2–10% in N₂ · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/h2-n2/
+- H₂ 5–15% in Ar — Shielding Gas Mixture for Austenitic Stainless TIG Welding — H₂ 5–15% in Ar · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/h2-ar/
+- Ar 80% / CO₂ 20% — MIG/MAG Shielding Gas for Carbon Steel — Ar 80% / CO₂ 20% · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/ar-co2-80-20/
+- H₂ 40% in He — GC-FID Fuel Gas — H₂ 40% in He · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/h2-40-he-fid/
+- He 70% / Ar 30% — Shielding Gas Mixture for Aluminium TIG Welding — He 70% / Ar 30% · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/he-ar-70-30/
+- CH₄ 50% in N₂ — LEL Testing, CNG and Natural Gas Simulation Standard — CH₄ 50% in N₂ · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/ch4-50-n2/
+- CO₂ + O₂ + N₂ Mixture — Controlled Atmosphere, Food MAP and Respiration Simulation — CO₂ + O₂ + N₂ · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/co2-o2-n2/
+- H₂ 7% + CO₂ 7% in N₂ — Fuel Cell, Biogas and Hydrogen Research Standard — H₂ 7% + CO₂ 7% in N₂ · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/h2-7-co2-7-n2/
+- CO₂ + H₂ Mixture — Syngas, Methanation and e-Fuel Research — CO₂ + H₂ · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/co2-h2/
+- Toluene (C₇H₈) in Air — VOC / BTEX Calibration Standard — Toluene (C₇H₈) in Air · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/toluene-air/
+- CH₄ 1–10% in Ar — Hydrocarbon Analysis and Flammability Standard — CH₄ 1–10% in Ar · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/ch4-ar/
+- Sulfur Hexafluoride (SF₆) 99.9–99.999% — Power Equipment, Switchgear and Semiconductor Use — SF₆ 99.9–99.999% · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/sf6/
+- Rare Gases — Neon (Ne), Krypton (Kr), Xenon (Xe) for Lasers, Lighting and Displays — Ne · Kr · Xe · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/rare-gases-ne-kr-xe/
+- Deuterium (D₂) — GC-MS, Research and Semiconductor Use — Deuterium (D₂) · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/deuterium-d2/
+- High-Purity O₂ · N₂ · Ar · He 5N/6N + Zero Air — GC Carrier, Purge and Zero Calibration — O₂ · N₂ · Ar · He 5N/6N + Zero Air · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/high-purity-5n-6n-zero-air/
 
 ## Guides
 - How to choose a regulator for stable-isotope gases — https://sebospecialtygas.com/en/guides/choosing-a-regulator-for-isotope-gases/

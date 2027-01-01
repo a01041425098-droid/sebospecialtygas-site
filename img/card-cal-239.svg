@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="연구·분석·호흡기·식품 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M250 180 v70 l-46 120 v70 h120 v-70 l-46 -120 v-70"/>
+    <path d="M204 360 h120" stroke="#c8232c" stroke-width="10"/>
+    <path d="M230 190 h60"/>
+    <rect x="360" y="250" width="110" height="150" rx="14"/>
+    <path d="M384 250 v-30 h62 v30"/>
+    <path d="M384 300 h62 M384 340 h62 M384 380 h44"/>
+    <path d="M360 190 q30 26 0 50 q30 26 0 50" stroke="#c8232c" stroke-width="9"/>
+
+  </g>
+  <text x="300" y="500" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="38" font-weight="800" fill="#0f2a4d">연구·분석·호흡기·식품</text>
+  <text x="300" y="546" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="24" font-weight="600" fill="#5a6b7c">GC 캐리어·제로에어·MAP</text>
+  <text x="300" y="582" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="19" font-weight="700" fill="#c8232c">혼합가스·표준가스 전용관 · 239</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="SSG-CAL-02 교정가스 실린더 규격 그림 (H₂ 2~10 % / N₂ Bal.)">
+  <rect width="800" height="800" fill="#ffffff"/>
+  <circle cx="400" cy="410" r="310" fill="#eef3f9"/>
+  <ellipse cx="400" cy="700" rx="190" ry="26" fill="#dbe6f1"/>
+  <!-- cylinder -->
+  <rect x="300" y="292" width="200" height="380" rx="30" fill="#f8fbfe" stroke="#0f2a4d" stroke-width="10"/>
+  <path d="M300 352 a100 52 0 0 1 200 0" fill="#e9f0f8" stroke="#0f2a4d" stroke-width="10"/>
+  <rect x="372" y="232" width="56" height="62" fill="#dbe6f1" stroke="#0f2a4d" stroke-width="8"/>
+  <rect x="344" y="196" width="112" height="44" rx="8" fill="#ffffff" stroke="#0f2a4d" stroke-width="8"/>
+  <rect x="366" y="156" width="68" height="44" rx="10" fill="#c8232c"/>
+  <!-- label -->
+  <rect x="322" y="392" width="156" height="160" rx="10" fill="#ffffff" stroke="#0f2a4d" stroke-width="5"/>
+  <rect x="322" y="392" width="156" height="26" rx="10" fill="#c8232c"/>
+  <text x="400" y="411" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="15" font-weight="800" fill="#ffffff">가연성</text>
+  <text x="400" y="470" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="23" font-weight="800" fill="#0f2a4d">H₂ 2~10 %</text>
+  <text x="400" y="506" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="19" font-weight="700" fill="#1b4477">N₂ Bal.</text>
+  <text x="400" y="536" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="15" font-weight="700" fill="#5a6b7c">SSG-CAL-02</text>
+  <!-- base ring -->
+  <rect x="300" y="640" width="200" height="32" rx="10" fill="#dbe6f1" stroke="#0f2a4d" stroke-width="8"/>
+  <text x="400" y="758" text-anchor="middle" font-family="'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif" font-size="22" font-weight="800" fill="#0f2a4d">세보스페셜티가스 · 교정가스</text>
+</svg>

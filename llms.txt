@@ -1,7 +1,7 @@
 # 세보스페셜티가스 (SEBO SPECIALTY GAS) — 국문 카탈로그 & 영문 /en/
 
 > (주)세보에너지(SAEBO ENERGY Co., Ltd., 1997년 설립 · 대전)가 운영하는 연구용 특수가스·고순도 가스·실린더·레귤레이터·밸브·피팅·안전장비 B2B 온라인 몰.
-> 국문 887종 · 47개 대분류, 영문 /en/ 58종. 2027-01-01 정식 오픈(검색·AI 색인 허용).
+> 국문 903종 · 53개 대분류, 영문 /en/ 74종. 2027-01-01 정식 오픈(검색·AI 색인 허용).
 > 가격은 게시하지 않으며 모든 품목은 `별도 견적 문의`입니다. 영업일 기준 1시간 회신(확정 견적은 별도) · 상시 재고품 당일·익일 출고 · 3일 도착 기준.
 
 ## Contact
@@ -22,16 +22,17 @@
 ## 허브 (국문)
 - 홈: https://sebospecialtygas.com/
 - 동위원소 전용관(안정동위원소 가스 + 전용 조정기·어댑터 패키지 12종): https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-%EB%8F%99%EC%9C%84%EC%9B%90%EC%86%8C-%EC%A0%84%EC%9A%A9%EA%B4%80.html
+- 혼합가스·표준가스 전용관(비독성 교정·혼합가스 16종 · 대분류 235~240 · 1병부터 1시간 견적): https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-%ED%98%BC%ED%95%A9%EA%B0%80%EC%8A%A4-%ED%91%9C%EC%A4%80%EA%B0%80%EC%8A%A4-%EC%A0%84%EC%9A%A9%EA%B4%80.html
 - Hy-Lok 튜브 피팅 가이드(공식 코드·품번 규칙, 40종): https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-Hy-Lok-%ED%8A%9C%EB%B8%8C%ED%94%BC%ED%8C%85-%EA%B0%80%EC%9D%B4%EB%93%9C.html
 - 고압가스 용기 규격 비교표(3.4L~46.7L): https://sebospecialtygas.com/guide-cylinder-sizes.html
 - 튜브 피팅 시공 주의사항(체결 1¼바퀴 등): https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-%ED%8A%9C%EB%B8%8C%ED%94%BC%ED%8C%85-%EC%8B%9C%EA%B3%B5-%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD.html
 - 유가 매입 안내(Buyback): https://sebospecialtygas.com/buyback/
-- 상품 검색(887종): https://sebospecialtygas.com/search.html
-- 전체 887종 목록(XML sitemap): https://sebospecialtygas.com/sitemap.xml
-- 전체 887종 풀카탈로그(품목명·URL 전량): https://sebospecialtygas.com/llms-full.txt
+- 상품 검색(903종): https://sebospecialtygas.com/search.html
+- 전체 903종 목록(XML sitemap): https://sebospecialtygas.com/sitemap.xml
+- 전체 903종 풀카탈로그(품목명·URL 전량): https://sebospecialtygas.com/llms-full.txt
 - 기계판독 인덱스(JSON): https://sebospecialtygas.com/search-index.json
 
-## 대분류 47개 (품목 수)
+## 대분류 53개 (품목 수)
 - 가스장비·조정기·안전 45종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-24.html
 - 연구용 가스 4종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-48.html
 - 가스·소모품 254종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-50.html
@@ -78,6 +79,12 @@
 - 산업용 보호구·누출 대응 소모품 9종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-232.html
 - 실험실 액체 취급·시료 보관 소모품 9종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-233.html
 - 맞춤 제작 가스 정제 패널 2종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-234.html
+- 01 대기환경·굴뚝 TMS 교정가스 1종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-235.html
+- 02 가스검지기·안전 교정 교정가스 1종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-236.html
+- 03 석유화학·정유·천연가스 교정가스 4종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-237.html
+- 04 반도체·레이저·조명 교정가스 2종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-238.html
+- 05 연구·분석·호흡기·식품 교정가스 5종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-239.html
+- 06 맞춤 혼합·용기·밸브 패키지 교정가스 3종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-240.html
 - GC·분석실 용도별 패키지 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-gc.html
 
 ## 대표 품목
@@ -92,15 +99,19 @@
 - [스웨즈락] Snoop 액체 누출 검지액 MS-SNOOP-8OZ (236ml) (leak-detector) — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-product-leak-detector.html
 - 벽걸이형 SUS 듀얼라인 가스 정제·수분 제거 패널 (맞춤 제작) / Wall-Mounted Dual-Line Gas Purification & Moisture Removal Panel (pnl-01) — https://sebospecialtygas.com/products/pnl-01.html
 - O₂ 4포트 SUS 매니폴드 패널 (맞춤 제작) / O₂ 4-Port SUS Manifold Panel (pnl-02) — https://sebospecialtygas.com/products/pnl-02.html
+- 교정가스 CO₂ 5~10 % / Air — CO₂ 모니터·인큐베이터·냉장고 교정용 (cal-01) — https://sebospecialtygas.com/products/cal-01.html
+- 교정가스 H₂ 2~10 % / N₂ — 수소 검지기·누설 감지기 교정용 (cal-02) — https://sebospecialtygas.com/products/cal-02.html
+- 혼합가스 H₂ 5~15 % / Ar — 스테인리스 TIG 용접·플라즈마 절단용 (cal-03) — https://sebospecialtygas.com/products/cal-03.html
+- 혼합가스 Ar 80 % / CO₂ 20 % — 탄소강 MIG·MAG 용접용 (cal-04) — https://sebospecialtygas.com/products/cal-04.html
 
-## 영문판 /en/ — 58종 (English catalogue)
+## 영문판 /en/ — 74종 (English catalogue)
 - English home: https://sebospecialtygas.com/en/
 - English llms.txt (full details): https://sebospecialtygas.com/en/llms.txt
 - English sitemap: https://sebospecialtygas.com/en/sitemap.xml
 - Sell to Us (buyback): https://sebospecialtygas.com/en/sell-to-us/
 - Cylinder size guide: https://sebospecialtygas.com/en/guide-cylinder-sizes.html
 
-### Stable isotope gases (10), isotope-grade handling (12), rare/research/mixed gases (13), fittings/valves/regulators (15), cryogenic cylinders (8)
+### Stable isotope gases (10), isotope-grade handling (12), rare/research/mixed gases (13), calibration & specialty gas mixtures (16), fittings/valves/regulators (15), cryogenic cylinders (8)
 - Carbon-13 Dioxide (¹³CO₂) — CAS 1111-72-4 · 99 atom% ¹³C · 1 L · 3.4 L · 10 L — https://sebospecialtygas.com/en/isotopes/13co2/
 - Oxygen-18 (¹⁸O₂) — CAS 32767-18-3 · 97–99 atom% ¹⁸O · 1 L · 3.4 L · 10 L — https://sebospecialtygas.com/en/isotopes/18o2/
 - Nitrogen-15 (¹⁵N₂) — CAS 29817-79-6 · 98 atom% ¹⁵N · 0.1–5 L · 10 L — https://sebospecialtygas.com/en/isotopes/15n2/
@@ -159,6 +170,23 @@
 - 230 / 240 L Industrial Cryogenic Cylinder (Ø660 mm) — Ø660 × 1,220 mm · 240 L gross / 216 L net · DLC or VLC · LP · MP · HP — https://sebospecialtygas.com/en/cryogenic-cylinders/lgc-240-industrial-cryogenic-cylinder/
 - 320 L Heavy-Duty Cryogenic Cylinder — LP / MP / HP — Ø660 × 1,520 mm · 320 L gross / 288 L net · DLC or VLC · LP · MP · HP — https://sebospecialtygas.com/en/cryogenic-cylinders/lgc-320-heavy-duty-cryogenic-cylinder/
 - LGC Accessories & Cryogenic Safety Kit — Cryogenic hose · safety relief valve · rupture disc · level gauge · caster set — https://sebospecialtygas.com/en/cryogenic-cylinders/lgc-accessories-cryogenic-safety-kit/
+### Calibration & specialty gas mixtures (16)
+- CO₂ 5–10% in Air — Calibration Gas for CO₂ Monitors, Incubators and Cold Rooms — CO₂ 5–10% in Air · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/co2-air/
+- H₂ 2–10% in N₂ — Calibration Gas for Hydrogen Detectors and Leak Monitors — H₂ 2–10% in N₂ · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/h2-n2/
+- H₂ 5–15% in Ar — Shielding Gas Mixture for Austenitic Stainless TIG Welding — H₂ 5–15% in Ar · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/h2-ar/
+- Ar 80% / CO₂ 20% — MIG/MAG Shielding Gas for Carbon Steel — Ar 80% / CO₂ 20% · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/ar-co2-80-20/
+- H₂ 40% in He — GC-FID Fuel Gas — H₂ 40% in He · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/h2-40-he-fid/
+- He 70% / Ar 30% — Shielding Gas Mixture for Aluminium TIG Welding — He 70% / Ar 30% · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/he-ar-70-30/
+- CH₄ 50% in N₂ — LEL Testing, CNG and Natural Gas Simulation Standard — CH₄ 50% in N₂ · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/ch4-50-n2/
+- CO₂ + O₂ + N₂ Mixture — Controlled Atmosphere, Food MAP and Respiration Simulation — CO₂ + O₂ + N₂ · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/co2-o2-n2/
+- H₂ 7% + CO₂ 7% in N₂ — Fuel Cell, Biogas and Hydrogen Research Standard — H₂ 7% + CO₂ 7% in N₂ · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/h2-7-co2-7-n2/
+- CO₂ + H₂ Mixture — Syngas, Methanation and e-Fuel Research — CO₂ + H₂ · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/co2-h2/
+- Toluene (C₇H₈) in Air — VOC / BTEX Calibration Standard — Toluene (C₇H₈) in Air · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/toluene-air/
+- CH₄ 1–10% in Ar — Hydrocarbon Analysis and Flammability Standard — CH₄ 1–10% in Ar · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/ch4-ar/
+- Sulfur Hexafluoride (SF₆) 99.9–99.999% — Power Equipment, Switchgear and Semiconductor Use — SF₆ 99.9–99.999% · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/sf6/
+- Rare Gases — Neon (Ne), Krypton (Kr), Xenon (Xe) for Lasers, Lighting and Displays — Ne · Kr · Xe · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/rare-gases-ne-kr-xe/
+- Deuterium (D₂) — GC-MS, Research and Semiconductor Use — Deuterium (D₂) · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/deuterium-d2/
+- High-Purity O₂ · N₂ · Ar · He 5N/6N + Zero Air — GC Carrier, Purge and Zero Calibration — O₂ · N₂ · Ar · He 5N/6N + Zero Air · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/high-purity-5n-6n-zero-air/
 
 ## Sitemap
 - https://sebospecialtygas.com/sitemap.xml
