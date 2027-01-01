@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="실험실 시료 준비·건조·보관 소모품 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M140 300 h160 a22 22 0 0 1 22 22 v70 a40 40 0 0 1 -40 40 h-124 a40 40 0 0 1 -40 -40 v-70 a22 22 0 0 1 22 -22z"/>
+    <path d="M300 300 l60 -130"/>
+    <path d="M330 180 l34 16"/>
+    <rect x="390" y="230" width="70" height="150" rx="12"/>
+    <path d="M400 230 v-24 h50 v24"/>
+    <path d="M400 300 h50" stroke="#c8232c" stroke-width="10"/>
+    <path d="M410 340 h30"/>
+    <rect x="480" y="250" width="60" height="130" rx="8"/>
+    <path d="M490 290 h40 M490 320 h30"/>
+  </g>
+  <text x="300" y="492" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="36" font-weight="800" fill="#0f2a4d">시료 준비·건조·보관</text>
+  <text x="300" y="540" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="25" font-weight="600" fill="#5a6b7c">마노 유발 · 건조 트레이 · 라벨</text>
+</svg>

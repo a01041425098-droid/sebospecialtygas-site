@@ -1,9 +1,9 @@
-# 세보스페셜티가스 — 전체 카탈로그 (국문 905종 + 영문 74종)
+# 세보스페셜티가스 — 전체 카탈로그 (국문 935종 + 영문 74종)
 
 > 세보스페셜티가스(SEBO SPECIALTY GAS, (주)세보에너지) 전체 품목 목록입니다. 모든 품목 가격은 `별도 견적 문의`이며 게시하지 않습니다. 문의 1522-1506 · a01041425098@gmail.com · 대전광역시 대덕구 벚꽃길 116-1.
 > 요약 인덱스는 https://sebospecialtygas.com/llms.txt, 전체 URL 목록은 https://sebospecialtygas.com/sitemap.xml 을 참조하세요.
 
-## 국문 905종 — 대분류별 전체 목록
+## 국문 935종 — 대분류별 전체 목록
 
 ### 가스장비·조정기·안전 45종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-24.html
 - 챔버전용 고무패킹 세트 (P00000FZ) — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-product-P00000FZ.html
@@ -928,23 +928,35 @@
 - 320L 대용량 초저온 액화가스용기 — Ø660 × 1,520 mm · LP·MP·HP (lgc-07) — https://sebospecialtygas.com/products/lgc-07.html
 - 초저온 용기 액세서리·안전 키트 — 이송호스·안전밸브·파열판·레벨게이지·바퀴 세트 (lgc-08) — https://sebospecialtygas.com/products/lgc-08.html
 
-### 데이터센터 액침·수랭식 냉각 배관·퀵커플링 5종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-229.html
+### 데이터센터 액침·수랭식 냉각 배관·퀵커플링 10종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-229.html
 - 316L 스테인리스 무누수 퀵커플링 (UQD) / 316L Stainless Leak-Free Quick Disconnect (UQD) (30d4-01) — https://sebospecialtygas.com/products/30d4-01.html
 - 316L 스테인리스 냉각수 분배 매니폴드 (Rack Manifold) / 316L Stainless Coolant Distribution Manifold (30d4-02) — https://sebospecialtygas.com/products/30d4-02.html
 - 316L 스테인리스 냉각 배관 튜브 (Seamless Tube) / 316L Stainless Seamless Cooling Tube (30d4-03) — https://sebospecialtygas.com/products/30d4-03.html
 - 냉각 루프 누수 감지 로프 센서 (Leak Detection Rope) / Coolant Leak Detection Rope Sensor (30d4-04) — https://sebospecialtygas.com/products/30d4-04.html
 - 누수 감지 컨트롤러 (Leak Detection Controller) / Leak Detection Controller (30d4-05) — https://sebospecialtygas.com/products/30d4-05.html
+- 316L 스테인리스 블라인드메이트 무누수 퀵커플링 (UQDB) / 316L Stainless Blind-Mate Quick Disconnect (UQDB) (30d5-01) — https://sebospecialtygas.com/products/30d5-01.html
+- 316L 스테인리스 궤도 용접 배관 피팅 (Orbital Weld Fittings) / 316L Stainless Orbital Weld Pipe Fittings (30d5-02) — https://sebospecialtygas.com/products/30d5-02.html
+- 316L 스테인리스 인라인 Y형 스트레이너 (Y-Strainer) / 316L Stainless Inline Y-Strainer (30d5-03) — https://sebospecialtygas.com/products/30d5-03.html
+- 누수 감지 포인트 센서 (Spot Leak Sensor) / Spot Leak Detection Sensor (30d5-04) — https://sebospecialtygas.com/products/30d5-04.html
+- 누수 감지 로프 고정·종단 키트 (Leak Rope Accessory Kit) / Leak Detection Rope Mounting & Termination Kit (30d5-05) — https://sebospecialtygas.com/products/30d5-05.html
 
-### 소형 칠러·열교환기·냉각수 관리 소모품 4종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-230.html
+### 소형 칠러·열교환기·냉각수 관리 소모품 8종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-230.html
 - 소형 공랭식 칠러 (Recirculating Chiller) / Compact Air-Cooled Recirculating Chiller (30d4-06) — https://sebospecialtygas.com/products/30d4-06.html
 - 브레이즈드 플레이트 열교환기 (Brazed Plate Heat Exchanger) / Brazed Plate Heat Exchanger (BPHE) (30d4-07) — https://sebospecialtygas.com/products/30d4-07.html
 - 냉각수 인라인 필터 하우징·카트리지 (Coolant Filter) / Coolant Inline Filter Housing & Cartridge (30d4-08) — https://sebospecialtygas.com/products/30d4-08.html
 - 부동액·글리콜 농도 굴절계 (Antifreeze Refractometer) / Antifreeze & Glycol Refractometer (ATC) (30d4-09) — https://sebospecialtygas.com/products/30d4-09.html
+- 소형 랙형 냉각수 분배 유닛 (In-Rack CDU) / Rack-Mounted Coolant Distribution Unit (CDU) (30d5-06) — https://sebospecialtygas.com/products/30d5-06.html
+- 냉각수 부식방지·스케일 억제 첨가제 (Coolant Corrosion Inhibitor) / Coolant Corrosion Inhibitor & Scale Control Additive (30d5-07) — https://sebospecialtygas.com/products/30d5-07.html
+- 냉각수 pH·전도도 측정기 (Coolant Quality Meter) / Portable Coolant pH & Conductivity Meter (30d5-08) — https://sebospecialtygas.com/products/30d5-08.html
+- 316L 스테인리스 다이어프램 팽창탱크 (Diaphragm Expansion Tank) / 316L Stainless Diaphragm Expansion Tank (30d5-09) — https://sebospecialtygas.com/products/30d5-09.html
 
-### UPS 배터리실 N₂ 퍼지·리크테스트 부속 3종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-231.html
+### UPS 배터리실 N₂ 퍼지·리크테스트 부속 6종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-231.html
 - 질소(N₂) 퍼지 레귤레이터·플로미터 (Purge Regulator & Flowmeter) / Nitrogen Purge Regulator & Flowmeter (30d4-10) — https://sebospecialtygas.com/products/30d4-10.html
 - 산소결핍 경보 모니터 (Oxygen Deficiency Monitor) / Fixed Oxygen Deficiency Monitor & Alarm (30d4-11) — https://sebospecialtygas.com/products/30d4-11.html
 - 디지털 압력 데이터로깅 게이지 (Pressure Data Logger) / Digital Pressure Data Logging Gauge (30d4-12) — https://sebospecialtygas.com/products/30d4-12.html
+- 배터리 전해액 비중계 (Battery Electrolyte Refractometer) / Battery Electrolyte Refractometer (Hydrometer) (30d5-10) — https://sebospecialtygas.com/products/30d5-10.html
+- 질소(N₂) 퍼지 솔레노이드 밸브·타이머 (Purge Solenoid Valve & Timer) / Nitrogen Purge Solenoid Valve & Timer Controller (30d5-11) — https://sebospecialtygas.com/products/30d5-11.html
+- 수동 압력 감쇠 리크테스트 키트 (Pressure Decay Leak Test Kit) / Manual Pressure Decay Leak Test Kit (30d5-12) — https://sebospecialtygas.com/products/30d5-12.html
 
 ### 산업용 보호구·누출 대응 소모품 9종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-232.html
 - 3M 6001 유기증기용 정화통 (Organic Vapor Cartridge) / 3M 6001 Organic Vapor Cartridge (30d4-13) — https://sebospecialtygas.com/products/30d4-13.html
@@ -1001,6 +1013,28 @@
 - 혼합가스 H₂ 5~15 % / Ar — 스테인리스 TIG 용접·플라즈마 절단용 (cal-03) — https://sebospecialtygas.com/products/cal-03.html
 - 혼합가스 Ar 80 % / CO₂ 20 % — 탄소강 MIG·MAG 용접용 (cal-04) — https://sebospecialtygas.com/products/cal-04.html
 - 혼합가스 He 70 % / Ar 30 % — 알루미늄 TIG 용접용 (cal-06) — https://sebospecialtygas.com/products/cal-06.html
+
+### 실험실 세정·소독·멸균 소모품 9종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-241.html
+- 70% IPA 일회용 알코올 패드 (70% IPA Prep Pad) / 70% Isopropyl Alcohol Prep Pad (30d5-13) — https://sebospecialtygas.com/products/30d5-13.html
+- 실험대 표면 소독제 70% IPA 스프레이 (Surface Disinfectant Spray) / 70% Isopropyl Alcohol Surface Disinfectant Spray (30d5-14) — https://sebospecialtygas.com/products/30d5-14.html
+- 오토클레이브 자가 접착 멸균 포장 파우치 (Sterilization Pouch) / Self-Sealing Sterilization Pouch (30d5-15) — https://sebospecialtygas.com/products/30d5-15.html
+- 오토클레이브 멸균 인디케이터 테이프 (Sterilization Indicator Tape) / Autoclave Sterilization Indicator Tape (30d5-16) — https://sebospecialtygas.com/products/30d5-16.html
+- 오토클레이브 화학식 멸균 인디케이터 스트립 (Chemical Indicator Strip) / Autoclave Chemical Indicator Strip (30d5-17) — https://sebospecialtygas.com/products/30d5-17.html
+- 실험실 유리기구 중성 세정제 (Glassware Detergent) / Neutral Laboratory Glassware Detergent (30d5-18) — https://sebospecialtygas.com/products/30d5-18.html
+- 초음파 세척기용 세정제 농축액 (Ultrasonic Cleaner Solution) / Ultrasonic Cleaner Concentrated Solution (30d5-19) — https://sebospecialtygas.com/products/30d5-19.html
+- 실험실 유리기구 세척 브러시 세트 (Laboratory Brush Set) / Laboratory Glassware Brush Set (30d5-20) — https://sebospecialtygas.com/products/30d5-20.html
+- 스테인리스 멸균 트레이 (Stainless Sterilization Tray) / Stainless Sterilization Tray with Lid (30d5-21) — https://sebospecialtygas.com/products/30d5-21.html
+
+### 실험실 시료 준비·건조·보관 소모품 9종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-242.html
+- 마노 유발·유발봉 (Agate Mortar & Pestle) / Agate Mortar and Pestle (30d5-22) — https://sebospecialtygas.com/products/30d5-22.html
+- 인디케이터 실리카겔 건조제 (Indicating Silica Gel Desiccant) / Indicating Silica Gel Desiccant (30d5-23) — https://sebospecialtygas.com/products/30d5-23.html
+- 스테인리스 건조 트레이 (Stainless Drying Tray) / Stainless Steel Drying Tray (30d5-24) — https://sebospecialtygas.com/products/30d5-24.html
+- 일회용 멸균 스토머 백 (Stomacher Bag) / Sterile Stomacher Bag (30d5-25) — https://sebospecialtygas.com/products/30d5-25.html
+- 유리섬유 멤브레인 필터 (Glass Fiber Filter) / Glass Fiber Membrane Filter (30d5-26) — https://sebospecialtygas.com/products/30d5-26.html
+- 스테인리스 약수저·스패출러 세트 (Lab Spoon & Spatula Set) / Stainless Lab Spoon & Spatula Set (30d5-27) — https://sebospecialtygas.com/products/30d5-27.html
+- 실험실 핀셋 세트 (Lab Forceps Set) / Laboratory Forceps Set (30d5-28) — https://sebospecialtygas.com/products/30d5-28.html
+- 실험실 방수 라벨 (Waterproof Lab Label) / Waterproof Laboratory Label (30d5-29) — https://sebospecialtygas.com/products/30d5-29.html
+- 크라이오 보관 상자 (Cryo Storage Box) / Cryo Storage Box (30d5-30) — https://sebospecialtygas.com/products/30d5-30.html
 
 ### GC·분석실 용도별 패키지 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-gc.html
 - [원스톱 패키지] 고순도 질소(N₂ 99.999% · 5N) 3.4L 풀세트 (731) — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-product-731-%EC%A7%88%EC%86%8C3.4L.html

@@ -1,7 +1,7 @@
 # 세보스페셜티가스 (SEBO SPECIALTY GAS) — 국문 카탈로그 & 영문 /en/
 
 > (주)세보에너지(SAEBO ENERGY Co., Ltd., 1997년 설립 · 대전)가 운영하는 연구용 특수가스·고순도 가스·실린더·레귤레이터·밸브·피팅·안전장비 B2B 온라인 몰.
-> 국문 905종 · 53개 대분류, 영문 /en/ 74종. 2027-01-01 정식 오픈(검색·AI 색인 허용).
+> 국문 935종 · 55개 대분류, 영문 /en/ 74종. 2027-01-01 정식 오픈(검색·AI 색인 허용).
 > 가격은 게시하지 않으며 모든 품목은 `별도 견적 문의`입니다. 영업일 기준 1시간 회신(확정 견적은 별도) · 상시 재고품 당일·익일 출고 · 3일 도착 기준.
 
 ## Contact
@@ -29,12 +29,12 @@
 - 초저온 액화가스용기(LGC) 50~320L 선택 가이드(VLC·DLC·LP·MP·IP·HP·안전밸브): https://sebospecialtygas.com/guides/lgc-cryogenic-cylinders/
 - 튜브 피팅 시공 주의사항(체결 1¼바퀴 등): https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-%ED%8A%9C%EB%B8%8C%ED%94%BC%ED%8C%85-%EC%8B%9C%EA%B3%B5-%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD.html
 - 유가 매입 안내(Buyback): https://sebospecialtygas.com/buyback/
-- 상품 검색(905종): https://sebospecialtygas.com/search.html
-- 전체 905종 목록(XML sitemap): https://sebospecialtygas.com/sitemap.xml
-- 전체 905종 풀카탈로그(품목명·URL 전량): https://sebospecialtygas.com/llms-full.txt
+- 상품 검색(935종): https://sebospecialtygas.com/search.html
+- 전체 935종 목록(XML sitemap): https://sebospecialtygas.com/sitemap.xml
+- 전체 935종 풀카탈로그(품목명·URL 전량): https://sebospecialtygas.com/llms-full.txt
 - 기계판독 인덱스(JSON): https://sebospecialtygas.com/search-index.json
 
-## 대분류 53개 (품목 수)
+## 대분류 55개 (품목 수)
 - 가스장비·조정기·안전 45종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-24.html
 - 연구용 가스 4종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-48.html
 - 가스·소모품 254종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-50.html
@@ -75,9 +75,9 @@
 - 매니폴드·체인지오버·퍼지 패널 5종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-226.html
 - CGA 커넥터·가스 필터 3종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-227.html
 - 국산 초저온 액화가스용기 (LGC) 8종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-228.html
-- 데이터센터 액침·수랭식 냉각 배관·퀵커플링 5종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-229.html
-- 소형 칠러·열교환기·냉각수 관리 소모품 4종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-230.html
-- UPS 배터리실 N₂ 퍼지·리크테스트 부속 3종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-231.html
+- 데이터센터 액침·수랭식 냉각 배관·퀵커플링 10종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-229.html
+- 소형 칠러·열교환기·냉각수 관리 소모품 8종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-230.html
+- UPS 배터리실 N₂ 퍼지·리크테스트 부속 6종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-231.html
 - 산업용 보호구·누출 대응 소모품 9종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-232.html
 - 실험실 액체 취급·시료 보관 소모품 9종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-233.html
 - 맞춤 제작 가스 정제 패널 4종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-234.html
@@ -87,6 +87,8 @@
 - 04 반도체·레이저·조명 교정가스 2종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-238.html
 - 05 연구·분석·호흡기·식품 교정가스 5종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-239.html
 - 06 맞춤 혼합·용기·밸브 패키지 교정가스 3종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-240.html
+- 실험실 세정·소독·멸균 소모품 9종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-241.html
+- 실험실 시료 준비·건조·보관 소모품 9종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-242.html
 - GC·분석실 용도별 패키지 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-gc.html
 
 ## 대표 품목

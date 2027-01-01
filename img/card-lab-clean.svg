@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="실험실 세정·소독·멸균 소모품 그림">
+  <rect width="600" height="600" fill="#f3f7fb"/>
+  <g fill="none" stroke="#0f2a4d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M170 180 v70 l-26 110 v90 h96 v-90 l-26 -110 v-70"/>
+    <path d="M144 340 h102" stroke="#c8232c" stroke-width="10"/>
+    <path d="M185 180 h50"/>
+    <rect x="300" y="230" width="120" height="190" rx="12"/>
+    <path d="M300 300 h120" stroke="#c8232c" stroke-width="10"/>
+    <path d="M330 230 v-40 h60 v40"/>
+    <path d="M345 370 h30 M360 355 v30"/>
+    <circle cx="470" cy="250" r="44"/>
+    <path d="M452 250 l14 14 l24 -28" stroke="#c8232c" stroke-width="10"/>
+  </g>
+  <text x="300" y="492" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="36" font-weight="800" fill="#0f2a4d">실험실 세정·소독·멸균</text>
+  <text x="300" y="540" text-anchor="middle" font-family="'Noto Sans KR','Malgun Gothic',sans-serif" font-size="25" font-weight="600" fill="#5a6b7c">IPA · 멸균 파우치 · 인디케이터</text>
+</svg>
