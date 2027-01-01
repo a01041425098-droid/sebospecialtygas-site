@@ -1,9 +1,9 @@
-# 세보스페셜티가스 — 전체 카탈로그 (국문 903종 + 영문 74종)
+# 세보스페셜티가스 — 전체 카탈로그 (국문 905종 + 영문 74종)
 
 > 세보스페셜티가스(SEBO SPECIALTY GAS, (주)세보에너지) 전체 품목 목록입니다. 모든 품목 가격은 `별도 견적 문의`이며 게시하지 않습니다. 문의 1522-1506 · a01041425098@gmail.com · 대전광역시 대덕구 벚꽃길 116-1.
 > 요약 인덱스는 https://sebospecialtygas.com/llms.txt, 전체 URL 목록은 https://sebospecialtygas.com/sitemap.xml 을 참조하세요.
 
-## 국문 903종 — 대분류별 전체 목록
+## 국문 905종 — 대분류별 전체 목록
 
 ### 가스장비·조정기·안전 45종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-24.html
 - 챔버전용 고무패킹 세트 (P00000FZ) — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-product-P00000FZ.html
@@ -968,9 +968,11 @@
 - 실리콘 튜빙 (Silicone Tubing) / Silicone Tubing (30d4-29) — https://sebospecialtygas.com/products/30d4-29.html
 - 유리 분액깔때기 (Separatory Funnel) / Glass Separatory Funnel (30d4-30) — https://sebospecialtygas.com/products/30d4-30.html
 
-### 맞춤 제작 가스 정제 패널 2종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-234.html
+### 맞춤 제작 가스 정제 패널 4종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-234.html
 - 벽걸이형 SUS 듀얼라인 가스 정제·수분 제거 패널 (맞춤 제작) / Wall-Mounted Dual-Line Gas Purification & Moisture Removal Panel (pnl-01) — https://sebospecialtygas.com/products/pnl-01.html
 - O₂ 4포트 SUS 매니폴드 패널 (맞춤 제작) / O₂ 4-Port SUS Manifold Panel (pnl-02) — https://sebospecialtygas.com/products/pnl-02.html
+- 4연 매니폴드 패널 & 인출포트 (맞춤 제작) / 4-Port Manifold Panel & Outlet Port (pnl-03) — https://sebospecialtygas.com/products/pnl-03.html
+- H₂·Mix·N₂ 가열·정제 스위칭 패널 & 1라인 컴팩트 (맞춤 제작) / H₂·Mix·N₂ Heating & Purification Switching Panel & 1-Line Compact Panel (pnl-04) — https://sebospecialtygas.com/products/pnl-04.html
 
 ### 01 대기환경·굴뚝 TMS 교정가스 1종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-235.html
 - 교정가스 톨루엔(C₇H₈) / Air — VOC·BTEX 표준·검지기 교정용 (cal-11) — https://sebospecialtygas.com/products/cal-11.html

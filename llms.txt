@@ -1,7 +1,7 @@
 # 세보스페셜티가스 (SEBO SPECIALTY GAS) — 국문 카탈로그 & 영문 /en/
 
 > (주)세보에너지(SAEBO ENERGY Co., Ltd., 1997년 설립 · 대전)가 운영하는 연구용 특수가스·고순도 가스·실린더·레귤레이터·밸브·피팅·안전장비 B2B 온라인 몰.
-> 국문 903종 · 53개 대분류, 영문 /en/ 74종. 2027-01-01 정식 오픈(검색·AI 색인 허용).
+> 국문 905종 · 53개 대분류, 영문 /en/ 74종. 2027-01-01 정식 오픈(검색·AI 색인 허용).
 > 가격은 게시하지 않으며 모든 품목은 `별도 견적 문의`입니다. 영업일 기준 1시간 회신(확정 견적은 별도) · 상시 재고품 당일·익일 출고 · 3일 도착 기준.
 
 ## Contact
@@ -27,9 +27,9 @@
 - 고압가스 용기 규격 비교표(3.4L~46.7L): https://sebospecialtygas.com/guide-cylinder-sizes.html
 - 튜브 피팅 시공 주의사항(체결 1¼바퀴 등): https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-%ED%8A%9C%EB%B8%8C%ED%94%BC%ED%8C%85-%EC%8B%9C%EA%B3%B5-%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD.html
 - 유가 매입 안내(Buyback): https://sebospecialtygas.com/buyback/
-- 상품 검색(903종): https://sebospecialtygas.com/search.html
-- 전체 903종 목록(XML sitemap): https://sebospecialtygas.com/sitemap.xml
-- 전체 903종 풀카탈로그(품목명·URL 전량): https://sebospecialtygas.com/llms-full.txt
+- 상품 검색(905종): https://sebospecialtygas.com/search.html
+- 전체 905종 목록(XML sitemap): https://sebospecialtygas.com/sitemap.xml
+- 전체 905종 풀카탈로그(품목명·URL 전량): https://sebospecialtygas.com/llms-full.txt
 - 기계판독 인덱스(JSON): https://sebospecialtygas.com/search-index.json
 
 ## 대분류 53개 (품목 수)
@@ -78,7 +78,7 @@
 - UPS 배터리실 N₂ 퍼지·리크테스트 부속 3종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-231.html
 - 산업용 보호구·누출 대응 소모품 9종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-232.html
 - 실험실 액체 취급·시료 보관 소모품 9종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-233.html
-- 맞춤 제작 가스 정제 패널 2종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-234.html
+- 맞춤 제작 가스 정제 패널 4종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-234.html
 - 01 대기환경·굴뚝 TMS 교정가스 1종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-235.html
 - 02 가스검지기·안전 교정 교정가스 1종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-236.html
 - 03 석유화학·정유·천연가스 교정가스 4종 — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-category-237.html
@@ -99,6 +99,8 @@
 - [스웨즈락] Snoop 액체 누출 검지액 MS-SNOOP-8OZ (236ml) (leak-detector) — https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-product-leak-detector.html
 - 벽걸이형 SUS 듀얼라인 가스 정제·수분 제거 패널 (맞춤 제작) / Wall-Mounted Dual-Line Gas Purification & Moisture Removal Panel (pnl-01) — https://sebospecialtygas.com/products/pnl-01.html
 - O₂ 4포트 SUS 매니폴드 패널 (맞춤 제작) / O₂ 4-Port SUS Manifold Panel (pnl-02) — https://sebospecialtygas.com/products/pnl-02.html
+- 4연 매니폴드 패널 & 인출포트 (맞춤 제작) / 4-Port Manifold Panel & Outlet Port (pnl-03) — https://sebospecialtygas.com/products/pnl-03.html
+- H₂·Mix·N₂ 가열·정제 스위칭 패널 & 1라인 컴팩트 (맞춤 제작) / H₂·Mix·N₂ Heating & Purification Switching Panel & 1-Line Compact Panel (pnl-04) — https://sebospecialtygas.com/products/pnl-04.html
 - 교정가스 CO₂ 5~10 % / Air — CO₂ 모니터·인큐베이터·냉장고 교정용 (cal-01) — https://sebospecialtygas.com/products/cal-01.html
 - 교정가스 H₂ 2~10 % / N₂ — 수소 검지기·누설 감지기 교정용 (cal-02) — https://sebospecialtygas.com/products/cal-02.html
 - 혼합가스 H₂ 5~15 % / Ar — 스테인리스 TIG 용접·플라즈마 절단용 (cal-03) — https://sebospecialtygas.com/products/cal-03.html
