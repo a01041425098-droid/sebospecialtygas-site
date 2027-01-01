@@ -1,4 +1,41 @@
-# 세보스페셜티가스 시범 프로토타입 — 비공개 검토용 (2026-12-26)
-# 공개 전환(가스킹.com 주소 전환) 때 이 파일을 'Allow: /' + Sitemap 줄로 교체합니다.
+# 세보스페셜티가스 (SEBO SPECIALTY GAS) — https://sebospecialtygas.com
+# 2027-01-01 신년 정식 오픈 — 검색·AI 색인 허용 (전 페이지 index,follow)
+
 User-agent: *
-Disallow: /
+Allow: /
+
+User-agent: Yeti
+Allow: /
+User-agent: Googlebot
+Allow: /
+User-agent: bingbot
+Allow: /
+User-agent: Daumoa
+Allow: /
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: meta-externalagent
+Allow: /
+User-agent: CCBot
+Allow: /
+User-agent: Amazonbot
+Allow: /
+
+Sitemap: https://sebospecialtygas.com/sitemap.xml
+Sitemap: https://sebospecialtygas.com/en/sitemap.xml
