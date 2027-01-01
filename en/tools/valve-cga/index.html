@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>Cylinder Valve Thread &amp; CGA Connection Finder — RH/LH, KS B 6214, CGA V-1 | SEBO SPECIALTY GAS</title>
+<meta name="description" content="Find the valve thread direction (right-hand RH or left-hand LH), Korean KS connection (KS B 6214·6215) and US CGA number for oxygen, nitrogen, argon, helium, carbon dioxide, hydrogen, acetylene, methane, air, ammonia, hydrogen chloride and nitrous oxide. Free, no sign-up.">
+<link rel="canonical" href="https://sebospecialtygas.com/en/tools/valve-cga/">
+<link rel="alternate" hreflang="ko" href="https://sebospecialtygas.com/tools/valve-cga/">
+<link rel="alternate" hreflang="en" href="https://sebospecialtygas.com/en/tools/valve-cga/">
+<link rel="alternate" hreflang="x-default" href="https://sebospecialtygas.com/tools/valve-cga/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SEBO SPECIALTY GAS">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Cylinder Valve Thread &amp; CGA Connection Finder — RH/LH, KS B 6214, CGA V-1 | SEBO SPECIALTY GAS">
+<meta property="og:description" content="Find the valve thread direction (right-hand RH or left-hand LH), Korean KS connection (KS B 6214·6215) and US CGA number for oxygen, nitrogen, argon, helium, carbon dioxide, hydrogen, acetylene, methane, air, ammonia, hydrogen chloride and nitrous oxide. Free, no sign-up.">
+<meta property="og:url" content="https://sebospecialtygas.com/en/tools/valve-cga/">
+<link rel="stylesheet" href="../../assets/en.css">
+<style>
+/* Free mini calculators (2027-01-02) */
+.calc-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 16px;margin:14px 0 0}
+.calc-quick{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 14px}
+.calc-quick .q-label{font-size:12.5px;font-weight:700;color:var(--muted);letter-spacing:.02em}
+.qbtn{appearance:none;border:1px solid #b8c9cf;background:#f2f8f8;color:var(--accent);font-size:13.5px;font-weight:600;border-radius:999px;padding:7px 13px;cursor:pointer;line-height:1.2}
+.qbtn:hover,.qbtn:focus-visible{background:var(--accent);border-color:var(--accent);color:#fff;outline:none}
+.unit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.unit-field,.calc-label{display:flex;flex-direction:column;gap:5px;font-size:13.5px;font-weight:600;color:var(--ink-2);min-width:0}
+.unit-field em{font-style:normal;font-weight:400;color:var(--muted);font-size:11.5px;margin-left:3px}
+.u-in{display:flex;align-items:center;gap:6px;border:1.5px solid #b8c9cf;border-radius:8px;background:#fff;padding:0 10px;min-width:0}
+.u-in:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px rgba(12,92,99,.12)}
+.u-in input{flex:1 1 auto;min-width:0;width:100%;border:0;outline:0;font-family:inherit;font-size:17px;font-weight:700;color:var(--ink);padding:9px 0;text-align:right;background:transparent}
+.u-in input[aria-invalid="true"]{color:var(--stop-ink)}
+.u-in b{flex:0 0 auto;font-size:12.5px;font-weight:600;color:var(--muted);white-space:nowrap}
+.calc-live{margin:12px 0 0;background:var(--accent-soft);border:1px solid #b8dadb;border-radius:8px;padding:10px 12px;font-size:14px;font-weight:600;color:#0c4a50;line-height:1.55;min-height:42px}
+.calc-note{margin:10px 0 0;font-size:12.5px;color:var(--muted);line-height:1.6}
+.calc-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px;align-items:start}
+.calc-form .calc-quick{margin:0}
+.calc-formula{margin:14px 0 0;background:#f4f8f8;border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:16px;font-weight:700;color:var(--ink);line-height:1.5}
+.calc-formula span{display:block;font-size:12.5px;font-weight:400;color:var(--muted);margin-top:2px}
+.calc-result{margin:14px 0 0;border:2px solid var(--accent);border-radius:10px;padding:14px 16px;background:#f4fafb}
+.res-k{display:block;font-size:12.5px;font-weight:700;color:var(--muted);letter-spacing:.03em;text-transform:uppercase}
+.res-v{font-size:clamp(24px,5vw,36px);line-height:1.25;color:var(--accent);font-weight:800;overflow-wrap:anywhere}
+.res-v b{font-variant-numeric:tabular-nums}
+.res-v i{font-style:normal;font-size:.55em;color:var(--muted);font-weight:700}
+.res-sep{color:var(--muted);font-weight:400;font-size:.7em;margin:0 4px}
+.res-calc{margin:8px 0 0;font-size:13.5px;font-weight:600;color:var(--ink-2);overflow-wrap:anywhere}
+.resid-warn{margin:14px 0 0;background:var(--warn-bg);border:1px solid var(--warn-line);border-left:5px solid #d09a2a;border-radius:0 8px 8px 0;padding:12px 16px;color:var(--warn-ink)}
+.resid-warn b{display:block;font-size:14.5px;font-weight:700;margin:0 0 3px}
+.resid-warn p{margin:0;font-size:13.5px;line-height:1.7}
+.calc-table{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
+.calc-table th,.calc-table td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.calc-table thead th{background:#f7fafb;color:var(--ink-2);font-weight:600}
+.calc-table td:first-child{font-weight:700;color:var(--accent);white-space:nowrap}
+.quiet-cta{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin:26px 0 8px}
+.quiet-cta h2{font-size:20px;margin:0 0 6px}
+.quiet-cta p{margin:0 0 10px;font-size:14.5px;color:var(--ink-2)}
+.quiet-links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;font-weight:600}
+@media (max-width:760px){
+  .unit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .calc-form{grid-template-columns:1fr}
+  .calc-card{padding:14px 13px 13px}
+}
+@media (max-width:430px){
+  .unit-grid{grid-template-columns:1fr 1fr;gap:8px}
+  .u-in input{font-size:16px}
+  .calc-table{font-size:13px}
+  .calc-table th,.calc-table td{padding:8px 8px}
+  .calc-table td:first-child{white-space:normal}
+}
+
+
+/* Valve thread & CGA finder (2027-01-02) */
+.vt-tool{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px 16px 14px;margin:14px 0 0}
+.vt-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:0 0 12px}
+.vt-search{flex:1 1 320px;display:flex;align-items:center;gap:8px;border:1.5px solid var(--accent);border-radius:7px;background:#fff;padding:0 12px;min-width:0}
+.vt-search input{flex:1 1 auto;min-width:0;border:0;outline:0;font-family:inherit;font-size:15px;font-weight:600;color:var(--ink);padding:10px 0;background:transparent}
+.vt-search .ic{flex:0 0 auto;font-size:17px;color:var(--accent);font-weight:700;line-height:1}
+.vt-filters{display:flex;flex-wrap:wrap;gap:6px}
+.vt-fbtn{appearance:none;border:1px solid #b8c9cf;background:#f2f8f8;color:var(--accent);font-size:13px;font-weight:600;border-radius:999px;padding:7px 12px;cursor:pointer;line-height:1.2}
+.vt-fbtn:hover,.vt-fbtn:focus-visible{border-color:var(--accent);outline:none}
+.vt-fbtn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.vt-gases{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.vt-gas{appearance:none;display:flex;flex-direction:column;align-items:flex-start;gap:1px;border:1px solid #b8c9cf;background:#fff;border-radius:7px;padding:9px 10px;cursor:pointer;text-align:left;min-width:0;font-family:inherit}
+.vt-gas b{font-size:14px;font-weight:700;color:var(--ink);line-height:1.3}
+.vt-gas span.f{font-size:12px;font-weight:600;color:var(--muted)}
+.vt-gas span.th{display:block;font-size:10.5px;font-weight:700;letter-spacing:.03em;color:var(--muted);margin-top:2px}
+.vt-gas:hover,.vt-gas:focus-visible{border-color:var(--accent);outline:none}
+.vt-gas.on{background:var(--accent);border-color:var(--accent)}
+.vt-gas.on b,.vt-gas.on span.f,.vt-gas.on span.th{color:#fff}
+.vt-gas[hidden]{display:none}
+.vt-count{margin:10px 0 0;font-size:12.5px;font-weight:600;color:var(--muted)}
+.vt-card{margin:12px 0 0;border:2px solid var(--accent);border-radius:8px;padding:16px 18px 14px;background:#f4fafb}
+.vt-head{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;margin:0 0 12px}
+.vt-k{display:block;font-size:11.5px;font-weight:700;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.vt-name{margin:2px 0 0;font-size:clamp(22px,4vw,30px);line-height:1.2;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+.vt-name small{font-size:.46em;font-weight:600;color:var(--muted);margin-left:6px}
+.vt-thread{display:inline-flex;align-items:center;font-size:clamp(16px,3vw,20px);font-weight:700;border-radius:8px;padding:8px 14px;line-height:1.2;white-space:nowrap}
+.vt-thread.rh{background:#e8f5f3;border:2px solid var(--accent);color:#0c4a50}
+.vt-thread.lh{background:var(--warn-bg);border:2px solid #c07a12;color:var(--warn-ink)}
+.vt-spec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;margin:0}
+.vt-spec div{background:#fff;border:1px solid var(--line);border-radius:7px;padding:9px 12px;min-width:0}
+.vt-spec dt{font-size:11.5px;font-weight:700;color:var(--muted);letter-spacing:.02em;margin:0 0 2px}
+.vt-spec dd{margin:0;font-size:15.5px;font-weight:700;color:var(--ink);line-height:1.45;overflow-wrap:anywhere}
+.vt-spec dd span{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-top:1px}
+.vt-note{margin:10px 0 0;background:var(--warn-bg);border:1px solid var(--warn-line);border-left:5px solid #d09a2a;border-radius:0 8px 8px 0;padding:9px 12px;font-size:13.5px;font-weight:600;color:var(--warn-ink);line-height:1.6}
+.vt-note[hidden]{display:none}
+.vt-caution{margin:10px 0 0;background:#fdf1f1;border:1px solid #f0b9bd;border-left:5px solid #c8232c;border-radius:0 8px 8px 0;padding:10px 12px}
+.vt-caution b{display:block;font-size:12px;font-weight:700;color:#a51d25;letter-spacing:.02em;margin:0 0 2px;text-transform:uppercase}
+.vt-caution span{font-size:14px;font-weight:600;color:var(--ink-2);line-height:1.65}
+.vt-empty{margin:12px 0 0;padding:12px 14px;border:1px dashed #b8c9cf;border-radius:7px;font-size:14px;font-weight:600;color:var(--muted);background:#fff}
+.vt-empty[hidden]{display:none}
+.vt-tablewrap{width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:8px;background:#fff}
+.vt-table{border-collapse:collapse;width:100%;min-width:980px;font-size:13.5px;line-height:1.55;background:#fff}
+.vt-table th,.vt-table td{border-bottom:1px solid var(--line);border-right:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+.vt-table th:last-child,.vt-table td:last-child{border-right:0}
+.vt-table tbody tr:last-child td{border-bottom:0}
+.vt-table thead th{background:#f7fafb;color:var(--ink-2);font-weight:600;font-size:12.5px;white-space:nowrap}
+.vt-table tbody tr{cursor:pointer}
+.vt-table tbody tr:hover{background:#f4f8f8}
+.vt-table tbody tr.on{background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}
+.vt-table tbody tr[hidden]{display:none}
+.vt-table td:nth-child(2){min-width:110px}
+.vt-table td:nth-child(3),.vt-table th:nth-child(3){white-space:nowrap}
+.vt-table td b{font-weight:700;color:var(--ink)}
+.vt-tag{display:inline-block;font-size:11.5px;font-weight:700;border-radius:5px;padding:1px 7px;white-space:nowrap}
+.vt-tag.rh{background:#e8f5f3;color:#0c4a50;border:1px solid #b8dadb}
+.vt-tag.lh{background:var(--warn-bg);color:var(--warn-ink);border:1px solid var(--warn-line)}
+.vt-sub{display:block;font-size:11.5px;font-weight:600;color:var(--muted);margin-top:2px}
+.vt-memo{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:14px 0 0}
+.vt-memo h3{margin:0 0 8px;font-size:15.5px;font-weight:700;color:var(--ink)}
+.vt-memo ul{margin:0;padding:0 0 0 18px;font-size:13.5px;color:var(--ink-2);line-height:1.7}
+.vt-memo li{margin:0 0 4px}
+.vt-memo li:last-child{margin:0}
+.vt-src{margin:0;padding:0;list-style:none;font-size:13px;color:var(--ink-2);line-height:1.65}
+.vt-src li{padding:8px 0;border-bottom:1px solid var(--line)}
+.vt-src li:last-child{border-bottom:0}
+.vt-src a{color:var(--accent);font-weight:600;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+.vt-src span{display:block;color:var(--muted);font-size:12px;margin-top:1px}
+@media (max-width:900px){.vt-gases{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:760px){
+  .vt-gases{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .vt-spec{grid-template-columns:1fr}
+  .vt-tool{padding:12px 12px 12px}
+  .vt-card{padding:13px 12px 12px}
+  .vt-thread{font-size:17px;padding:7px 11px}
+}
+@media (max-width:420px){.vt-gases{grid-template-columns:repeat(2,minmax(0,1fr))}.vt-gas b{font-size:13.5px}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "@id": "https://sebospecialtygas.com/en/tools/valve-cga/#app",
+  "name": "SEBO Cylinder Valve Thread & CGA Connection Finder — 12 gases",
+  "alternateName": "세스 밸브 나사·CGA 규격 찾기",
+  "url": "https://sebospecialtygas.com/en/tools/valve-cga/",
+  "description": "Free browser tool that shows the thread direction (RH/LH), Korean KS connection (KS B 6214, KS B 6215) and US CGA connection number with thread dimensions for 12 common cylinder gases.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "featureList": [
+    "Thread direction (RH/LH) for 12 common gases",
+    "Korean KS connection (KS B 6214, KS B 6215)",
+    "US CGA connection number and thread (CGA V-1)",
+    "Search by gas name, formula or CGA number with a full comparison table"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "SEBO SPECIALTY GAS",
+    "url": "https://sebospecialtygas.com/en/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "en",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is an oxygen cylinder valve right-hand or left-hand threaded?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Right-hand (RH). Korean KS B 6214 specifies W23-14 RH and the US connection is CGA 540 (.903-14 NGO-RH-EXT). Oxygen is an oxidiser: use oxygen-clean, oil-free equipment only, and note that the thread is larger (23 mm) than nitrogen or argon (22 mm)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why are hydrogen, methane and acetylene left-hand threaded?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Flammable gases use left-hand (LH) threads so they cannot be connected to non-flammable gas equipment by mistake. Hydrogen (H₂) and methane (CH₄): KS W22-14 LH, CGA 350 (.825-14 NGO-LH-EXT). Acetylene (C₂H₂): KS B 6215 W22.5-14 LH, CGA 510 (.885-14 NGO-LH-INT). Hydrogen and methane share CGA 350, so thread direction alone never confirms which gas is in the cylinder."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is ammonia left-hand threaded because it is flammable?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Ammonia (NH₃) is flammable but uses a right-hand thread in both systems: KS B 6214 V3 W22-14 RH, US CGA 660 (1.030-14 NGO-RH-EXT), and CGA 240 (3/8-18 NGT-RH-INT) on small cylinders. Some supplier tables list ammonia as LH, so check the stamping on the valve and confirm with your supplier."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if the Korean KS connection and the CGA number do not match?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Read the thread and number stamped on the cylinder valve first. Korean-filled cylinders follow KS B 6214 (KS B 6215 for dissolved acetylene); US or imported cylinders follow the CGA number. Some gases differ in direction between the two — hydrogen chloride is RH under KS (W26-14 RH) but CGA 330 is LH — so do not force an adapter; confirm the stamping before ordering."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://sebospecialtygas.com/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Free tools",
+      "item": "https://sebospecialtygas.com/en/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Valve thread & CGA finder",
+      "item": "https://sebospecialtygas.com/en/tools/valve-cga/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="../../" aria-label="SEBO SPECIALTY GAS — home">
+      <span class="brand-mark">SEBO</span>
+      <span class="brand-txt"><b>SEBO SPECIALTY GAS</b><small>Global · English catalogue</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../../isotopes/">Isotope gases</a>
+      <a href="../../isotope-grade/">Isotope-grade sets</a>
+      <a href="../../gases/">Gases</a>
+      <a href="../../fittings/">Fittings &amp; valves</a>
+      <a href="../../cryogenic-cylinders/">Cryo cylinders</a>
+      <a href="../../guides/">Guides</a>
+      <a href="../" style="background:var(--accent-soft);color:var(--accent);font-weight:700">Tools</a>
+      <a href="./" aria-current="page" style="font-weight:700">Valve &amp; CGA finder</a>
+      <a href="../../about/">About</a>
+      <a class="nav-cta" href="../../rfq/">Request a quotation</a>
+      <a class="nav-lang" href="/tools/valve-cga/" hreflang="ko" lang="ko" aria-label="Korean valve tool (KR)" style="border:1px solid var(--line);font-weight:700">KR</a>
+    </nav>
+  </div>
+</header>
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../">Free tools</a></li><li aria-current="page">Valve thread &amp; CGA finder</li></ol></nav>
+<main id="main">
+<div class="wrap">
+  <p class="eyebrow" style="padding-top:18px">Free tool · 12 gases · thread direction, KS B 6214 and CGA V-1</p>
+  <h1>Is an oxygen, nitrogen or hydrogen cylinder valve right-hand or left-hand threaded — and which CGA number fits?</h1>
+  <p class="lead">Pick a gas to see its cylinder valve thread direction (right-hand RH or left-hand LH), the Korean KS connection and the US CGA connection number with thread dimensions. Free, no sign-up, runs entirely in your browser.</p>
+  <div class="quick">
+    <h2>Quick answer</h2>
+    <p>Oxygen (O₂), nitrogen (N₂), argon (Ar), helium (He), carbon dioxide (CO₂), nitrous oxide (N₂O) and air use right-hand (RH) threads; hydrogen (H₂), methane (CH₄) and acetylene (C₂H₂) use left-hand (LH) threads. Ammonia (NH₃) is flammable but RH in both KS and CGA. Hydrogen chloride (HCl) is RH under Korean KS (W26-14 RH) while CGA 330 is LH. US connections are identified by CGA number — oxygen CGA 540, nitrogen/argon/helium CGA 580, hydrogen/methane CGA 350.</p>
+  </div>
+  <div class="btn-row">
+    <a class="btn primary" href="#finder">Find a gas</a>
+    <a class="btn ghost" href="#table">Full comparison table</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <section class="section" id="finder">
+    <h2>Valve thread &amp; CGA connection finder — tap a gas or search</h2>
+    <p>Tapping a gas button updates the result card below. You can also search by name, formula (O2) or CGA number (540).</p>
+    <div class="vt-tool">
+      <div class="vt-row">
+        <label class="vt-search" for="gas-search">
+          <span class="ic" aria-hidden="true">⌕</span>
+          <input type="search" id="gas-search" placeholder="Search gas name, formula or CGA number (e.g. oxygen, O2, 540, HCl)" aria-label="Search gas" autocomplete="off">
+        </label>
+        <div class="vt-filters" role="group" aria-label="Filter by thread direction">
+          <button type="button" class="vt-fbtn on" data-filter="ALL" aria-pressed="true">All 12</button>
+          <button type="button" class="vt-fbtn" data-filter="RH" aria-pressed="false">Right-hand RH</button>
+          <button type="button" class="vt-fbtn" data-filter="LH" aria-pressed="false">Left-hand LH</button>
+        </div>
+      </div>
+      <div class="vt-gases" id="vt-gases" role="group" aria-label="Choose a gas">
+      <button type="button" class="vt-gas on" data-id="o2" aria-pressed="true"><b>Oxygen</b><span class="f">O₂</span><span class="th">RH</span></button>
+      <button type="button" class="vt-gas" data-id="n2" aria-pressed="false"><b>Nitrogen</b><span class="f">N₂</span><span class="th">RH</span></button>
+      <button type="button" class="vt-gas" data-id="ar" aria-pressed="false"><b>Argon</b><span class="f">Ar</span><span class="th">RH</span></button>
+      <button type="button" class="vt-gas" data-id="he" aria-pressed="false"><b>Helium</b><span class="f">He</span><span class="th">RH</span></button>
+      <button type="button" class="vt-gas" data-id="co2" aria-pressed="false"><b>Carbon dioxide</b><span class="f">CO₂</span><span class="th">RH</span></button>
+      <button type="button" class="vt-gas" data-id="h2" aria-pressed="false"><b>Hydrogen</b><span class="f">H₂</span><span class="th">LH</span></button>
+      <button type="button" class="vt-gas" data-id="c2h2" aria-pressed="false"><b>Acetylene</b><span class="f">C₂H₂</span><span class="th">LH</span></button>
+      <button type="button" class="vt-gas" data-id="ch4" aria-pressed="false"><b>Methane</b><span class="f">CH₄</span><span class="th">LH</span></button>
+      <button type="button" class="vt-gas" data-id="air" aria-pressed="false"><b>Compressed air</b><span class="f">Air</span><span class="th">RH</span></button>
+      <button type="button" class="vt-gas" data-id="nh3" aria-pressed="false"><b>Ammonia</b><span class="f">NH₃</span><span class="th">RH</span></button>
+      <button type="button" class="vt-gas" data-id="hcl" aria-pressed="false"><b>Hydrogen chloride</b><span class="f">HCl</span><span class="th">RH</span></button>
+      <button type="button" class="vt-gas" data-id="n2o" aria-pressed="false"><b>Nitrous oxide</b><span class="f">N₂O</span><span class="th">RH</span></button>
+      </div>
+      <p class="vt-count" id="gas-count" aria-live="polite">Showing 12 of 12 gases</p>
+      <div class="vt-empty" id="vt-empty" hidden>No gas matches — clear the search or try another name or CGA number.</div>
+      <div class="vt-card" id="gas-result" aria-live="polite">
+        <div class="vt-head">
+          <div>
+            <span class="vt-k">Selected gas</span>
+            <h3 class="vt-name"><span id="r-name">Oxygen</span> <small id="r-name-small">산소 · O₂</small></h3>
+          </div>
+          <div class="vt-thread rh" id="r-thread">Right-hand (RH)</div>
+        </div>
+        <dl class="vt-spec">
+          <div><dt>Class</dt><dd id="r-cls">Oxidising</dd></div>
+          <div><dt>Thread direction</dt><dd id="r-threaddir">Right-hand (RH) — tightens clockwise</dd></div>
+          <div><dt>Korean KS connection</dt><dd><span id="r-ks" style="font-size:15.5px;font-weight:700;color:var(--ink)">W23-14 RH</span><span id="r-ksnote">KS B 6214</span></dd></div>
+          <div><dt>US CGA connection</dt><dd><span id="r-cga" style="font-size:15.5px;font-weight:700;color:var(--ink)">CGA 540</span><span id="r-cgathread">.903-14 NGO-RH-EXT</span></dd></div>
+        </dl>
+        <p class="vt-note" id="r-threadnote" hidden></p>
+        <div class="vt-caution"><b>Field note</b><span id="r-caution">Oil or grease can ignite in oxygen — use oxygen-clean, oil-free regulators and piping only. The thread is also larger (23 mm) than nitrogen or argon (22 mm).</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="table">
+    <h2>All 12 gases — thread, KS and CGA comparison table</h2>
+    <p>Tap a row to update the result card above. The table scrolls sideways on narrow screens.</p>
+    <div class="vt-tablewrap">
+      <table class="vt-table" id="vt-table">
+        <thead>
+          <tr><th scope="col">Gas</th><th scope="col">Class</th><th scope="col">Thread</th><th scope="col">Korean KS (KS B 6214)</th><th scope="col">US CGA</th><th scope="col">CGA thread</th><th scope="col">Field note</th></tr>
+        </thead>
+        <tbody>
+<tr data-id="o2" data-thread="RH" class="on">
+  <td><b>Oxygen</b><span class="vt-sub">산소 · O₂</span></td>
+  <td>Oxidising</td>
+  <td><span class="vt-tag rh">RH</span><span class="vt-sub">Right-hand</span></td>
+  <td><b>W23-14 RH</b><span class="vt-sub">KS B 6214</span></td>
+  <td><b>CGA 540</b></td>
+  <td>.903-14 NGO-RH-EXT</td>
+  <td>Oil or grease can ignite in oxygen — use oxygen-clean, oil-free regulators and piping only. The thread is also larger (23 mm) than nitrogen or argon (22 mm).</td>
+</tr>
+<tr data-id="n2" data-thread="RH">
+  <td><b>Nitrogen</b><span class="vt-sub">질소 · N₂</span></td>
+  <td>Inert</td>
+  <td><span class="vt-tag rh">RH</span><span class="vt-sub">Right-hand</span></td>
+  <td><b>W22-14 RH</b><span class="vt-sub">KS B 6214</span></td>
+  <td><b>CGA 580</b></td>
+  <td>.965-14 NGO-RH-INT</td>
+  <td>Same connection as argon and helium — risk of asphyxiation in confined spaces; ventilate and check oxygen level, and never fit an oxygen valve to a nitrogen cylinder.</td>
+</tr>
+<tr data-id="ar" data-thread="RH">
+  <td><b>Argon</b><span class="vt-sub">아르곤 · Ar</span></td>
+  <td>Inert</td>
+  <td><span class="vt-tag rh">RH</span><span class="vt-sub">Right-hand</span></td>
+  <td><b>W22-14 RH</b><span class="vt-sub">KS B 6214</span></td>
+  <td><b>CGA 580</b></td>
+  <td>.965-14 NGO-RH-INT</td>
+  <td>Interchangeable with nitrogen and helium — check the gas name and cylinder stamping, and watch for asphyxiation in confined spaces.</td>
+</tr>
+<tr data-id="he" data-thread="RH">
+  <td><b>Helium</b><span class="vt-sub">헬륨 · He</span></td>
+  <td>Inert</td>
+  <td><span class="vt-tag rh">RH</span><span class="vt-sub">Right-hand</span></td>
+  <td><b>W22-14 RH</b><span class="vt-sub">KS B 6214</span></td>
+  <td><b>CGA 580</b></td>
+  <td>.965-14 NGO-RH-INT</td>
+  <td>Korean KS uses RH — imported helium cylinders have been seen with LH valves, so read the valve stamping first.</td>
+</tr>
+<tr data-id="co2" data-thread="RH">
+  <td><b>Carbon dioxide</b><span class="vt-sub">이산화탄소 · CO₂</span></td>
+  <td>Inert (liquefied)</td>
+  <td><span class="vt-tag rh">RH</span><span class="vt-sub">Right-hand</span></td>
+  <td><b>W22-14 RH</b><span class="vt-sub">KS B 6214 · some high-purity imported cylinders use 21 mm RH</span></td>
+  <td><b>CGA 320</b></td>
+  <td>.825-14 NGO-RH-EXT</td>
+  <td>A liquefied gas — check remaining content by cylinder weight. Some high-purity imported cylinders use a 21 mm valve, so confirm the stamping.</td>
+</tr>
+<tr data-id="h2" data-thread="LH">
+  <td><b>Hydrogen</b><span class="vt-sub">수소 · H₂</span></td>
+  <td>Flammable</td>
+  <td><span class="vt-tag lh">LH</span><span class="vt-sub">Left-hand</span></td>
+  <td><b>W22-14 LH</b><span class="vt-sub">KS B 6214</span></td>
+  <td><b>CGA 350</b></td>
+  <td>.825-14 NGO-LH-EXT</td>
+  <td>Left-hand — methane shares CGA 350 and the same thread, so thread direction alone does not confirm the gas. Keep away from ignition sources and static electricity.</td>
+</tr>
+<tr data-id="c2h2" data-thread="LH">
+  <td><b>Acetylene</b><span class="vt-sub">아세틸렌 · C₂H₂</span></td>
+  <td>Flammable</td>
+  <td><span class="vt-tag lh">LH</span><span class="vt-sub">Left-hand</span></td>
+  <td><b>W22.5-14 LH</b><span class="vt-sub">KS B 6215 (dissolved acetylene valve — outside KS B 6214)</span></td>
+  <td><b>CGA 510</b></td>
+  <td>.885-14 NGO-LH-INT</td>
+  <td>Dissolved-acetylene valve (KS B 6215) — not interchangeable with general flammable-gas valves; use an acetylene regulator.</td>
+</tr>
+<tr data-id="ch4" data-thread="LH">
+  <td><b>Methane</b><span class="vt-sub">메탄 · CH₄</span></td>
+  <td>Flammable</td>
+  <td><span class="vt-tag lh">LH</span><span class="vt-sub">Left-hand</span></td>
+  <td><b>W22-14 LH</b><span class="vt-sub">KS B 6214</span></td>
+  <td><b>CGA 350</b></td>
+  <td>.825-14 NGO-LH-EXT</td>
+  <td>Same CGA 350 LH connection as hydrogen — check the gas name and stamping so it is not confused with hydrogen or natural-gas equipment.</td>
+</tr>
+<tr data-id="air" data-thread="RH">
+  <td><b>Compressed air</b><span class="vt-sub">압축공기 · Air</span></td>
+  <td>Oxidising</td>
+  <td><span class="vt-tag rh">RH</span><span class="vt-sub">Right-hand</span></td>
+  <td><b>W22-14 RH</b><span class="vt-sub">KS B 6214 · RH in Korea</span></td>
+  <td><b>CGA 590 (industrial)·CGA 346 (breathing)</b></td>
+  <td>590: .965-14 NGO-LH-INT / 346: .825-14 NGO-RH-EXT</td>
+  <td>Not all air is the same in the CGA system: industrial air (CGA 590) is LH and breathing air (CGA 346) is RH. Identify which one you have and do not mix with oxygen equipment.</td>
+</tr>
+<tr data-id="nh3" data-thread="RH">
+  <td><b>Ammonia</b><span class="vt-sub">암모니아 · NH₃</span></td>
+  <td>Toxic · flammable · corrosive</td>
+  <td><span class="vt-tag rh">RH</span><span class="vt-sub">Right-hand</span></td>
+  <td><b>W22-14 RH</b><span class="vt-sub">KS B 6214 V3 · some supplier tables list LH — check the valve stamping</span></td>
+  <td><b>CGA 660 · CGA 240</b></td>
+  <td>660: 1.030-14 NGO-RH-EXT / 240: 3/8-18 NGT-RH-INT</td>
+  <td>Flammable but RH as an exception — some tables list LH, so confirm the valve stamping with your supplier. Toxic and corrosive.</td>
+</tr>
+<tr data-id="hcl" data-thread="RH">
+  <td><b>Hydrogen chloride</b><span class="vt-sub">염화수소 · HCl</span></td>
+  <td>Toxic · corrosive (liquefied)</td>
+  <td><span class="vt-tag rh">RH</span><span class="vt-sub">Right-hand</span></td>
+  <td><b>W26-14 RH</b><span class="vt-sub">KS B 6214 V3 (non-flammable liquefied gas) · supplier table — check the valve stamping</span></td>
+  <td><b>CGA 330</b></td>
+  <td>.825-14 NGO-LH-EXT</td>
+  <td>KS (RH) and CGA 330 (LH) go in opposite directions — never force an adapter; read the valve stamping. Toxic and corrosive.</td>
+</tr>
+<tr data-id="n2o" data-thread="RH">
+  <td><b>Nitrous oxide</b><span class="vt-sub">아산화질소 · N₂O</span></td>
+  <td>Oxidising · narcotic and asphyxiant if inhaled</td>
+  <td><span class="vt-tag rh">RH</span><span class="vt-sub">Right-hand</span></td>
+  <td><b>W22-14 RH</b><span class="vt-sub">KS B 6214</span></td>
+  <td><b>CGA 326</b></td>
+  <td>.825-14 NGO-RH-EXT</td>
+  <td>An oxidiser — keep oil and grease away. Hospital yoke (pin index) and DISS connections are separate standards and must be confirmed separately.</td>
+</tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="vt-memo">
+      <h3>Standard numbers without the confusion</h3>
+      <ul>
+        <li><b>KS B 6214</b> — Valves for high pressure gas cylinders (Korean Industrial Standard), covering valve connections on cylinders from 1 L to 120 L. Dissolved acetylene and LPG cylinders are excluded.</li>
+        <li><b>KS B 6215</b> — Valves for dissolved acetylene cylinders; acetylene outlets follow this standard (W22.5-14 LH).</li>
+        <li><b>KS B 6212</b> — Valves for LPG cylinders. It is not the general high-pressure gas cylinder valve standard.</li>
+        <li><b>CGA V-1</b> — Compressed Gas Association standard for cylinder valve outlet and inlet connections. Each number defines the thread diameter, pitch, direction (RH or LH) and seat type.</li>
+        <li>The same gas can use different connections by country, imported cylinder or high-purity cylinder. Always read the thread and number stamped on the cylinder valve before ordering.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section faq" id="faq">
+    <h2>Questions</h2>
+<details><summary>Is an oxygen cylinder valve right-hand or left-hand threaded?</summary><p>Right-hand (RH). Korean KS B 6214 specifies W23-14 RH and the US connection is CGA 540 (.903-14 NGO-RH-EXT). Oxygen is an oxidiser: use oxygen-clean, oil-free equipment only, and note that the thread is larger (23 mm) than nitrogen or argon (22 mm).</p></details>
+<details><summary>Why are hydrogen, methane and acetylene left-hand threaded?</summary><p>Flammable gases use left-hand (LH) threads so they cannot be connected to non-flammable gas equipment by mistake. Hydrogen (H₂) and methane (CH₄): KS W22-14 LH, CGA 350 (.825-14 NGO-LH-EXT). Acetylene (C₂H₂): KS B 6215 W22.5-14 LH, CGA 510 (.885-14 NGO-LH-INT). Hydrogen and methane share CGA 350, so thread direction alone never confirms which gas is in the cylinder.</p></details>
+<details><summary>Is ammonia left-hand threaded because it is flammable?</summary><p>No. Ammonia (NH₃) is flammable but uses a right-hand thread in both systems: KS B 6214 V3 W22-14 RH, US CGA 660 (1.030-14 NGO-RH-EXT), and CGA 240 (3/8-18 NGT-RH-INT) on small cylinders. Some supplier tables list ammonia as LH, so check the stamping on the valve and confirm with your supplier.</p></details>
+<details><summary>What if the Korean KS connection and the CGA number do not match?</summary><p>Read the thread and number stamped on the cylinder valve first. Korean-filled cylinders follow KS B 6214 (KS B 6215 for dissolved acetylene); US or imported cylinders follow the CGA number. Some gases differ in direction between the two — hydrogen chloride is RH under KS (W26-14 RH) but CGA 330 is LH — so do not force an adapter; confirm the stamping before ordering.</p></details>
+  </section>
+
+  <section class="section" id="sources">
+    <h2>Sources</h2>
+    <p>Thread directions, KS and CGA values are cross-checked against the public standards and supplier tables below (checked 2027-01-02).</p>
+    <ul class="vt-src">
+<li><a href="https://standard.go.kr/KSCI/standardIntro/getStandardSearchView.do?ksNo=KSB6214&amp;tmprKsNo=KSB6214" target="_blank" rel="noopener">Korea National Institute of Standards — KS B 6214, Valves for high pressure gas cylinders (e-Nara Standard)</a><span>Established 1971-12-03 · last confirmed 2023-04-26 · covers cylinder valves for 1–120 L cylinders (dissolved acetylene and LPG excluded)</span></li>
+<li><a href="https://www.hsvalve.co.kr/Down/Ecatalog/135346_2025030502.pdf" target="_blank" rel="noopener">HS Valve catalogue — KS B 6214 valve outlet thread table</a><span>Hydrogen, methane and other flammable compressed gases LH W22-14 · oxygen RH W23-14 · nitrogen, CO₂, N₂O, air, ammonia RH W22-14 · non-flammable liquefied gases RH W26-14</span></li>
+<li><a href="https://webstore.ansi.org/standards/cga/CGA2013-1504196" target="_blank" rel="noopener">CGA V-1 — Standard for Compressed Gas Cylinder Valve Outlet and Inlet Connections</a><span>Connections 240, 320, 326, 330, 346, 350, 510, 540, 580, 590, 660 and their thread dimensions</span></li>
+<li><a href="https://www.concoa.com/cgachart.html" target="_blank" rel="noopener">CONCOA — CGA Fitting Reference</a><span>Thread specification and gas assignment for each CGA number</span></li>
+<li><a href="https://m.samjukgas.co.kr/sub/sub05_05" target="_blank" rel="noopener">Samjuk Special Gas — cylinder valve specifications (Korean supplier table)</a><span>KS and CGA cross-reference, including acetylene KS B 6215 W22.5-14 LH</span></li>
+    </ul>
+  </section>
+
+  <section id="ask">
+    <div class="quiet-cta">
+      <h2>Can't find the gas or valve connection you need? Ask us.</h2>
+      <p>This tool is for reference. Send a photo of the cylinder valve stamping, the gas and the connection you need and we will confirm the matching regulator or adapter.</p>
+      <div class="quiet-links">
+        <a href="../../rfq/">RFQ checklist →</a>
+        <a href="/tools/valve-cga/">Korean version (KR) →</a>
+        <a href="mailto:a01041425098@gmail.com">a01041425098@gmail.com</a>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p><b>SAEBO ENERGY Co., Ltd.</b> · SEBO SPECIALTY GAS</p>
+      <p>116-1 Beotkkot-gil, Daedeok-gu, Daejeon, Republic of Korea</p>
+      <p>Export desk — Robert Kim · <a href="mailto:a01041425098@gmail.com">a01041425098@gmail.com</a></p>
+      <p class="foot-links">
+        <a href="../../isotopes/">Isotope gases</a>
+        <a href="../../isotope-grade/">Isotope-grade sets</a>
+        <a href="../../gases/">Gases</a>
+        <a href="../../fittings/">Fittings</a>
+        <a href="../../cryogenic-cylinders/">Cryo cylinders</a>
+        <a href="../../guides/">Guides</a>
+        <a href="../">Free tools</a>
+        <a href="./">Valve &amp; CGA finder</a>
+        <a href="../../rfq/">RFQ</a>
+        <a href="../../about/">About</a>
+        <a href="/" hreflang="ko" lang="ko">KR — Korean catalogue</a>
+      </p>
+    </div>
+    <div class="foot-note">
+      <p>All items are supplied against an individual quotation.</p>
+      <p>© 2026 SAEBO ENERGY Co., Ltd.. Specifications are confirmed at quotation.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var DATA = {"o2": {"name": "Oxygen", "alt": "산소", "formula": "O₂", "cls": "Oxidising", "thread": "RH", "ks": "W23-14 RH", "ksSub": "KS B 6214", "cga": "CGA 540", "cgaThread": ".903-14 NGO-RH-EXT", "threadNote": "", "caution": "Oil or grease can ignite in oxygen — use oxygen-clean, oil-free regulators and piping only. The thread is also larger (23 mm) than nitrogen or argon (22 mm).", "search": "산소 oxygen o2 540 w23-14 조연성 산화성 oxidising"}, "n2": {"name": "Nitrogen", "alt": "질소", "formula": "N₂", "cls": "Inert", "thread": "RH", "ks": "W22-14 RH", "ksSub": "KS B 6214", "cga": "CGA 580", "cgaThread": ".965-14 NGO-RH-INT", "threadNote": "", "caution": "Same connection as argon and helium — risk of asphyxiation in confined spaces; ventilate and check oxygen level, and never fit an oxygen valve to a nitrogen cylinder.", "search": "질소 nitrogen n2 580 w22-14 불활성 inert"}, "ar": {"name": "Argon", "alt": "아르곤", "formula": "Ar", "cls": "Inert", "thread": "RH", "ks": "W22-14 RH", "ksSub": "KS B 6214", "cga": "CGA 580", "cgaThread": ".965-14 NGO-RH-INT", "threadNote": "", "caution": "Interchangeable with nitrogen and helium — check the gas name and cylinder stamping, and watch for asphyxiation in confined spaces.", "search": "아르곤 argon ar 580 w22-14 불활성 inert"}, "he": {"name": "Helium", "alt": "헬륨", "formula": "He", "cls": "Inert", "thread": "RH", "ks": "W22-14 RH", "ksSub": "KS B 6214", "cga": "CGA 580", "cgaThread": ".965-14 NGO-RH-INT", "threadNote": "", "caution": "Korean KS uses RH — imported helium cylinders have been seen with LH valves, so read the valve stamping first.", "search": "헬륨 helium he 580 w22-14 불활성 inert"}, "co2": {"name": "Carbon dioxide", "alt": "이산화탄소", "formula": "CO₂", "cls": "Inert (liquefied)", "thread": "RH", "ks": "W22-14 RH", "ksSub": "KS B 6214 · some high-purity imported cylinders use 21 mm RH", "cga": "CGA 320", "cgaThread": ".825-14 NGO-RH-EXT", "threadNote": "", "caution": "A liquefied gas — check remaining content by cylinder weight. Some high-purity imported cylinders use a 21 mm valve, so confirm the stamping.", "search": "이산화탄소 탄산 carbon dioxide co2 320 w22-14 액화"}, "h2": {"name": "Hydrogen", "alt": "수소", "formula": "H₂", "cls": "Flammable", "thread": "LH", "ks": "W22-14 LH", "ksSub": "KS B 6214", "cga": "CGA 350", "cgaThread": ".825-14 NGO-LH-EXT", "threadNote": "", "caution": "Left-hand — methane shares CGA 350 and the same thread, so thread direction alone does not confirm the gas. Keep away from ignition sources and static electricity.", "search": "수소 hydrogen h2 350 w22-14 가연성 flammable"}, "c2h2": {"name": "Acetylene", "alt": "아세틸렌", "formula": "C₂H₂", "cls": "Flammable", "thread": "LH", "ks": "W22.5-14 LH", "ksSub": "KS B 6215 (dissolved acetylene valve — outside KS B 6214)", "cga": "CGA 510", "cgaThread": ".885-14 NGO-LH-INT", "threadNote": "", "caution": "Dissolved-acetylene valve (KS B 6215) — not interchangeable with general flammable-gas valves; use an acetylene regulator.", "search": "아세틸렌 acetylene c2h2 510 w22.5-14 가연성 용해아세틸렌"}, "ch4": {"name": "Methane", "alt": "메탄", "formula": "CH₄", "cls": "Flammable", "thread": "LH", "ks": "W22-14 LH", "ksSub": "KS B 6214", "cga": "CGA 350", "cgaThread": ".825-14 NGO-LH-EXT", "threadNote": "", "caution": "Same CGA 350 LH connection as hydrogen — check the gas name and stamping so it is not confused with hydrogen or natural-gas equipment.", "search": "메탄 methane ch4 350 w22-14 가연성 천연가스"}, "air": {"name": "Compressed air", "alt": "압축공기", "formula": "Air", "cls": "Oxidising", "thread": "RH", "ks": "W22-14 RH", "ksSub": "KS B 6214 · RH in Korea", "cga": "CGA 590 (industrial)·CGA 346 (breathing)", "cgaThread": "590: .965-14 NGO-LH-INT / 346: .825-14 NGO-RH-EXT", "threadNote": "In the US CGA system industrial air (CGA 590) is left-hand and breathing air (CGA 346) is right-hand. Korean KS uses RH (W22-14 RH).", "caution": "Not all air is the same in the CGA system: industrial air (CGA 590) is LH and breathing air (CGA 346) is RH. Identify which one you have and do not mix with oxygen equipment.", "search": "공기 압축공기 air 590 346 w22-14 호흡용 공업용 조연성 oxidizing"}, "nh3": {"name": "Ammonia", "alt": "암모니아", "formula": "NH₃", "cls": "Toxic · flammable · corrosive", "thread": "RH", "ks": "W22-14 RH", "ksSub": "KS B 6214 V3 · some supplier tables list LH — check the valve stamping", "cga": "CGA 660 · CGA 240", "cgaThread": "660: 1.030-14 NGO-RH-EXT / 240: 3/8-18 NGT-RH-INT", "threadNote": "Flammable, yet RH in both systems. Small cylinders may use CGA 240 (3/8-18 NGT-RH-INT).", "caution": "Flammable but RH as an exception — some tables list LH, so confirm the valve stamping with your supplier. Toxic and corrosive.", "search": "암모니아 ammonia nh3 660 240 w22-14 독성 가연성 부식성"}, "hcl": {"name": "Hydrogen chloride", "alt": "염화수소", "formula": "HCl", "cls": "Toxic · corrosive (liquefied)", "thread": "RH", "ks": "W26-14 RH", "ksSub": "KS B 6214 V3 (non-flammable liquefied gas) · supplier table — check the valve stamping", "cga": "CGA 330", "cgaThread": ".825-14 NGO-LH-EXT", "threadNote": "Korean KS is right-hand (W26-14 RH) but CGA 330 is left-hand — the direction is opposite, so confirm imported cylinders and regulators against CGA 330.", "caution": "KS (RH) and CGA 330 (LH) go in opposite directions — never force an adapter; read the valve stamping. Toxic and corrosive.", "search": "염화수소 염산 hydrogen chloride hcl 330 w26-14 독성 부식성"}, "n2o": {"name": "Nitrous oxide", "alt": "아산화질소", "formula": "N₂O", "cls": "Oxidising · narcotic and asphyxiant if inhaled", "thread": "RH", "ks": "W22-14 RH", "ksSub": "KS B 6214", "cga": "CGA 326", "cgaThread": ".825-14 NGO-RH-EXT", "threadNote": "", "caution": "An oxidiser — keep oil and grease away. Hospital yoke (pin index) and DISS connections are separate standards and must be confirmed separately.", "search": "아산화질소 웃음가스 nitrous oxide n2o 326 w22-14 조연성 마취"}};
+  var ORDER = ["o2", "n2", "ar", "he", "co2", "h2", "c2h2", "ch4", "air", "nh3", "hcl", "n2o"];
+  var THREAD_LABEL = {rh: "Right-hand (RH)", lh: "Left-hand (LH)"};
+  var THREAD_DIR = {rh: "Right-hand (RH) — tightens clockwise", lh: "Left-hand (LH) — tightens counter-clockwise"};
+  var COUNT_TPL = "Showing {n} of 12 gases";
+  var COUNT_NONE = "No gas matches — clear the search or try another name or CGA number.";
+  var current = 'o2';
+  var filter = 'ALL';
+  var searchEl = document.getElementById('gas-search');
+  var countEl = document.getElementById('gas-count');
+  var emptyEl = document.getElementById('vt-empty');
+  var gasBtns = Array.prototype.slice.call(document.querySelectorAll('#vt-gases .vt-gas'));
+  var rows = Array.prototype.slice.call(document.querySelectorAll('#vt-table tbody tr'));
+  var fbtns = Array.prototype.slice.call(document.querySelectorAll('.vt-fbtn'));
+  var SUBS = '₀₁₂₃₄₅₆₇₈₉';
+  function norm(s){
+    s = String(s || '').toLowerCase();
+    var out = '';
+    for (var i = 0; i < s.length; i++) {
+      var c = s.charAt(i);
+      var k = SUBS.indexOf(c);
+      if (k >= 0) c = String(k);
+      if (' \t\n-_.,·()[]/'.indexOf(c) >= 0) continue;
+      out += c;
+    }
+    return out;
+  }
+  function visibleIds(){
+    var q = norm(searchEl.value);
+    var out = [];
+    for (var i = 0; i < ORDER.length; i++) {
+      var id = ORDER[i];
+      var g = DATA[id];
+      var okF = (filter === 'ALL' || g.thread === filter);
+      var okQ = !q || norm(g.search).indexOf(q) >= 0;
+      if (okF && okQ) out.push(id);
+    }
+    return out;
+  }
+  function select(id){
+    if (!DATA[id]) return;
+    current = id;
+    var g = DATA[id];
+    gasBtns.forEach(function(b){
+      var on = b.getAttribute('data-id') === id;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    rows.forEach(function(r){ r.classList.toggle('on', r.getAttribute('data-id') === id); });
+    document.getElementById('r-name').textContent = g.name;
+    document.getElementById('r-name-small').textContent = g.alt + ' · ' + g.formula;
+    document.getElementById('r-cls').textContent = g.cls;
+    var th = document.getElementById('r-thread');
+    th.textContent = THREAD_LABEL[g.thread.toLowerCase()];
+    th.className = 'vt-thread ' + g.thread.toLowerCase();
+    document.getElementById('r-threaddir').textContent = THREAD_DIR[g.thread.toLowerCase()];
+    document.getElementById('r-ks').textContent = g.ks;
+    document.getElementById('r-ksnote').textContent = g.ksSub;
+    document.getElementById('r-cga').textContent = g.cga;
+    document.getElementById('r-cgathread').textContent = g.cgaThread;
+    var tn = document.getElementById('r-threadnote');
+    if (g.threadNote) { tn.textContent = g.threadNote; tn.hidden = false; } else { tn.textContent = ''; tn.hidden = true; }
+    document.getElementById('r-caution').textContent = g.caution;
+  }
+  function apply(){
+    var vis = visibleIds();
+    gasBtns.forEach(function(b){ b.hidden = vis.indexOf(b.getAttribute('data-id')) < 0; });
+    rows.forEach(function(r){ r.hidden = vis.indexOf(r.getAttribute('data-id')) < 0; });
+    if (vis.length) {
+      countEl.textContent = COUNT_TPL.replace('{n}', String(vis.length));
+      emptyEl.hidden = true;
+    } else {
+      countEl.textContent = '';
+      emptyEl.hidden = false;
+    }
+    if (vis.length === 1 && vis[0] !== current) select(vis[0]);
+  }
+  searchEl.addEventListener('input', apply);
+  fbtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filter = btn.getAttribute('data-filter');
+      fbtns.forEach(function(b){
+        var on = b === btn;
+        b.classList.toggle('on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      apply();
+    });
+  });
+  gasBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      if (b.hidden) return;
+      select(b.getAttribute('data-id'));
+    });
+  });
+  rows.forEach(function(r){
+    r.addEventListener('click', function(){
+      if (r.hidden) return;
+      select(r.getAttribute('data-id'));
+    });
+  });
+  var hash = (location.hash || '').replace('#', '');
+  if (hash && DATA[hash]) select(hash); else select('o2');
+  apply();
+})();
+</script>
+
+</body>
+</html>

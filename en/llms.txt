@@ -31,6 +31,8 @@
 - Cryogenic liquid gas cylinders (LGC) — Made in Korea, KGS-certified: https://sebospecialtygas.com/en/cryogenic-cylinders/
 - Guides: https://sebospecialtygas.com/en/guides/
 - Free tools (pressure unit converter · cylinder gas content): https://sebospecialtygas.com/en/tools/
+- Valve thread & CGA connection finder (RH/LH, KS B 6214, CGA V-1; 12 gases): https://sebospecialtygas.com/en/tools/valve-cga/
+- Toxic gas leak response guide (Korean) — evacuate upwind, water-soluble vs water-reactive gases: https://sebospecialtygas.com/guides/toxic-gas-leak-response/
 - RFQ: https://sebospecialtygas.com/en/rfq/
 - About: https://sebospecialtygas.com/en/about/
 
