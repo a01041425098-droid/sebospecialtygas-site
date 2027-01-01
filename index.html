@@ -171,6 +171,18 @@ button{font-family:inherit}
 .btn-primary{background:var(--navy);color:#fff}
 .btn-red{background:var(--red);color:#fff}
 .btn-ghost{background:#fff;border-color:#c8d4e2;color:var(--navy)}
+/* 히어로 브랜드 필름 루프 */
+.home-hero-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:30px;align-items:center}
+.home-hero-copy{min-width:0}
+.hero-film{margin:0;min-width:0}
+.hero-film-frame{display:block;border-radius:16px;overflow:hidden;border:1px solid #cfdae6;background:#0d2038;box-shadow:0 10px 26px rgba(13,34,64,.14)}
+.hero-film-frame video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.hero-film-btn{display:flex;align-items:center;justify-content:center;gap:8px;margin:10px 0 0;padding:11px 14px;border-radius:10px;background:#fff;border:1.5px solid var(--navy);color:var(--navy);font-size:14px;font-weight:800;line-height:1.2}
+.hero-film-btn:hover{background:var(--navy);color:#fff}
+@media (max-width:960px){
+.home-hero-top{grid-template-columns:1fr;gap:20px}
+.hero-film{max-width:620px}
+}
 .cat-short{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .cat-short a{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;box-shadow:0 2px 8px rgba(15,42,77,.04);min-width:0}
 .cat-short .ci{flex:0 0 auto;width:38px;height:38px;border-radius:10px;background:#eef3f9;color:var(--navy);display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:800}
@@ -583,6 +595,8 @@ ol.steps{grid-template-columns:1fr}
 
 <section class="home-hero">
   <div class="wrap">
+    <div class="home-hero-top">
+    <div class="home-hero-copy">
     <p class="kicker">(주)세보에너지 운영 · 1997년 설립 · 대전 대덕구</p>
     <h1>연구용 특수가스부터 실린더·피팅까지,<br>세보스페셜티가스 한 곳에서</h1>
     <p class="sub">질소·산소·아르곤 같은 <b>연구용 고순도 가스</b>와 <b>실린더·레귤레이터·밸브/피팅·안전장비</b> 905종(53개 대분류)을 취급합니다. 1997년부터 대전 현장에서 공급해 온 <b>(주)세보에너지</b>가 품목·규격·수량을 확인해 한 번에 견적합니다.</p>
@@ -597,6 +611,16 @@ ol.steps{grid-template-columns:1fr}
       <a class="btn btn-ghost" href="세보스페셜티가스-category-50.html">가스·소모품 254종</a>
       <a class="btn btn-red" href="세보스페셜티가스-product-731-질소3.4L.html">질소 3.4L 풀세트 보기</a>
       <a class="btn btn-ghost" href="#contact">견적·문의</a>
+    </div>
+    </div>
+    <figure class="hero-film">
+      <a class="hero-film-frame" href="https://youtu.be/hwEoob0fwhQ" target="_blank" rel="noopener" aria-label="40초 브랜드 필름 보기 — YouTube에서 열기">
+        <video autoplay muted loop playsinline preload="metadata" poster="assets/video/hero_loop_poster.webp" width="1280" height="720" aria-hidden="true" tabindex="-1">
+          <source src="assets/video/hero_loop_12s_muted.mp4" type="video/mp4">
+        </video>
+      </a>
+      <a class="hero-film-btn" href="https://youtu.be/hwEoob0fwhQ" target="_blank" rel="noopener">40초 브랜드 필름 보기 ▶</a>
+    </figure>
     </div>
     <div class="qf-box" id="quick-finder" aria-label="4축 3초 빠른 찾기">
       <div class="qf-head">
