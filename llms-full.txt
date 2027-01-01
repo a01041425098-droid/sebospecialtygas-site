@@ -1141,6 +1141,11 @@
 - Deuterium (D₂) — GC-MS, Research and Semiconductor Use — Deuterium (D₂) · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/deuterium-d2/
 - High-Purity O₂ · N₂ · Ar · He 5N/6N + Zero Air — GC Carrier, Purge and Zero Calibration — O₂ · N₂ · Ar · He 5N/6N + Zero Air · sales licence No. 2009-01 · 1 L · 3.4 L · 10 L · 47 L · CoA — https://sebospecialtygas.com/en/calibration-gases/high-purity-5n-6n-zero-air/
 
+## 무료 미니 계산기 (Free tools)
+- 국문 — 압력 단위 환산기(MPa·bar·psi·kgf/cm²·kPa·atm) + 가스 용기 잔량 계산기 Q = (10 × P + 1) × V₁ (P: MPa, V₁: L, Q: L·m³) · 가입·로그인 없음 · 브라우저 계산: https://sebospecialtygas.com/tools/
+- English — pressure unit converter + cylinder gas content calculator Q = (10 × P + 1) × V₁: https://sebospecialtygas.com/en/tools/
+- 계산 예시: 1 MPa = 10 bar = 145.0377 psi = 10.19716 kgf/cm² = 1,000 kPa = 9.86923 atm · 47 L 용기 15 MPa 충전 → 7,097 L (7.10 m³)
+
 ## Sitemaps
 - https://sebospecialtygas.com/sitemap.xml
 - https://sebospecialtygas.com/en/sitemap.xml

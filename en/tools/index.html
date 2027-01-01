@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>Pressure Unit Converter &amp; Cylinder Gas Content Calculator — Free | SEBO SPECIALTY GAS</title>
+<meta name="description" content="Free browser tools: convert MPa, bar, psi, kgf/cm², kPa and atm, and calculate compressed-gas cylinder content with Q = (10 × P + 1) × V₁. No sign-up.">
+<link rel="canonical" href="https://sebospecialtygas.com/en/tools/">
+<link rel="alternate" hreflang="ko" href="https://sebospecialtygas.com/tools/">
+<link rel="alternate" hreflang="en" href="https://sebospecialtygas.com/en/tools/">
+<link rel="alternate" hreflang="x-default" href="https://sebospecialtygas.com/tools/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SEBO SPECIALTY GAS">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Pressure Unit Converter &amp; Cylinder Gas Content Calculator — Free | SEBO SPECIALTY GAS">
+<meta property="og:description" content="Free browser tools: convert MPa, bar, psi, kgf/cm², kPa and atm, and calculate compressed-gas cylinder content with Q = (10 × P + 1) × V₁. No sign-up.">
+<meta property="og:url" content="https://sebospecialtygas.com/en/tools/">
+<link rel="stylesheet" href="../assets/en.css">
+<style>
+/* Free mini calculators (2027-01-02) */
+.calc-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 16px;margin:14px 0 0}
+.calc-quick{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 14px}
+.calc-quick .q-label{font-size:12.5px;font-weight:700;color:var(--muted);letter-spacing:.02em}
+.qbtn{appearance:none;border:1px solid #b8c9cf;background:#f2f8f8;color:var(--accent);font-size:13.5px;font-weight:600;border-radius:999px;padding:7px 13px;cursor:pointer;line-height:1.2}
+.qbtn:hover,.qbtn:focus-visible{background:var(--accent);border-color:var(--accent);color:#fff;outline:none}
+.unit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.unit-field,.calc-label{display:flex;flex-direction:column;gap:5px;font-size:13.5px;font-weight:600;color:var(--ink-2);min-width:0}
+.unit-field em{font-style:normal;font-weight:400;color:var(--muted);font-size:11.5px;margin-left:3px}
+.u-in{display:flex;align-items:center;gap:6px;border:1.5px solid #b8c9cf;border-radius:8px;background:#fff;padding:0 10px;min-width:0}
+.u-in:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px rgba(12,92,99,.12)}
+.u-in input{flex:1 1 auto;min-width:0;width:100%;border:0;outline:0;font-family:inherit;font-size:17px;font-weight:700;color:var(--ink);padding:9px 0;text-align:right;background:transparent}
+.u-in input[aria-invalid="true"]{color:var(--stop-ink)}
+.u-in b{flex:0 0 auto;font-size:12.5px;font-weight:600;color:var(--muted);white-space:nowrap}
+.calc-live{margin:12px 0 0;background:var(--accent-soft);border:1px solid #b8dadb;border-radius:8px;padding:10px 12px;font-size:14px;font-weight:600;color:#0c4a50;line-height:1.55;min-height:42px}
+.calc-note{margin:10px 0 0;font-size:12.5px;color:var(--muted);line-height:1.6}
+.calc-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px;align-items:start}
+.calc-form .calc-quick{margin:0}
+.calc-formula{margin:14px 0 0;background:#f4f8f8;border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:16px;font-weight:700;color:var(--ink);line-height:1.5}
+.calc-formula span{display:block;font-size:12.5px;font-weight:400;color:var(--muted);margin-top:2px}
+.calc-result{margin:14px 0 0;border:2px solid var(--accent);border-radius:10px;padding:14px 16px;background:#f4fafb}
+.res-k{display:block;font-size:12.5px;font-weight:700;color:var(--muted);letter-spacing:.03em;text-transform:uppercase}
+.res-v{font-size:clamp(24px,5vw,36px);line-height:1.25;color:var(--accent);font-weight:800;overflow-wrap:anywhere}
+.res-v b{font-variant-numeric:tabular-nums}
+.res-v i{font-style:normal;font-size:.55em;color:var(--muted);font-weight:700}
+.res-sep{color:var(--muted);font-weight:400;font-size:.7em;margin:0 4px}
+.res-calc{margin:8px 0 0;font-size:13.5px;font-weight:600;color:var(--ink-2);overflow-wrap:anywhere}
+.resid-warn{margin:14px 0 0;background:var(--warn-bg);border:1px solid var(--warn-line);border-left:5px solid #d09a2a;border-radius:0 8px 8px 0;padding:12px 16px;color:var(--warn-ink)}
+.resid-warn b{display:block;font-size:14.5px;font-weight:700;margin:0 0 3px}
+.resid-warn p{margin:0;font-size:13.5px;line-height:1.7}
+.calc-table{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
+.calc-table th,.calc-table td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.calc-table thead th{background:#f7fafb;color:var(--ink-2);font-weight:600}
+.calc-table td:first-child{font-weight:700;color:var(--accent);white-space:nowrap}
+.quiet-cta{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin:26px 0 8px}
+.quiet-cta h2{font-size:20px;margin:0 0 6px}
+.quiet-cta p{margin:0 0 10px;font-size:14.5px;color:var(--ink-2)}
+.quiet-links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;font-weight:600}
+@media (max-width:760px){
+  .unit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .calc-form{grid-template-columns:1fr}
+  .calc-card{padding:14px 13px 13px}
+}
+@media (max-width:430px){
+  .unit-grid{grid-template-columns:1fr 1fr;gap:8px}
+  .u-in input{font-size:16px}
+  .calc-table{font-size:13px}
+  .calc-table th,.calc-table td{padding:8px 8px}
+  .calc-table td:first-child{white-space:normal}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "@id": "https://sebospecialtygas.com/en/tools/#app",
+  "name": "SEBO Free Mini Calculators — Pressure Unit Converter & Cylinder Gas Content",
+  "url": "https://sebospecialtygas.com/en/tools/",
+  "description": "Free browser-based pressure unit converter (MPa, bar, psi, kgf/cm², kPa, atm) and compressed-gas cylinder content calculator Q = (10 × P + 1) × V₁ in litres and cubic metres. No sign-up required.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "featureList": [
+    "Pressure unit converter (MPa, bar, psi, kgf/cm², kPa, atm)",
+    "Cylinder gas content calculator Q = (10 × P + 1) × V₁ (L · m³)"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "SEBO SPECIALTY GAS",
+    "url": "https://sebospecialtygas.com/en/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "en",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How many bar is 1 MPa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "1 MPa is 10 bar. On the same basis, 1 MPa = 145.0377 psi = 10.19716 kgf/cm² = 1,000 kPa = 9.86923 atm."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the '1' in Q = (10 × P + 1) × V₁ stand for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is the atmospheric-pressure term (about 1 atm). P is the fill pressure in MPa measured at 35 °C and V₁ is the internal volume of the cylinder in litres; Q is the compressed gas content converted to atmospheric-pressure volume in litres. It is the same form as the storage-capacity formula Q = (10P + 1)V₁ in Annex 1 of Korea's Enforcement Rule of the High-Pressure Gas Safety Control Act."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much gas is in a 47 L cylinder filled to 15 MPa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "(10 × 15 + 1) × 47 = 7,097 L, which is 7.10 m³. The amount you can actually draw depends on temperature, residual pressure and cylinder condition, so treat it as a reference figure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this formula work for liquefied gases such as CO₂ or liquid nitrogen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. This formula is for compressed gases. Liquefied gases are checked by cylinder weight and liquid level under separate rules. Tell us the gas and cylinder and we will confirm."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://sebospecialtygas.com/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Free tools",
+      "item": "https://sebospecialtygas.com/en/tools/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="../" aria-label="SEBO SPECIALTY GAS — home">
+      <span class="brand-mark">SEBO</span>
+      <span class="brand-txt"><b>SEBO SPECIALTY GAS</b><small>Global · English catalogue</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../isotopes/">Isotope gases</a>
+      <a href="../isotope-grade/">Isotope-grade sets</a>
+      <a href="../gases/">Gases</a>
+      <a href="../fittings/">Fittings &amp; valves</a>
+      <a href="../cryogenic-cylinders/">Cryo cylinders</a>
+      <a href="../guides/">Guides</a>
+      <a href="./" aria-current="page" style="background:var(--accent-soft);color:var(--accent);font-weight:700">Tools</a>
+      <a href="../about/">About</a>
+      <a class="nav-cta" href="../rfq/">Request a quotation</a>
+      <a class="nav-lang" href="/tools/" hreflang="ko" lang="ko" aria-label="Korean tools (KR)" style="border:1px solid var(--line);font-weight:700">KR</a>
+    </nav>
+  </div>
+</header>
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li aria-current="page">Free tools</li></ol></nav>
+<main id="main">
+<div class="wrap">
+  <p class="eyebrow" style="padding-top:18px">Free tools · Pressure converter &amp; cylinder gas content</p>
+  <h1>How do you convert MPa, bar, psi, kgf/cm² and atm — and how much gas is left in a cylinder?</h1>
+  <p class="lead">Two free one-page calculators that run entirely in your browser — no sign-up, no login and no data sent to a server. Enter any pressure unit and the other five update at once; enter a cylinder volume and fill pressure to estimate the gas content at atmospheric pressure.</p>
+  <div class="quick">
+    <h2>Quick answer</h2>
+    <p>1 MPa = 10 bar = 145.0377 psi = 10.19716 kgf/cm² = 1,000 kPa = 9.86923 atm. For a compressed gas, cylinder content at atmospheric pressure is Q = (10 × P + 1) × V₁ (P in MPa, V₁ in litres) — so a 47 L cylinder filled to 15 MPa holds about 7,097 L (7.10 m³).</p>
+  </div>
+  <div class="btn-row">
+    <a class="btn primary" href="#pressure">Pressure converter</a>
+    <a class="btn ghost" href="#cylinder">Cylinder content calculator</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <section class="section" id="pressure">
+    <h2>Pressure unit converter — MPa · bar · psi · kgf/cm² · kPa · atm</h2>
+    <p>Type a number into any field and the other five units convert live. Decimal places are cleaned up automatically.</p>
+    <div class="calc-card">
+      <div class="calc-quick" aria-label="Common reference values">
+        <span class="q-label">Common values</span>
+        <button type="button" class="qbtn" data-p="0.1">0.1 MPa (1 bar)</button>
+        <button type="button" class="qbtn" data-p="1">1 MPa</button>
+        <button type="button" class="qbtn" data-p="12">12 MPa</button>
+        <button type="button" class="qbtn" data-p="15">15 MPa</button>
+      </div>
+      <div class="unit-grid">
+        <label class="unit-field"><span class="u-name">MPa <em>megapascal</em></span><span class="u-in"><input type="text" inputmode="decimal" autocomplete="off" id="p-mpa" value="1" aria-label="Value in MPa"><b>MPa</b></span></label>
+        <label class="unit-field"><span class="u-name">bar <em>bar</em></span><span class="u-in"><input type="text" inputmode="decimal" autocomplete="off" id="p-bar" value="10" aria-label="Value in bar"><b>bar</b></span></label>
+        <label class="unit-field"><span class="u-name">psi <em>lbf/in²</em></span><span class="u-in"><input type="text" inputmode="decimal" autocomplete="off" id="p-psi" value="145.0377" aria-label="Value in psi"><b>psi</b></span></label>
+        <label class="unit-field"><span class="u-name">kgf/cm² <em>kg-force/cm²</em></span><span class="u-in"><input type="text" inputmode="decimal" autocomplete="off" id="p-kgf" value="10.19716" aria-label="Value in kgf/cm²"><b>kgf/cm²</b></span></label>
+        <label class="unit-field"><span class="u-name">kPa <em>kilopascal</em></span><span class="u-in"><input type="text" inputmode="decimal" autocomplete="off" id="p-kpa" value="1,000" aria-label="Value in kPa"><b>kPa</b></span></label>
+        <label class="unit-field"><span class="u-name">atm <em>standard atmosphere</em></span><span class="u-in"><input type="text" inputmode="decimal" autocomplete="off" id="p-atm" value="9.86923" aria-label="Value in atm"><b>atm</b></span></label>
+      </div>
+      <p class="calc-live" id="p-live" aria-live="polite">1 MPa = 10 bar = 145.0377 psi = 10.19716 kgf/cm² = 1,000 kPa = 9.86923 atm</p>
+      <p class="calc-note">※ Conversion basis: 1 MPa = 10 bar = 145.0377 psi = 10.19716 kgf/cm² = 1,000 kPa = 9.86923 atm (standard atmosphere 101.325 kPa). The calculation runs only in your browser; nothing you type is sent or stored.</p>
+    </div>
+  </section>
+
+  <section class="section" id="cylinder">
+    <h2>Cylinder gas content calculator — internal volume &amp; fill pressure</h2>
+    <p>Enter the cylinder internal volume (L) and fill pressure (MPa) to estimate the gas content at atmospheric pressure in litres and cubic metres.</p>
+    <div class="calc-card">
+      <div class="calc-form">
+        <div>
+          <label class="calc-label" for="c-v">Internal volume V₁ (L)
+            <span class="u-in"><input type="text" inputmode="decimal" autocomplete="off" id="c-v" value="47" aria-label="Cylinder internal volume in litres"><b>L</b></span>
+          </label>
+          <div class="calc-quick" style="margin-top:8px" aria-label="Common cylinder volumes">
+            <span class="q-label">Volume</span>
+            <button type="button" class="qbtn" data-v="10">10 L</button>
+            <button type="button" class="qbtn" data-v="40">40 L</button>
+            <button type="button" class="qbtn" data-v="47">47 L</button>
+          </div>
+        </div>
+        <div>
+          <label class="calc-label" for="c-p">Fill pressure P (MPa)
+            <span class="u-in"><input type="text" inputmode="decimal" autocomplete="off" id="c-p" value="15" aria-label="Fill pressure in MPa"><b>MPa</b></span>
+          </label>
+          <div class="calc-quick" style="margin-top:8px" aria-label="Common pressures">
+            <span class="q-label">Pressure</span>
+            <button type="button" class="qbtn" data-cp="0.1">0.1 MPa</button>
+            <button type="button" class="qbtn" data-cp="1">1 MPa</button>
+            <button type="button" class="qbtn" data-cp="12">12 MPa</button>
+            <button type="button" class="qbtn" data-cp="15">15 MPa</button>
+          </div>
+        </div>
+      </div>
+      <div class="calc-formula">Q = (10 × P + 1) × V₁ <span>P: fill pressure at 35 °C (MPa) · V₁: internal volume (L) · Q: gas content at atmospheric pressure (L) · same form as the storage-capacity formula Q = (10P + 1)V₁ in Annex 1 of Korea's Enforcement Rule of the High-Pressure Gas Safety Control Act</span></div>
+      <div class="calc-result" id="c-result" aria-live="polite">
+        <span class="res-k">Gas content at atmospheric pressure</span>
+        <div class="res-v"><b id="c-l">7,097</b> <i>L</i> <span class="res-sep">=</span> <b id="c-m3">7.10</b> <i>m³</i></div>
+        <p class="res-calc" id="c-break">(10 × 15 + 1) × 47 = 151 × 47 = 7,097 L</p>
+      </div>
+      <div class="resid-warn" role="note">
+        <b>Residual pressure — do not empty the valve to zero</b>
+        <p>If air or moisture enters the cylinder, purity drops and the cylinder can corrode. Leave the residual pressure in place and return the cylinder as your gas supplier instructs. This formula is for compressed gases; liquefied gases (CO₂, N₂O, liquid nitrogen and others) and the gas actually left in a cylinder depend on temperature, gauge accuracy and cylinder condition.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="examples">
+    <h2>Worked examples</h2>
+    <p>These are the values the calculators return; decimals are rounded per unit.</p>
+    <h3>Pressure conversion examples</h3>
+    <table class="calc-table">
+      <thead><tr><th scope="col">Input</th><th scope="col">Converted values</th></tr></thead>
+      <tbody>
+        <tr><td>0.1 MPa (1 bar)</td><td>1 bar · 14.5038 psi · 1.01972 kgf/cm² · 100 kPa · 0.98692 atm</td></tr>
+        <tr><td>1 MPa</td><td>10 bar · 145.0377 psi · 10.19716 kgf/cm² · 1,000 kPa · 9.86923 atm</td></tr>
+        <tr><td>12 MPa</td><td>120 bar · 1,740.4529 psi · 122.36595 kgf/cm² · 12,000 kPa · 118.43079 atm</td></tr>
+        <tr><td>15 MPa</td><td>150 bar · 2,175.5661 psi · 152.95743 kgf/cm² · 15,000 kPa · 148.03849 atm</td></tr>
+      </tbody>
+    </table>
+    <h3 style="margin-top:22px">Cylinder content examples (compressed gas)</h3>
+    <table class="calc-table">
+      <thead><tr><th scope="col">Volume · pressure</th><th scope="col">Calculation</th><th scope="col">Gas content at atmospheric pressure</th></tr></thead>
+      <tbody>
+        <tr><td>10 L · 15 MPa</td><td>(10 × 15 + 1) × 10</td><td>1,510 L · 1.51 m³</td></tr>
+        <tr><td>40 L · 15 MPa</td><td>(10 × 15 + 1) × 40</td><td>6,040 L · 6.04 m³</td></tr>
+        <tr><td>47 L · 15 MPa</td><td>(10 × 15 + 1) × 47</td><td>7,097 L · 7.10 m³</td></tr>
+        <tr><td>47 L · 12 MPa</td><td>(10 × 12 + 1) × 47</td><td>5,687 L · 5.69 m³</td></tr>
+      </tbody>
+    </table>
+    <p class="small">※ 15 MPa is the typical fill pressure of a 47 L industrial gas cylinder in Korea. Actual fill pressure and usable gas depend on the gas, cylinder specification, temperature and residual pressure.</p>
+  </section>
+
+  <section class="section faq" id="faq">
+    <h2>Questions</h2>
+    <details><summary>How many bar is 1 MPa?</summary><p>1 MPa is 10 bar. On the same basis, 1 MPa = 145.0377 psi = 10.19716 kgf/cm² = 1,000 kPa = 9.86923 atm.</p></details>
+<details><summary>What does the '1' in Q = (10 × P + 1) × V₁ stand for?</summary><p>It is the atmospheric-pressure term (about 1 atm). P is the fill pressure in MPa measured at 35 °C and V₁ is the internal volume of the cylinder in litres; Q is the compressed gas content converted to atmospheric-pressure volume in litres. It is the same form as the storage-capacity formula Q = (10P + 1)V₁ in Annex 1 of Korea's Enforcement Rule of the High-Pressure Gas Safety Control Act.</p></details>
+<details><summary>How much gas is in a 47 L cylinder filled to 15 MPa?</summary><p>(10 × 15 + 1) × 47 = 7,097 L, which is 7.10 m³. The amount you can actually draw depends on temperature, residual pressure and cylinder condition, so treat it as a reference figure.</p></details>
+<details><summary>Does this formula work for liquefied gases such as CO₂ or liquid nitrogen?</summary><p>No. This formula is for compressed gases. Liquefied gases are checked by cylinder weight and liquid level under separate rules. Tell us the gas and cylinder and we will confirm.</p></details>
+  </section>
+
+  <section id="ask">
+    <div class="quiet-cta">
+      <h2>Can't find the gas or fitting size you need? Ask us.</h2>
+      <p>The results above are for reference. Tell us the gas, cylinder size and fill pressure and we will confirm the cylinder, regulator and fittings that match.</p>
+      <div class="quiet-links">
+        <a href="../rfq/">RFQ checklist →</a>
+        <a href="mailto:a01041425098@gmail.com">a01041425098@gmail.com</a>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p><b>SAEBO ENERGY Co., Ltd.</b> · SEBO SPECIALTY GAS</p>
+      <p>116-1 Beotkkot-gil, Daedeok-gu, Daejeon, Republic of Korea</p>
+      <p>Export desk — Robert Kim · <a href="mailto:a01041425098@gmail.com">a01041425098@gmail.com</a></p>
+      <p class="foot-links">
+        <a href="../isotopes/">Isotope gases</a>
+        <a href="../isotope-grade/">Isotope-grade sets</a>
+        <a href="../gases/">Gases</a>
+        <a href="../fittings/">Fittings</a>
+        <a href="../cryogenic-cylinders/">Cryo cylinders</a>
+        <a href="../guides/">Guides</a>
+        <a href="./">Free tools</a>
+        <a href="../rfq/">RFQ</a>
+        <a href="../about/">About</a>
+        <a href="/" hreflang="ko" lang="ko">KR — Korean catalogue</a>
+      </p>
+    </div>
+    <div class="foot-note">
+      <p>All items are supplied against an individual quotation.</p>
+      <p>© 2026 SAEBO ENERGY Co., Ltd.. Specifications are confirmed at quotation.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var UNITS = [
+    {id:'mpa', factor:1000000, dec:6, label:'MPa'},
+    {id:'bar', factor:100000, dec:5, label:'bar'},
+    {id:'psi', factor:6894.757293168, dec:4, label:'psi'},
+    {id:'kgf', factor:98066.5, dec:5, label:'kgf/cm²'},
+    {id:'kpa', factor:1000, dec:3, label:'kPa'},
+    {id:'atm', factor:101325, dec:5, label:'atm'}
+  ];
+  function parseNum(raw){
+    if(raw===null||raw===undefined) return NaN;
+    var s=String(raw).trim().replace(/,/g,'').replace(/\s+/g,'');
+    if(s==='') return NaN;
+    if(!/^[+-]?(\d+(\.\d*)?|\.\d+)$/.test(s)) return NaN;
+    return parseFloat(s);
+  }
+  function fmt(n,dec){
+    if(!isFinite(n)) return '';
+    var p=Math.pow(10,dec);
+    var r=Math.round((n+Number.EPSILON)*p)/p;
+    return r.toLocaleString('en-US',{maximumFractionDigits:dec,useGrouping:true});
+  }
+  function byId(id){return document.getElementById('p-'+id);}
+  function chain(pa){
+    return UNITS.map(function(u){return fmt(pa/u.factor,u.dec)+' '+u.label;}).join(' = ');
+  }
+  var live=document.getElementById('p-live');
+  function update(srcId){
+    var src=byId(srcId);
+    var val=parseNum(src.value);
+    var others=UNITS.filter(function(u){return u.id!==srcId;});
+    if(!isFinite(val)||val<0){
+      others.forEach(function(u){byId(u.id).value='';});
+      live.textContent = (src.value.trim()==='' ? '' : 'Enter a number of 0 or more.');
+      if(src.value.trim()!=='' && (!isFinite(val)||val<0)) src.setAttribute('aria-invalid','true'); else src.removeAttribute('aria-invalid');
+      return;
+    }
+    src.removeAttribute('aria-invalid');
+    var unit=UNITS.filter(function(u){return u.id===srcId;})[0];
+    var pa=val*unit.factor;
+    others.forEach(function(u){byId(u.id).value=fmt(pa/u.factor,u.dec);});
+    live.textContent=chain(pa);
+  }
+  UNITS.forEach(function(u){
+    byId(u.id).addEventListener('input',function(){update(u.id);});
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('#pressure .qbtn[data-p]'),function(btn){
+    btn.addEventListener('click',function(){
+      var mpa=byId('mpa');
+      mpa.value=btn.getAttribute('data-p');
+      update('mpa');
+      mpa.focus();
+    });
+  });
+  update('mpa');
+})();
+
+(function(){
+  var vEl=document.getElementById('c-v'), pEl=document.getElementById('c-p');
+  var lEl=document.getElementById('c-l'), mEl=document.getElementById('c-m3'), bEl=document.getElementById('c-break');
+  function parseNum(raw){
+    if(raw===null||raw===undefined) return NaN;
+    var s=String(raw).trim().replace(/,/g,'').replace(/\s+/g,'');
+    if(s==='') return NaN;
+    if(!/^[+-]?(\d+(\.\d*)?|\.\d+)$/.test(s)) return NaN;
+    return parseFloat(s);
+  }
+  function trimNum(n){
+    var r=Math.round(n*10000)/10000;
+    return String(r);
+  }
+  function fmtL(n){
+    var r=Math.round(n*100)/100;
+    return r.toLocaleString('en-US',{maximumFractionDigits:2,useGrouping:true});
+  }
+  function fmtM3(n){
+    if(n>=0.1) return n.toFixed(2);
+    if(n>=0.001) return n.toFixed(4);
+    return String(Math.round(n*1000000)/1000000);
+  }
+  function update(){
+    var v=parseNum(vEl.value), p=parseNum(pEl.value);
+    var bad = !isFinite(v)||!isFinite(p)||v<=0||p<0;
+    vEl.setAttribute('aria-invalid', (!isFinite(v)||v<=0)&&vEl.value.trim()!=='' ? 'true':'false');
+    pEl.setAttribute('aria-invalid', (!isFinite(p)||p<0)&&pEl.value.trim()!=='' ? 'true':'false');
+    if(bad){
+      lEl.textContent='—'; mEl.textContent='—';
+      bEl.textContent='Enter a volume greater than 0 (L) and a pressure of 0 or more (MPa).';
+      return;
+    }
+    vEl.removeAttribute('aria-invalid'); pEl.removeAttribute('aria-invalid');
+    var q=(10*p+1)*v;
+    lEl.textContent=fmtL(q);
+    mEl.textContent=fmtM3(q/1000);
+    bEl.textContent='(10 × '+trimNum(p)+' + 1) × '+trimNum(v)+' = '+trimNum(10*p+1)+' × '+trimNum(v)+' = '+fmtL(q)+' L';
+  }
+  vEl.addEventListener('input',update);
+  pEl.addEventListener('input',update);
+  Array.prototype.forEach.call(document.querySelectorAll('#cylinder .qbtn[data-v]'),function(btn){
+    btn.addEventListener('click',function(){ vEl.value=btn.getAttribute('data-v'); update(); vEl.focus(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('#cylinder .qbtn[data-cp]'),function(btn){
+    btn.addEventListener('click',function(){ pEl.value=btn.getAttribute('data-cp'); update(); pEl.focus(); });
+  });
+  update();
+})();
+</script>
+
+</body>
+</html>
