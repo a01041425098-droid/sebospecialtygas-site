@@ -125,6 +125,7 @@
 - CGA cylinder valve connections — what to check before ordering an adapter — https://sebospecialtygas.com/en/guides/cga-cylinder-valve-adapters/
 - Ordering stable-isotope and specialty gases from Korea — documents, licences and shipping review — https://sebospecialtygas.com/en/guides/ordering-stable-isotope-gases-internationally/
 - Gas cylinder size guide — 3.4 L to 46.7 L, height and diameter drawn to scale — https://sebospecialtygas.com/en/guide-cylinder-sizes.html
+- Data center liquid cooling — how to specify quick disconnects (QD) and rack manifolds — UQD / UQDB / ORv3 blind-mate, 50 psig manifold, 3/4-16 UNF-2B ports, 316L wetted materials, coolant compatibility, Sell to Us — https://sebospecialtygas.com/en/guides/data-center-liquid-cooling-qd-manifold/
 
 ## Sitemap
 - https://sebospecialtygas.com/en/sitemap.xml
