@@ -25,6 +25,8 @@
 - 혼합가스·표준가스 전용관(비독성 교정·혼합가스 16종 · 대분류 235~240 · 1병부터 1시간 견적): https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-%ED%98%BC%ED%95%A9%EA%B0%80%EC%8A%A4-%ED%91%9C%EC%A4%80%EA%B0%80%EC%8A%A4-%EC%A0%84%EC%9A%A9%EA%B4%80.html
 - Hy-Lok 튜브 피팅 가이드(공식 코드·품번 규칙, 40종): https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-Hy-Lok-%ED%8A%9C%EB%B8%8C%ED%94%BC%ED%8C%85-%EA%B0%80%EC%9D%B4%EB%93%9C.html
 - 고압가스 용기 규격 비교표(3.4L~46.7L): https://sebospecialtygas.com/guide-cylinder-sizes.html
+- 국문 기술 가이드 허브(초저온 용기·용기 규격·316L 피팅): https://sebospecialtygas.com/guides/
+- 초저온 액화가스용기(LGC) 50~320L 선택 가이드(VLC·DLC·LP·MP·IP·HP·안전밸브): https://sebospecialtygas.com/guides/lgc-cryogenic-cylinders/
 - 튜브 피팅 시공 주의사항(체결 1¼바퀴 등): https://sebospecialtygas.com/%EC%84%B8%EB%B3%B4%EC%8A%A4%ED%8E%98%EC%85%9C%ED%8B%B0%EA%B0%80%EC%8A%A4-%ED%8A%9C%EB%B8%8C%ED%94%BC%ED%8C%85-%EC%8B%9C%EA%B3%B5-%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD.html
 - 유가 매입 안내(Buyback): https://sebospecialtygas.com/buyback/
 - 상품 검색(905종): https://sebospecialtygas.com/search.html
