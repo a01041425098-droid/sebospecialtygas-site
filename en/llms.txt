@@ -129,6 +129,7 @@
 - Ordering stable-isotope and specialty gases from Korea — documents, licences and shipping review — https://sebospecialtygas.com/en/guides/ordering-stable-isotope-gases-internationally/
 - Gas cylinder size guide — 3.4 L to 46.7 L, height and diameter drawn to scale — https://sebospecialtygas.com/en/guide-cylinder-sizes.html
 - Data center liquid cooling — how to specify quick disconnects (QD) and rack manifolds — UQD / UQDB / ORv3 blind-mate, 50 psig manifold, 3/4-16 UNF-2B ports, 316L wetted materials, coolant compatibility, Sell to Us — https://sebospecialtygas.com/en/guides/data-center-liquid-cooling-qd-manifold/
+- Sell to us — how to sell spent ¹⁸O water (H₂¹⁸O), residual rare gases (He, Xe, Kr, Ne) and idle 316L valves, regulators and fittings to a Korean buyer — what to photograph, what to send, ownership, written offer — https://sebospecialtygas.com/en/guides/sell-spent-18o-water-rare-gases-idle-hardware/
 - Free mini calculators — pressure unit converter (MPa, bar, psi, kgf/cm², kPa, atm) and cylinder gas content Q = (10 × P + 1) × V₁ (47 L at 15 MPa = 7,097 L / 7.10 m³) — https://sebospecialtygas.com/en/tools/
 
 ## Sitemap

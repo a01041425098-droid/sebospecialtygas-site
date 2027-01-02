@@ -122,6 +122,7 @@
 - Free mini calculators (pressure unit converter · cylinder gas content Q=(10×P+1)×V₁): https://sebospecialtygas.com/en/tools/
 - Cylinder valve thread & CGA connection finder (RH/LH, KS B 6214, CGA V-1; 12 gases): https://sebospecialtygas.com/en/tools/valve-cga/
 - Liquid cooling QD & rack manifold guide: https://sebospecialtygas.com/en/guides/data-center-liquid-cooling-qd-manifold/
+- Sell to Us guide (spent ¹⁸O water · residual rare gases · idle 316L hardware): https://sebospecialtygas.com/en/guides/sell-spent-18o-water-rare-gases-idle-hardware/
 
 ### Stable isotope gases (10), isotope-grade handling (12), rare/research/mixed gases (13), calibration & specialty gas mixtures (16), fittings/valves/regulators (15), cryogenic cylinders (8)
 - Carbon-13 Dioxide (¹³CO₂) — CAS 1111-72-4 · 99 atom% ¹³C · 1 L · 3.4 L · 10 L — https://sebospecialtygas.com/en/isotopes/13co2/
