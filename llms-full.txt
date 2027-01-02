@@ -1147,6 +1147,7 @@
 - 국문 — 밸브 나사·CGA 규격 찾기(12종 가스 · RH/LH · KS B 6214·6215 · CGA V-1): https://sebospecialtygas.com/tools/valve-cga/
 - English — valve thread & CGA connection finder (12 gases): https://sebospecialtygas.com/en/tools/valve-cga/
 - 독성가스 누출 시 현장대응 가이드(풍상 대피 · 119·1544-4500 · 수용성 vs 수반응성/금수성 · 하지 말 것 4가지): https://sebospecialtygas.com/guides/toxic-gas-leak-response/
+- 고압 실린더 각인·성적서 읽기(ISO 9809-1/-2/-3/-4 vs DOT-3AA vs KS·KGS 별표 24 · EN 10204 3.1 MTC · 어깨 각인 3그룹 도해): https://sebospecialtygas.com/guides/cylinder-stamps-iso9809-dot3aa-31mtc/
 - 계산 예시: 1 MPa = 10 bar = 145.0377 psi = 10.19716 kgf/cm² = 1,000 kPa = 9.86923 atm · 47 L 용기 15 MPa 충전 → 7,097 L (7.10 m³)
 
 ## Sitemaps
